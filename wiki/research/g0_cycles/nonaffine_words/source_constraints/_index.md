@@ -4,7 +4,7 @@ desc: "Ordinary-source exclusions, native half-period failures, and tested repai
 tags: []
 sources: []
 created: 2026-10-28T23:34:10Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_constraints
@@ -56,6 +56,7 @@ conditional on the stated logarithmic estimate. Under the same input,
 [[theory/g0_cycles/L2824_balanced_state_exclusion/_index|all three specified
 balanced state families are excluded as ordinary sources]]. Arbitrary
 block lists are outside that exclusion.
+[[theory/g0_cycles/L14602_unconditional_balanced_state_exclusion/_index|L14602]] excludes the three families with no logarithmic hypothesis.
 
 [[research/g0_cycles/nonaffine_words/source_constraints/spacing|Two-sided spacing has a strict CRT gain]], but exact
 rational examples escape even every full pairwise 2,3-adic gap test.

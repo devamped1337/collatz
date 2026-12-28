@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-24T22:55:24Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # theory/models_computation
@@ -783,6 +783,31 @@ some whole residue class in the support has its points in distinct
 orbits. Transitivity on the nonnegative support therefore requires
 pairwise overlap. The result leaves overlapping triples undecided.
 
+[[theory/models_computation/L14628_odd_base_automatic_invariants_are_constant/_index|L14628_odd_base_automatic_invariants_are_constant/]]: For odd p at least 3 and the maps px+1 and px-1, a function constant
+along orbits whose p-kernel is finite is constant on the positive
+integers. Its binary sections are among its base-p sections. The
+conclusion rests on Cobham's theorem. It gives no finite kernel and
+excludes no cycle or divergent orbit.
+
+[[theory/models_computation/L14629_binary_automatic_invariants_are_constant/_index|L14629_binary_automatic_invariants_are_constant/]]: For px+1 and px-1 with p an odd prime such that 2^(p-1) differs from
+1 modulo p^2, a function constant along orbits whose binary kernel is
+finite is constant on the positive integers. This covers 3x+1 and
+3x-1. It rests on Cobham's theorem. An elementary clause for every
+odd prime removes a period on the residue classes that odd steps
+enter. It gives no finite kernel.
+
+[[theory/models_computation/L14630_generating_series_of_invariants_are_not_mahler/_index|L14630_generating_series_of_invariants_are_not_mahler/]]: The generating series of a nonconstant function with finitely many
+values that is constant along 3x+1 or 3x-1 orbits satisfies no Mahler
+equation in base 2 and none in base 3. For 3x+1 every orbit reaches 1
+exactly when the series of the starts that miss 1 is 3-Mahler. It
+rests on two published theorems and supplies no equation.
+
+[[theory/models_computation/L14643_polynomial_ceiling_for_near_returns/_index|L14643_polynomial_ceiling_for_near_returns/]]: A ceiling for near-returns: if the coefficient stopping time chi(m) = k
+has a odd steps and T^k(m) >= m, then m < (2^53/3) a^(31/6). So
+sigma(m) = chi(m) whenever m is at least that size. It bounds m by a
+power of a, not a by m, so the coefficient stopping time conjecture
+stays open.
+
 [[theory/models_computation/L15007_three_adic_anchor_transfer/_index|L15007_three_adic_anchor_transfer/]]: Undoing a word from a start and from a three-adic anchor
 succeeds at both or at neither while the word divides by three
 at most as often as the forward word multiplies plus the
@@ -805,6 +830,126 @@ translations represent the same path.
 [[theory/models_computation/L15058_periodic_sets_for_three_transpositions/_index|L15058_periodic_sets_for_three_transpositions/]]: Kohl's 43-point test fails. The first missed integer
 is 56 and the periodic obstruction is unique up to
 complement. The all-moduli question remains open.
+
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203_no_synchronous_separator_of_orbit_pairs/]]: For 3x+b with odd b>=-1, 5x+1 and every map with a descent cy to y
+and a growing branch (an+b)/d, b nonzero and a prime to cd, no
+synchronous relation in a base dependent on c holds all orbit pairs
+above a threshold and no reversed one. It can fail for b=0. It says
+nothing about orbits: the barrier also holds for maps with extra
+cycles. For 3x+1 it adds nothing to what is on file.
+
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204_no_p1_certificate_of_any_size/]]: No P1 certificate of L347 exists for the shortcut map, with any
+number of states and at any threshold, and none in any other base.
+The same holds for 3x-1, 5x+1 and similar maps in bases tied to
+their descent. Such a certificate exists exactly when a synchronous
+strict order contains the steps. It says nothing about cycles or
+divergent orbits.
+
+[[theory/models_computation/L15205_two_sided_rotation_stability/_index|L15205_two_sided_rotation_stability/]]: The largest rotation sum of an integer word exceeds its balanced
+value by an exponential area of its excess times a weight, and the
+smallest falls short by one of its deficit times a weight. For
+geometric weights both weights lie in a window alpha^(1+2|delta|).
+A nontrivial positive integer cycle of T has least element at most
+(N_L/D)(1-2^(-delta)ln2/K); away from the critical slope, rounding
+N_L/D down to an odd integer is mostly stronger. Excludes no cycle.
+
+[[theory/models_computation/L15206_periodic_sections_force_residue_types/_index|L15206_periodic_sections_force_residue_types/]]: For maps x/m, (ax+c_r)/m, the eventually periodic invariant
+functions are exactly the functions of n mod an explicit conductor
+that are constant on residue types. For a positive map, eventually
+periodic sections f(mn+r), r=1..m-1, alone force this form, for
+every multiplier a and all offsets. Elementary. No basin is shown
+to have such sections; 3x-1 and 5x+1 obey it too.
+
+[[theory/models_computation/L15207_one_kernel_rigidity_in_base_m/_index|L15207_one_kernel_rigidity_in_base_m/]]: Given Cobham's theorem, an invariant function of a positive map
+x/m, (ax+c_r)/m has finitely many base-m sections only if it is a
+function of n mod the conductor constant on residue types. Base a
+works for every map of the type. Two examples show that positivity
+and exact invariance are needed for base m. No basin is shown to
+have a finite kernel, and 3x-1, 5x+1 and 7x+1 obey the theorem too.
+For 3x+1 the result is on file, without Cobham's theorem.
+
+[[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208_harmonic_rigidity_of_invariant_sets/]]: For x/2, (ax+c)/2 with a not a power of 2 and an odd divisor q of
+c prime to a: if the sum of 1/n over the members n of an invariant
+set with 2n+q outside it is finite, the set is a union of residue
+classes mod q stable under 2 and a, up to density zero. The finite
+sum alone forces membership at distance q to change with density
+zero. It holds for 3x+1, 3x-1 and 5x+1 alike, and no basin of 3x+1
+is shown to have a finite sum.
+
+[[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209_loss_sums_of_invariant_sets_of_3x_plus_d/]]: For 3x+d with d prime to 6, an invariant set has a finite sum of
+1/n over its n with 2n+d outside it exactly when it agrees with a
+union of residue types off an explicit set of density zero, empty
+for d>=-7 and infinite for d<=-11. For 3x+1 such a set is empty or
+everything, and under 3x-1 every basin of a cycle has an infinite
+sum. The card gives no bound for the loss sum of any basin of 3x+1,
+and no growth rate.
+
+[[theory/models_computation/L15362_terminal_collisions_for_mahler_words/_index|L15362_terminal_collisions_for_mahler_words/]]: For strict Mahler words the exact and modular counts of equal
+pair sums have the same exponential rate. Finite graphs bound
+it between 2.57222225720195 and 2.57222225722566. A collision
+formula for random binary series controls the modular count.
+
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363_two_confined_power_counts/]]: Every interval of length X>=2 has O(X^0.483463) possible Mahler
+floors and O(X^0.277801) positive starts in the shortcut blocks
+101 and 110, at explicit finite deadlines. The same bounds
+hold for infinite followers. Neither bound gives exclusion.
+
+[[theory/models_computation/L15364_local_counts_for_confined_powers/_index|L15364_local_counts_for_confined_powers/]]: Strict Mahler lifts have the period density with small relative
+error on long odd-step progressions. For these and binary 9/8
+lifts, the largest count at any growing sublinear digit loss
+is within a subexponential factor in that loss of the mean.
+This allows individual infinite followers.
+
+[[theory/models_computation/L15422_moving_subspace_scales/_index|L15422_moving_subspace_scales/]]: A conditional count of scales for gaps of successive minima
+when dimension, weights, and forms vary. It applies to one
+or two leading congruences, fixed-base sums, and rational
+changes at two primes. It does not locate the last scale.
+
+[[theory/models_computation/L15423_polynomial_subspace_intervals/_index|L15423_polynomial_subspace_intervals/]]: Conditional polynomial counts of intervals and covering
+spaces for large values of the twisted-height parameter.
+They give polynomial bounds for two fixed systems of
+simultaneous inequalities. The interval locations remain unknown.
+
+[[theory/models_computation/L15425_digit_packing/_index|L15425_digit_packing/]]: Under the hyperplane hypothesis in L15422, a family of rational
+digit rows has a subpower sum of inverse support sizes to the
+power of the number of parameters. This gives local bounds for
+shifts in base 4/3, digit changes, and Fourier transforms.
+Individual rows can still be sparse.
+
+[[theory/models_computation/L15446_projective_determinant_cover/_index|L15446_projective_determinant_cover/]]: Determinant bounds with separate local weights on each column
+give covers polynomial in dimension at fixed field degree.
+A direct partition recovers the printed small-parameter
+count for a union of spaces. A single space can fail at
+a fixed small parameter.
+
+[[theory/models_computation/L15574_joint_norm_bound_for_mahler_floors/_index|L15574_joint_norm_bound_for_mahler_floors/]]: Inputs from any interval of length X have O(X^0.473610)
+distinct floors after Mahler's test through floor(847h/625),
+with h=ceil(log_2 X).
+One norm controls sums over lists of block values and
+their differences.
+
+[[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576_weighted_counts_for_two_parity_blocks/]]: Four bounds count starts for the two parity blocks 101
+and 110. The exponent for infinite words is 0.262768. A
+shorter test gives 0.264721 at the deadline of L15363(b).
+
+[[theory/models_computation/L16007_hidden_bit_classification/_index|L16007_hidden_bit_classification/]]: Hide one bit of the binary quotient by an odd modulus.
+For modulus one the supremal odd fraction on high closed
+walks is explicit at left digits 2 through 12. Every fixed
+right index gives limiting log slope zero. Joining unequal
+witnesses can create positive returns absent from the
+physical graph.
+
+[[theory/models_computation/L16218_longest_chains_of_two_blocks/_index|L16218_longest_chains_of_two_blocks/]]: A maximum over the chains in Subbarao's finite rows
+either falls arbitrarily far behind its linear bound
+or eventually equals one fixed rounded linear function.
+
+[[theory/models_computation/L16220_displaced_relations_on_two_block_paths/_index|L16220_displaced_relations_on_two_block_paths/]]: A count using the two ends of a path gives O(H^0.694)
+visits in Subbarao's selection. Its roots lie high in
+every sufficiently late row.
+
+[[theory/models_computation/L16223_two_block_heights_through_depth_86/_index|L16223_two_block_heights_through_depth_86/]]: Enumeration of the two blocks 110 and 101 with a
+separate test for each upper endpoint. Exactly one
+positive height through 4^86 lasts 86 steps.
 
 [[theory/models_computation/L17_tag_system_equivalence/_index|L17_tag_system_equivalence/]]: L17 (tag system equivalence): De Mol's 2-tag system D (P(a) = bc,
 P(b) = a, P(c) = aaa) run from a^n computes the shortcut map T
@@ -2343,10 +2488,11 @@ and
 whose window component at N = 4 is SAT-established with pinned
 artifacts and a re-verification door.
 
-**What remains.** The doors carry it exactly: 29 open, 33 dormant, the rest
-walled with their bricks named. The principal open directions, thematically: the
-A1' converse — live Nerode classes exactly the carry atoms — stands as a
-machine-corroborated conjecture that survived a sixteen-cell refutation attack
+**What remains.** The doors carry it exactly: 27 open, 32 dormant, the rest
+complete or walled with their bricks named. The principal open directions,
+thematically: the A1' converse — live Nerode classes exactly the carry atoms —
+stands as a machine-corroborated conjecture that survived a sixteen-cell
+refutation attack
 ([[research/models_computation/carry_bounded_atoms_l128/doors/a1_prime_converse/_index|a1_prime_converse]]);
 the bounded-excess window frontier is decided everywhere except the single value
 E = 7
@@ -2354,12 +2500,17 @@ E = 7
 non-regularity invites beyond-regular exact tools for coverage at growing carry
 bounds
 ([[research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|nonregular_exact_tools]]);
-the annotation kills extend toward keyed-limit representations consuming the
+and the annotation kills extend toward keyed-limit representations consuming the
 denominator-realization engine
 ([[research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations/_index|keyed_limit_representations]])
 and the one-bit rebound indicator
-([[research/models_computation/affine_annotation_kill_l127/doors/boolean_threshold_representability/_index|boolean_threshold_representability]]);
-and the automatic-certificate program continues at the N = 5 window
+([[research/models_computation/affine_annotation_kill_l127/doors/boolean_threshold_representability/_index|boolean_threshold_representability]]).
+The existence question of the automatic-certificate program is settled: no P1
+certificate exists with any number of states at any threshold, by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+and by part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]],
+both at tier 0. Of the N = 5 window only the finite word systems are undecided
 ([[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window]]).
 The area's one standing structural conjecture outside its own walls — effective
 Diophantine control on the driving Sturmian slope — is held by another area and

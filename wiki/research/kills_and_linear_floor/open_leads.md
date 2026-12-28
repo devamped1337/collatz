@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T21:00:00Z
-updated: 2026-12-24T21:53:40Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # Open leads at the common wall
@@ -20,8 +20,8 @@ updated: 2026-12-24T21:53:40Z
 **Ten leads are on file. Nine concern three forms of the common wall:
 the two-block problem at 9/8, no second cycle, and no pure tower. One concerns the set of all orbits. Lead 1 holds three tests, so
 there are twelve statements. Each has a statement to
-prove, a first step, and a test that stops it. None has been attacked by a
-second reader, and none is proved.
+prove, a first step, and a test that stops it. Lead 6 fails for
+the ceiling row `(67,42)`. Its restriction to upper records is open.
 This page proves nothing about an orbit and moves no kill.**
 [[research/kills_and_linear_floor/common_wall|The common wall states the one statement every route on file ends at, and its smallest forms]].
 [[research/kills_and_linear_floor/critical_rate_tie|The critical-rate page gives the count at 9/8, what reaches its rate and which restricted arguments stop there]].
@@ -38,14 +38,15 @@ would give L529, the absence of divergent orbits, which is L527 and L528
 together. The corpus obtains the conjecture from L526 and L529.
 [[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960 (open) states the exclusion of an infinite positive two-block orbit]].
 
-**Standing words.** Every statement on this page is *Reported*: it is
-taken from a working text, with its definitions, and was not derived again
+**Standing words.** Lead 6 distinguishes the results of L15441 from
+the reported construction. A statement marked *Reported* is taken
+from a working text, with its definitions, and was not derived again
 for this page. The working texts were written by models of the GPT-6
 family; the page was assembled by a model of the Claude family, which
 checked the transcription and recomputed a few small figures. "Not yet
 examined by a second reader" means that no one but the author of the
 working text has checked the statement, its proof or its computations.
-Three partial checks are stated where they occur: the count under lead 1
+Other leads have partial checks. The count under lead 1
 was derived in one working text and checked in a second; the computed
 counts of lead 2 were reproduced by a later reader, who also found one
 statement under lead 1 false as transcribed; and lead 8 comes from two
@@ -56,7 +57,8 @@ verification tier.
 
 Pick a lead. Before any work is built on it, have a second reader attack
 it: its statement, what it is said to give, and the computations behind
-it. That has been done for none of them. Then begin with its first step.
+it. Check which version survives the tests in its section. Then begin
+with its first step.
 
 An argument for any of these forms must fail, at a line that can be named,
 on each control of its form. For the two-block problem the nearest
@@ -97,11 +99,13 @@ a proved limit already bears on it. It is not a forecast.
    would give the two-block statement without a rate.
 4. Thinning of ties by a two-generator test. Proved equivalent to the
    two-block statement, with a named operation and a named control.
-5. Cycles on a single ray: a simultaneous count at one exit. The
-   amplification from one hypothetical cycle is proved; the bound it needs
-   is not.
-6. Cycles: a diagonal family of rows with a prescribed label. A result on
-   a thin family of rows whose selection is expensive; unchecked.
+5. Cycles on a single ray: a simultaneous count at one exit.
+   The working text reports amplification from one hypothetical
+   cycle. The required upper bound is open.
+6. Cycles: a diagonal family of rows with a prescribed label. L15441
+   bounds the exceptional set and gives a coprime counterexample to the
+   proposed four-bit exclusion. The test on upper records and the
+   prescribed labels remain open.
 7. Towers: the staircase determinant with interior rows. Results on
    periodic perturbations; nothing yet excludes one fixed entrance.
 8. The positivity test on faces. A sufficient finite test that needs
@@ -399,10 +403,13 @@ of length 39 with multiplier 1433 and 18 pairs of digits covers the first
 change and the zero word. The same text proves that the list of two zeros
 cannot persist once `G > 8`: on the word `0^(n-1) 1` every constant term
 `B(w)` is then divisible by `Q/8` and smaller than it, hence zero.
-Separately, the least follower `E(n)` is exact through `n = 85`:
-`E(85) = 390969783458548687577724344541100016875774565447801`, exactly one
-start `2 <= M < 2^170` lasts 85 digits, and none lasts 86, so
-`E(86) >= 2^170`. A descent by small denominators fails on these records.
+The [[theory/models_computation/L16223_two_block_heights_through_depth_86/_index|four-list search]]
+gives the least follower through depth 86. In the coordinate
+`M = h + 1` the last values are
+`E(85) = 390969783458548687577724344541100016875774565447801` and
+`E(86) = 3612231423092690366171444289046368049025785586798649`.
+Exactly one start `2 <= M <= 4^86 + 1` lasts 86 digits and none
+lasts 87. A descent by small denominators fails on the shorter records.
 The test asks, at `X = E(n)`, for a smaller start `2 <= Y < X` lasting
 `n - 4` or `n - 8` digits and coprime `0 < p < q <= 2^floor(n/2)` with
 `-p <= q Y_i - p X_i <= q` at every step. The least q has 80 to 90 bits
@@ -472,7 +479,14 @@ before step n, and otherwise it is 1 exactly when `f^n(s+2) mod 8` is 1
 or 7. So the row `s = M-2` of an integer M that stays for ever carries the
 digits of M.
 
-**What it would give.** W0, with no rate. A working text proves
+**What it would give.** Even the case `m = 1` for all sufficiently
+large n gives
+`log_2 E(N) >= (15/16)(1/5 - log_2(9/8)) N - O(1)`.
+For W0 it suffices to have at most `O(ln N)` failures of that case
+up to N for arbitrarily large N, by the rational finite-place
+Subspace Theorem and the
+[[theory/g2_divergence/L16228_doubling_the_stopped_column_order/_proof|stopped-column argument]].
+Here are two other comparisons. A working text proves
 inequality (1): if an integer `M >= 2` stays for ever, then for every
 `m >= 1` one has `a_m(n) <= M (9/8)^(m-1) - 2` for arbitrarily large n.
 The rows `s = f^j(M) - 2` with `j < m` form a Hankel matrix of the digit
@@ -513,6 +527,23 @@ which also reproduced the six failure counts and the 105 passes), and
 the working text proves from this shape that multiplying the old
 cancelling combination alone cannot raise the order; this does not refute
 (A). Identity checks ran through `n = 5` and modulo `u^1024`.
+
+[[theory/g2_divergence/L15359_stopped_hankel_windows/_index|L15359]]
+checks all 1,225 instances of (A) with `n + m <= 49` by an
+exact search. It also gives a sufficient rank test using one
+stopped digit string. Given a fixed legal prefix of length n,
+a uniformly random extension gives full rank in the square
+Hankel window of side `d+1` with probability `(2/b)^(d+1)` at
+`b = 4, 8`. This law alone gives no lower bound on (A).
+
+In [issue 62](https://github.com/plasma-ai/collatz/issues/62),
+r0c0y compares ranks along the diagonals `n + m = L`.
+[[theory/g2_divergence/L16228_doubling_the_stopped_column_order/_index|L16228]]
+checks all 3,741 comparisons with `L <= 86`. Even four extra columns
+suffice throughout this range. Three fail precisely on the two
+diagonals `L = 11, 15`, at all 26 positions. A repeated least
+follower need not give dependent columns, so the distribution of
+runs of equal minima does not decide (A).
 
 **What it must tell apart.** The working text names the line that fails
 on each control. With all eight digits allowed, every start is legal, the
@@ -835,12 +866,24 @@ The input has to be a fact about the digits of marked starts after their
 first forbidden digit, since first-exit times alone do not determine the
 inequality.
 
-**Stop test.** The working texts give no stop test for this lead; this
-one is proposed here. Stop if exact computation at `n = 2^(k-1)` finds a
-face with `(|F| - 1) Var_F C >= (E_F C)^2` at each new k tried above 16,
-or if the only available bound on the covariances uses first-exit times
-alone, which the two completions above show cannot decide the
-inequality.
+**Stop test.** The proposed numerical test was a failure of the
+variance inequality at every new size above 16. In
+[issue 63](https://github.com/plasma-ai/collatz/issues/63),
+r0c0y reports that it passes at 17 and 18. The
+[[theory/g2_divergence/L16229_cost_moments_on_first_change_faces/_index|exact check]]
+gives maximum ratios 0.53536690 and 0.53764812 at the stated
+horizons. The sharp fourth-moment test passes at 256 dates for
+16 bits and 512 dates for 17 and 18 bits. The value 15/28 is
+the prediction from the population moments of the model.
+
+The [[theory/g2_divergence/L16230_octal_continuations_of_binary_faces/_index|short continuation estimate]]
+gives the first unread digits their uniform shares when a long
+free binary suffix precedes them. At these short horizons each
+large face still has survivors. At the longer horizons, a bound
+using only first-exit times cannot decide the inequality. In
+the additive Fourier formula the phases matter. The final date
+alone can keep seven eighths of the frequencies, and the
+logarithmic estimate of lead 10 uses different characters.
 
 ### 10. A base-9 phase estimate at the small integers
 
@@ -859,10 +902,20 @@ let B be the discrete logarithms of the integers x with
 `0 <= j < J`. The statement to prove: `J sum_j |b_j|^2 < 1` for
 arbitrarily large n. With `C_d = #{(a, b) in A x B : a - b = d mod N}`
 and `D_R(d) = R^(-1) sum_(t<R) e(t d/N)`, the left side equals
-`sum_(c mod J) |sum_(d = c mod J) C_d D_R(d)|^2`. The working text proves
-that the terms with centered `|d| >= 2^(1.49 n)` contribute `o(1)`, so
-what is owed is a bound below one, with a fixed margin, on the norm of
-the part with `|d| < 2^(1.49 n)`, the zero shift included.
+`sum_(c mod J) |sum_(d = c mod J) C_d D_R(d)|^2`. The working text places the cutoff at `2^(1.49 n)`.
+[[theory/g2_divergence/L15357_delayed_lifts_and_packet_tails/_index|L15357]]
+bounds the Euclidean norm of the part with centered
+`|d| >= 2^(1.24 n)` by `o(1)`. A fixed margin below one for
+the norm on `|d| < 2^(1.24 n)`, including the zero shift, would
+therefore suffice.
+
+[[theory/g2_divergence/L15358_prefix_ceiling_and_signed_packets/_index|L15358]]
+replaces the signed kernel by a pole sum with an explicit
+error in the norm. Two pairs with `|d| <= J/(25 |B|)` force
+the original squared norm above one. Taking absolute values
+separately at each prefix of length `ceil(n/3)` also limits
+the uniform decay exponent to less than `1/6`, even with
+the specified deletions.
 
 **What it would give.** The sum `sum_j b_j` is the number of common
 elements of A and B, so the inequality forces A and B to be disjoint, by
@@ -980,9 +1033,19 @@ late row, and if there is a second cycle then
 any fixed phase of that cycle. A bound below `K^(1/5)` on an unbounded
 set of rows therefore excludes a second cycle.
 
-**Standing.** *Reported* from one working text; not yet examined by a
-second reader. Two objects appear and their figures must be kept
-apart. The first is the set of retained L-bit words of the row, whose
+[[research/kills_and_linear_floor/single_ray_counts|Simultaneous counts at a fixed cycle site]]
+proposes a stronger implication from the paper's local estimates.
+A second cycle would give $M_t^* \gg K/(10^h\sqrt{\log_2 K})$ on every
+sufficiently late row. The matching upper estimate there fixes the
+cycle.
+[[theory/models_computation/tao_power_rate/L15445_largest_groups_at_a_moving_exit/_index|L15445]]
+gives the exact limit, possibly infinite, of the normalized maximum
+over moving exits. It is the supremum of the individual cycle peaks.
+The bound needed for exclusion remains open.
+
+**Standing of the original argument.** *Reported* from one working
+text, which has not had a second reading. Its two counts have
+different cutoffs. The first is the set of retained L-bit words of the row, whose
 entrance y has no bound; `E_t` counts those ending at an integer
 `x>=3`. For it the text proves that one such word already puts x on a
 second cycle, so that L526 holds exactly when `E_t=0` for every t;
@@ -1038,8 +1101,9 @@ exponent in the count `E_t` of retained words.
 ### 6. Cycles: a diagonal family of rows with a prescribed label
 
 **Statement.** Let T be the shortcut map and fix a row `(P,K)` with
-`3^K<2^P<4^K`; the working text prescribes the upper approximants,
-which it tests as `P=ceil(K log2 3)`. Put `X=1/(2^(P/K)-3)`, which is
+`3^K<2^P<4^K`. A ceiling row has `P=ceil(K log2 3)`. An upper
+record also has `P/K` strictly smaller than every fraction above
+`log2 3` with smaller positive denominator. Put `X=1/(2^(P/K)-3)`, which is
 irrational, and `f=1/(3(2^P/3^K-1))`. On a positive integer cycle of
 period P with K odd steps, the factors `3+1/x` over the odd states x
 have geometric mean `2^(P/K)`, so some odd state lies below X and
@@ -1049,35 +1113,51 @@ f (the product floor). A crossing is an odd integer `x<X` with image
 test if for some `0<=a<=G` the state `z=T^(P-G)(y)` has
 `floor(4y/3^a)-floor(z/2^(G-2))` equal to 0 or 1 and the orbit from y
 to z has `K-a` odd steps. The working text does not define "marked";
-it is read here as passing this test. To prove, with `G=4`: for every
+it is read here as passing this test. The open question is whether
+the following holds for every upper record at `G=4`. For every
 crossing image y that passes, within the first `ceil(4 log2 P)` steps
 from y either some state is below f, or some later crossing has an
-image that fails the test. The working text states this target in one
-sentence and does not fix the set of rows or say whether a multiple
-`(gP,gK)` is tested at period `gP`.
+image that fails the test. The working text does not fix the set
+of rows or say whether a multiple `(gP,gK)` is tested at period `gP`.
 
 **What it would give.** A part of L526: exclusion at a specified
 length. A cycle of period P with K odd steps has a crossing, all its
 states are at least f, and the working text proves that each of its
-states passes the test for every `G>=2` (its inequality (7):
+states passes the test for every `2<=G<=P`. Its inequality (7) gives
 `2^G y=3^a z+S_*` with `0<=4y/3^a-z/2^(G-2)<1`, where `S_*` is the
-sum `S` of the last G bits). The statement would therefore leave no
-such cycle on that row. The list theorem under Standing bounds only
-the number of exceptional lengths and leaves any given length free.
+sum `S` of the last G bits. The statement would therefore leave no
+such cycle on that row. A bound on the number of exceptional
+lengths leaves any given length free.
 
-**Standing.** *Reported* from one working text; not yet examined by a
-second reader. Its claim of a result on a family of rows has not been
-checked. It claims to prove the following. At each integer scale
-`m>=100000`, with `h=floor(m/2)`, there is a list `E_m` of fewer than
-`2^(0.496m)` lengths such that every coprime row `(N,K)` with
-`2^m<=N<512m·2^m`, N outside `E_m` and `w=2^N/3^K-1>=2^(-h)`
+**Standing.** [[theory/g0_cycles/L15441_cycle_counts_by_logarithmic_gap/_index|L15441]] (e)
+refutes the proposed exclusion on ceiling rows even with coprimality
+required. On `(67,42)` both `31 -> 47` and `41 -> 62` pass with
+`a=4` and survive all 25 steps. Passing the test does not imply
+return, since `T^67(47)=2`. This row is not a record since
+`log2 3 < 65/41 < 67/42`. On the ceiling rows above with
+`2<=K<1636`, including noncoprime rows, the complete list of
+survivors `(P,K,y)` is `(10,6,8)`, `(12,7,5)`, `(64,40,47)`,
+`(67,42,47)`, and `(67,42,62)`. None is on a record row.
+
+**Exceptional lengths.** L15441 (b) proves the reported size bound
+of fewer than `2^(0.496m)` lengths by a separate argument. For each
+integer `m>=100000`, put `h=floor(m/2)`. There is a set `E_m` of
+fewer than `2^(0.4946m)` lengths such that every coprime row `(N,K)`
+with `2^m<=N<512m·2^m`, N outside `E_m` and `w=2^N/3^K-1>=2^(-h)`
 satisfies, for every integer `c>=1` and every binary word v of length
 `cN` with `cK` ones in any order,
 `D/gcd(D,S(v)) > 2^(floor(m/100))`, where `D=2^(cN)-3^(cK)` and
 `S(v)` is the sum of `2^i 3^(number of ones after i)` over the
-positions i with `v_i=1`. The list is built from visits of finitely
-many rational trajectories to two adjacent intervals; its definition
-is in the working text and not on this page. The text further claims
+positions i with `v_i=1`. The number of exceptions is also
+`o(2^(0.4729735m))` as m tends to infinity. With just `w>0` the
+same range has `o(2^((925947/1905947)m))` exceptions. The two
+asymptotic bounds use the image estimate of
+[[theory/g2_divergence/L15440_weighted_projections_of_parity_windows/_index|L15440]].
+
+**Prescribed labels.** *Reported.* The working text builds its list from
+visits of finitely many rational trajectories to two adjacent
+intervals. L15441 does not check that construction or its labels.
+The text further claims
 whole intervals of such rows with w of order `2^(-m/2)`, and one
 computable binary sequence that selects intervals holding more than
 `2^(m/1000)` coprime rows at each of infinitely many scales; the
@@ -1095,8 +1175,7 @@ so both 27-cycles are retained. On ten record rows with
 `2<=K<=306`, the test followed by the `ceil(4 log2 P)` steps of the
 Statement leaves no candidate at `G=2` and `G=4`; at `G=8` it leaves
 the false survivor 155 on `(27,17)`, which has `T^19(155)=479` and
-passes with `a=4` although `T^27(155)=1367`. The statement above is
-not proved.
+passes with `a=4` although `T^27(155)=1367`.
 
 **What it must tell apart.** The working text gives one line for
 `3x+5`: on the cycle through 19, the two-step suffix
@@ -1108,13 +1187,18 @@ d restores the inequality at the cost of a denominator d. At `3x+25`
 the suffix `14 -> 7 -> 23` gives 16, and at `3x-1` the suffix
 `10 -> 5 -> 7` gives -1.
 
-**First step.** The working text gives the target and no first step.
-A computation that its stop test calls for: run the test at `G=4`
-with the `ceil(4 log2 P)` steps on record rows beyond `K=306`, and
-keep as controls the crossings at `+5` after division by five, which
-must pass, and the survivor 155 at `G=8`.
+**First step.** The first upper record beyond the direct check
+in L15441 is `(2593,1636)`. Test `G=4` there and on later records.
+The [[theory/g0_cycles/L15441_cycle_counts_by_logarithmic_gap/_proof|delay argument in L15441, Section 6]]
+extends the same list to `K<10781274` if every odd start below
+`2^40` reaches 1 in at most 507 odd terms including 1. Separately,
+it extends the list to `K<6586818670` if every positive start below
+`46645791847966786687` reaches 1 in at most 2480 ordinary steps.
+Keep the crossings at `+5` after division by five, which must pass,
+and the survivor 155 at `G=8` as controls.
 
-**Stop test.** A single survivor at `G=4` ends that estimate.
+**Stop test.** One survivor at `G=4` on an upper record refutes
+the restricted statement. Survivors on other rows do not.
 
 ## Towers
 
@@ -1249,6 +1333,20 @@ change to `Q_m`. A continuous comparison density has rapidly
 decaying Fourier coefficients but unbounded centered samples.
 It does not follow the Syracuse recursion.
 
+[[theory/models_computation/tao_power_rate/L14723_lifetime_form_of_the_harmonic_increments/_index|L14723, the lifetime form of the increments]]
+groups the loss by starting site and telescopes over the steps. With
+`b_m(x) = prod_(i<m) b(S^i x)`, the mass that survives m steps of the
+discounted walk from x, it proves
+`sum_(j<m) D_j = sum_x (1 - b_m(x))/x`, and with L15049
+`G(R_m) = m lambda/2 - sum_x (1 - b_m(x))/x` for the centered sum G of
+L15049, where `-1 <= G(R_m) - Q_m <= 3/2`. So (8) is the lower bound
+`sum_x (1 - b_m(x))/x >= m lambda/2 - O(1)` along an unbounded sequence.
+The computation gives `Q_13 < Q_14 < Q_15`. Separately,
+`lambda/2 - D_j` is positive at `j = 13, 14, 15`, so the centered
+sum G increases at those steps. An estimate of the loss start by
+start charges each start its whole forward lifetime, which is the
+first case of the stop test below.
+
 **What it must tell apart.** The working text names these controls and
 lines. For `3x - 1` the discount becomes `3x/(3x - 1) > 1` and the loss
 argument fails already at 1. For `3x + d` with odd `d >= 5` the inverse
@@ -1262,9 +1360,10 @@ argument for (8) must keep the inverse identity on positive integers, the
 strict discount `b < 1` and the ternary entropy margin; the text states
 that nothing in it converts local mixing alone into the upper estimate.
 
-**First step.** Attack inequality (8) summed over depths: group the terms
-by complete periods of the inverse law before estimating errors, and keep
-the signed difference between successive depths. The working text gives
+**First step.** Attack inequality (8) summed over depths. Use L14723
+to group the losses by starting site. For estimates of the errors,
+try grouping by complete periods of the inverse law and keep the
+signed difference between successive depths. The working text gives
 `D_j = integral_0^1 (1 - t^(1/3)) sum_(y odd) R_j(y) t^y dt/t`, where the
 power series has denominator `1 - t^(2 * 3^j)`. A second test is to solve
 (7) by summing signed contributions at common images before taking

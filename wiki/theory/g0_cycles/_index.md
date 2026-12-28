@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-24T16:36:51Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # theory/g0_cycles
@@ -1217,6 +1217,99 @@ least period and odd count. When g exceeds one, the largest
 odd site exceeds twice the least. At critical weight the
 sharp limiting excess as g grows is one third.
 
+[[theory/g0_cycles/L14600_one_sided_linear_form_floor/_index|L14600_one_sided_linear_form_floor/]]: Whenever n ln 2 > K ln 3 the difference exceeds K/100 for 5n >= 8K
+and ln 2/((2^32+2)K) for 5n < 8K up to the digit-certificate cap.
+For K >= 4 it exceeds 2^(-9) K^(-14) and n^(-13.3) without Rhin's
+bound. No two-sided bound is given.
+
+[[theory/g0_cycles/L14602_unconditional_balanced_state_exclusion/_index|L14602_unconditional_balanced_state_exclusion/]]: The balanced source families of L2818, L2819 and L2820 contain no
+word of a positive 3x+1 cycle, with no logarithmic hypothesis: the
+gap bound of L14600 caps the cycle's minimum, and the complexity and
+spread bounds of L2824 then force too few distinct windows.
+
+[[theory/g0_cycles/L14603_unconditional_profile_exclusions/_index|L14603_unconditional_profile_exclusions/]]: The interval-profile sources of L2979 (up to three intervals) and
+L2972 (one interval) are never ordinary 3x+1 cycles, with no
+height premise and no theorem of Rhin: the cycle bound of L2921
+supplies it. Gap-free counts and the profile shape stay hypotheses.
+
+[[theory/g0_cycles/L14604_unconditional_three_run_core_exclusion/_index|L14604_unconditional_three_run_core_exclusion/]]: A positive 3x+1 cycle whose exponent period tiles into exponents at
+least two, seven-exponent words of total twelve and single ones,
+with the leftover ones in at most three circular runs, is the
+cycle 1,2. The minimum premise of L2982 comes from L2921.
+
+[[theory/g0_cycles/L14605_unconditional_two_block_singleton/_index|L14605_unconditional_two_block_singleton/]]: Every coprime two-block rotation presentation of the word of a
+nontrivial positive 3x+1 cycle has one block used once and long
+blocks, with no logarithmic hypothesis and without Dusart's bound:
+L12550 gives K >= 8192 and L14600 the gap bound L11672 assumes.
+
+[[theory/g0_cycles/L14606_unconditional_depth_balanced_relations/_index|L14606_unconditional_depth_balanced_relations/]]: A primitive binary 3x+1 cycle above one with at least 4096 rows
+forces a balanced signed relation among its one-cut quotients, with
+the depth refinements of L12662 at its larger thresholds, with no
+theorem of Rhin: L14600 gives the gap bound that L12662 assumes.
+
+[[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607_antiperiod_and_interval_families_are_not_cycles/]]: The single-loop antiperiod words of L11669, the three-block interval
+words of L11673 and the twisted antiperiod words of L11674 are never
+words of positive 3x+1 cycles, without Dusart's bound: L14600 gives
+their logarithmic hypothesis and L13628(1a) their floors. Interval
+words with no rising block are excluded by a lemma of the paper.
+
+[[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640_boundary_counts_excluded_from_small_periods/]]: For a nontrivial cycle of coprime length A and odd count K, the
+boundary count d exceeds 5 at any length, 13 from K = 2^16, 14 from
+K = 2^18, and 20 from K = 2^19. Under the hypothesis that every start below
+2^68 reaches 1, it cannot have d <= 356. The argument of L2986 is rerun
+with the minimum bound of L13505 (b) and the margin of L13628 (1a). It
+gives nothing for cycles with a large boundary count.
+
+[[theory/g0_cycles/L14641_weighted_count_of_cycles_by_odd_count/_index|L14641_weighted_count_of_cycles_by_odd_count/]]: With N_K the number of nontrivial cycles with K odd elements and
+eta(K) = ceil(K log2 3) - K log2 3, the margin sum of L13628 gives
+N_K < 0.99254/eta(K), so N_K <= 1 when eta(K) >= 0.49627. With
+L13505 it gives fewer than 0.688 2^53 X^(25/6) cycles with K <= X,
+and fewer than 8169 X when X <= 2^8192. The individual exclusions
+follow already from the margin sum.
+
+[[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642_no_cycle_in_a_narrow_strip/]]: For every nontrivial cycle the strip measure Omega of L11688 and the
+width of L9680 both exceed log2(X/z), where X is the greatest odd
+element and z the least element, so by L2439 both exceed
+log2(12/5) > 5/4. No nontrivial cycle meets the strip hypotheses of
+L11689 or L9680, whose conclusions hold vacuously for such cycles. This
+is an obstruction for narrow-strip routes; it strengthens no claim.
+
+[[theory/g0_cycles/L14700_two_sided_log_bound/_index|L14700_two_sided_log_bound/]]: For all integers n and K >= 1, |n ln 2 - K ln 3| exceeds
+2^(-53) K^(-79/19), hence 2^(-53) K^(-25/6), on both sides.
+The integrals behind the one-sided bound of L13505 work at
+either sign once the ratio n/K is split at 19/12.
+
+[[theory/g0_cycles/L14701_rational_cycles_of_either_sign/_index|L14701_rational_cycles_of_either_sign/]]: A nonzero rational cycle of the shortcut map has one sign. With
+s = 1 for a negative cycle and 0 otherwise, its least magnitude mu
+satisfies (3 mu - s)|n ln 2 - K ln 3| < K and mu < 2^53 K^(31/6).
+For nonzero integer cycles of 3x + c with odd c the latter bound
+applies to the least magnitude divided by |c|.
+
+[[theory/g0_cycles/L14702_three_x_minus_one_cycle_floor/_index|L14702_three_x_minus_one_cycle_floor/]]: A cycle of the map 3x - 1 on the positive integers has least
+element z with 3z - 1 < 2^53 K^(31/6). Every cycle other than
+the three through 1, 5 and 17 has z > 2^30, so by Legendre's
+criterion it has K = 31867 or K >= 33413 odd elements.
+
+[[theory/g0_cycles/L14703_denominator_floor_quadratic_height/_index|L14703_denominator_floor_quadratic_height/]]: The height ceiling and denominator floor of L13575 with
+quadratic constants for K/g <= 2^8192 and exponent 31/6 for
+all K/g, at both signs of 2^n - 3^K. The unit seam floor of
+L13575 (3b) follows with 2 log2 K + 17.54.
+
+[[theory/g0_cycles/L14721_three_x_minus_one_cycle_spread_five_halves/_index|L14721_three_x_minus_one_cycle_spread_five_halves/]]: Every cycle of the map 3x - 1 other than {1} and {5, 7, 10} has an
+odd element above five halves of its least element, at every length;
+equivalently for the negative cycles of 3x + 1. The proof of L13505
+is carried to the other sign, with the floors of L14702 in the place
+of its empty tree. It excludes no cycle whose odd elements spread
+further, such as the cycle through 17, and bounds no cycle's size.
+
+[[theory/g0_cycles/L14722_three_x_plus_q_cycle_spread_five_halves/_index|L14722_three_x_plus_q_cycle_spread_five_halves/]]: For every odd q prime to 3, of either sign: the cycles of 3x + q whose
+odd elements lie within five halves of the least element. Each has
+fewer than max(2^33 |q|, |q|^64) odd elements, so each q has finitely
+many; for |q| <= 2000 the primitive ones are 80 listed cycles.
+Contains L13505 (a) and L14721 (a). It does not exclude the range
+from 2^8192 to |q|^64 odd elements for |q| > 2^128, and it excludes
+no cycle of wider spread.
+
 [[theory/g0_cycles/L15008_pair_seed_exponent_gap_floor/_index|L15008_pair_seed_exponent_gap_floor/]]: Take a positive rational odd-return cycle of primitive period
 15 and reduced denominator 186793 or 2428309. Weight two phases
 by powers of two. Their sum loses the prime 186793 only at an
@@ -1261,6 +1354,741 @@ period to odd count through odd count H is o(sqrt H).
 on one side of log base three of two cannot give an integer
 return. The denominator grows at least as two to half the
 longest length divided by a fixed power of that length.
+
+[[theory/g0_cycles/L15215_vanishing_lifted_sum_for_seven_unit_displacements/_index|L15215_vanishing_lifted_sum_for_seven_unit_displacements/]]: Formal lists of 5+2n unit displacements at the coprime pairs
+(8+3n,13+5n), n>=1, make the integer M of L15013 vanish at the
+unique largest gap; the first has seven at (11,18). Up to k=18 no
+other list with entries in {-1,0,1} does so, apart from one rotated
+companion at each of these pairs, and no list of three unit changes
+does up to k=30. Every vanishing list found has a zero gap, so no
+integer cycle is affected.
+
+[[theory/g0_cycles/L15356_gcd_at_fixed_residue_support/_index|L15356_gcd_at_fixed_residue_support/]]: For coprime totals and a bounded number of nonzero coefficients
+after folding the gap word and multiplying by z - 1, the reduced
+denominator retains asymptotically all of the log conductor.
+The bound gives no effective last exception.
+
+[[theory/g0_cycles/L15373_lag_excess_and_denominators/_index|L15373_lag_excess_and_denominators/]]: Small total excess of gap sums forces a large reduced
+denominator for rational cycles with mean gap strictly
+between one and two. Most scaled lag differences retain
+nearly all the bits of a large denominator.
+
+[[theory/g0_cycles/L15374_prime_support_at_a_peak/_index|L15374_prime_support_at_a_peak/]]: Any m odd sites in a short window up to a large integer peak
+have rational valuation rank at least 18m/19-3. A large common
+denominator allows other windows on rational cycles of either
+sign. The radical bound is collective.
+
+[[theory/g0_cycles/L15375_multiplicative_rank_at_every_lag/_index|L15375_multiplicative_rank_at_every_lag/]]: At every nonzero lag the ratios of odd sites have large
+multiplicative rank. The bounds use the period, the peak
+numerator, and the common denominator. A coset of small
+rank can contain few adjacent pairs of ratios. This leaves
+cycles with large rank possible.
+
+[[theory/g0_cycles/L15376_witt_relation_bound/_index|L15376_witt_relation_bound/]]: Under two Witt vector hypotheses, a small three-place product
+forces a bounded integer relation. The logarithm of the required
+scale ratio grows as k^12 log k for at most k coordinates.
+The result is for rational points with denominators supported
+on two and three.
+
+[[theory/g0_cycles/L15377_local_marks_in_cycles/_index|L15377_local_marks_in_cycles/]]: Mark a lag sum of odd-return gaps if it differs from its
+rounded-down mean. A bound in every long window makes the
+number of depth runs in residue order grow faster than the
+square root of the odd period on integer cycles. Two sets of
+hypotheses give explicit rates. Few runs force a large
+reduced denominator on rational cycles.
+
+[[theory/g0_cycles/L15389_periodic_pieces_of_cycle_depths/_index|L15389_periodic_pieces_of_cycle_depths/]]: Order the integer parts of cycle displacements by a lift
+of the fractional residues. On integer laps the periods of
+consecutive pieces sum to at least a constant times the
+fourth root of the odd count. On rational laps short periods
+can force a large denominator even with many disagreements
+at every lag.
+
+[[theory/g0_cycles/L15391_cycle_denominators_from_short_sums/_index|L15391_cycle_denominators_from_short_sums/]]: With coprime totals the logarithm cancelled from the cycle
+denominator is at most 64 p^(1-1/m) for m constant pieces
+in residue order. With the cut and period bounds below,
+a rational matrix rank determines the leading fraction
+retained even when the totals have a common factor.
+
+[[theory/g0_cycles/L15414_fractions_at_two_moduli/_index|L15414_fractions_at_two_moduli/]]: Bound the number of reduced fractions in any real interval
+subject to two arbitrary residue tests, one binary and one
+ternary. A Fourier bound needs no input on exponential sums.
+Two other bounds use separate Kloosterman and Hecke hypotheses.
+
+[[theory/g0_cycles/L15415_multipliers_in_rational_intervals/_index|L15415_multipliers_in_rational_intervals/]]: In an arbitrary real interval, count rational starts for which
+the shortcut multiplier stays above a prescribed floor. The
+exponent depends on the relative sizes of the interval and
+denominator. Neither periodicity nor injectivity is required.
+
+[[theory/g0_cycles/L15416_cycle_gaps_across_denominators/_index|L15416_cycle_gaps_across_denominators/]]: Count signed rational cycles with a prescribed minimum
+logarithmic gap, pooling reduced denominators. One bound
+is elementary. Two conditional estimates save a power in
+the denominator range for cycles of sufficiently large period.
+
+[[theory/g0_cycles/L15417_periods_and_reduced_odd_frequencies/_index|L15417_periods_and_reduced_odd_frequencies/]]: In any N consecutive labels, all but O(N^0.99998) require
+denominator above N^0.5346 under a Hecke bound, or N^0.53
+under a Weil bound. Labels are least periods or reduced odd
+frequency denominators. An elementary estimate counts entire
+reduced ratios for a smaller denominator cutoff.
+
+[[theory/g0_cycles/L15418_cancellation_after_every_prefix_test/_index|L15418_cancellation_after_every_prefix_test/]]: At fixed length and weight, a uniform word passing every prefix
+test has the gcd law of a uniform residue up to small weighted
+error. This holds also for primitive words and jointly with the
+bits outside a prescribed interval. The error averages over those bits.
+
+[[theory/g0_cycles/L15419_primitive_pressure_and_critical_selection/_index|L15419_primitive_pressure_and_critical_selection/]]: Primitive negative histories select the large-denominator phase
+throughout a window of order one over the square root of the
+horizon. Below criticality the pressure formula holds in uniform
+density. The unrestricted balancing field is determined to smaller
+than transition width by a sum over lengths and prime powers.
+
+[[theory/g0_cycles/L15420_the_law_of_the_balancing_field/_index|L15420_the_law_of_the_balancing_field/]]: For random horizons in the strict boundary regime, one random
+series gives both the excess critical weight and the shift of
+the balancing field. Its negative logarithm has an absolutely
+continuous law on a half-line and all absolute moments.
+
+[[theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421_exceptional_horizons_and_all_critical_mixtures/]]: A shifted-prime count forces many exceptional horizons and
+infinite positive moments of the limiting arithmetic factor.
+In the strict boundary regime every critical mixture occurs.
+As the parameter varies the possible pointwise limits are
+exactly steps with an arbitrary value at the cut.
+
+[[theory/g0_cycles/L15424_parity_distance_and_block_edits/_index|L15424_parity_distance_and_block_edits/]]: Under the hyperplane hypothesis of L15422, every nontrivial shift
+of a long integer cycle changes at least a constant times
+(ln P)^(8/7)/(ln ln P)^(1/7) letters. There are separate bounds
+for edit distance and for block replacements against a word
+of low factor complexity. No numerical threshold is given.
+
+[[theory/g0_cycles/L15438_odd_cycle_visits_above_three/_index|L15438_odd_cycle_visits_above_three/]]: Under Wu and Wang's logarithm estimate, every reduced-period
+block on a sufficiently long integer cycle visits above 3.12704
+times the least odd site. Short stays give power bounds on the
+number of visits and on denominators of rational cycles of
+small odd spread. No starting period is specified.
+
+[[theory/g0_cycles/L15439_odd_cycle_stays_up_to_four/_index|L15439_odd_cycle_stays_up_to_four/]]: Stays at odd spread 27/8 force a large minimum or many
+exits in each reduced-period block of a positive integer
+cycle. A second estimate reaches a shrinking gap below
+four. Both use Wu and Wang's logarithm estimate.
+
+[[theory/g0_cycles/L15441_cycle_counts_by_logarithmic_gap/_index|L15441_cycle_counts_by_logarithmic_gap/]]: A lower cutoff d on the absolute logarithmic gap leaves
+O(phi(q) d^(-s)) cycles of reduced denominator q, counting
+both signs and multiplicities, with s below 0.905947.
+This bounds exceptional rows over all repetitions. The
+four-bit crossing test has a coprime ceiling counterexample.
+Exclusion of individual rows remains open.
+
+[[theory/g0_cycles/L15485_all_period_odd_spread_above_three/_index|L15485_all_period_odd_spread_above_three/]]: Every nontrivial positive integer cycle has odd spread
+above 3.11212. At or below this ratio every positive
+rational cycle of least odd period K at least two has
+reduced denominator above K^(1/65536).
+
+[[theory/g0_cycles/L15486_collective_margin_from_return_durations/_index|L15486_collective_margin_from_return_durations/]]: The binary margins of the nontrivial positive cycles sum
+to less than 1/5 using descent below 2^40. For the cycles
+entirely above 2^71 the sum is below 21/400. Neither bound
+excludes arbitrarily small positive margins.
+
+[[theory/g0_cycles/L15499_fixed_distance_bounds_for_odd_spread/_index|L15499_fixed_distance_bounds_for_odd_spread/]]: The largest odd site of a nontrivial positive integer cycle
+exceeds 3.139 times its least site. The exclusion extends
+to rational cycles of small reduced denominator. The proof
+uses fixed Hamming distances and two logarithmic integrals.
+Wider cycles remain possible.
+
+[[theory/g0_cycles/L15500_odd_spread_near_four/_index|L15500_odd_spread_near_four/]]: For a positive integer cycle the least odd period times
+the shortfall of its odd spread from four is bounded by
+a constant times the minimum to the power 0.311649.
+A preprint estimate would make the shortfall smaller
+than the period to the power -0.065 for large periods.
+Larger spreads remain possible.
+
+[[theory/g0_cycles/L15502_cycles_and_escaping_components/_index|L15502_cycles_and_escaping_components/]]: The binary margins of all extra cycles together with
+the maximal logarithmic corrections in all escaping
+components sum to less than 0.136923. This bounds the
+iterated meeting product below 3/2. Equality to 4/3
+remains open.
+
+[[theory/g0_cycles/L15503_total_period_at_high_odd_density/_index|L15503_total_period_at_high_odd_density/]]: Above a fixed odd density greater than log_3 2, bound the
+total period and number of negative rational cycles over
+divisors of one denominator or all denominators up to a
+cutoff. Both orders are attained along a sequence in the
+divisor case. There is no critical endpoint estimate.
+
+[[theory/g0_cycles/L15504_adaptive_slices_for_odd_spread/_index|L15504_adaptive_slices_for_odd_spread/]]: The largest odd site of any nontrivial positive integer
+cycle exceeds 3.14491 times the least. This uses an explicit
+prime estimate, a finite cycle exclusion, and two subset
+sizes chosen from the distances between words. Wider cycles
+remain possible.
+
+[[theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_index|L15507_the_balancing_field_at_the_half_exponent/]]: At the half exponent the nonconstant weight and the
+balancing field have a joint limit over random horizons.
+Counting prime divisors along a narrow strip gives a summable
+bound on large offsets. The centering error tends to zero
+even along exceptional horizons.
+
+[[theory/g0_cycles/L15512_denominators_under_sparse_parity_edits/_index|L15512_denominators_under_sparse_parity_edits/]]: In a least parity word of length n with a diverging but
+sublinear minority count d, the log denominator divided by
+n/d tends to infinity. For sparse edits to a fixed word the
+same conclusion holds under a one-sided tiling condition.
+At small denominators there are restrictions on the odd count
+and an exact expression along a subsequence.
+
+[[theory/g0_cycles/L15513_balanced_edits_and_small_denominators/_index|L15513_balanced_edits_and_small_denominators/]]: For every mixed comparison word, primitive examples at
+the same odd proportion attain log denominator of order
+n divided by the edit distance, even below square root
+distance. For each majority bit there are examples within
+logarithmic factors of the square root bound.
+
+[[theory/g0_cycles/L15514_primitive_weight_below_the_critical_field/_index|L15514_primitive_weight_below_the_critical_field/]]: Below the critical field the logarithm of the primitive
+partition sum divided by the square root of the odd count
+tends to minus infinity. The large-denominator limit holds
+through every fixed multiple of the inverse square root
+window. Primitive balancing fields lie farther below critical.
+
+[[theory/g0_cycles/L15528_signed_differences_of_exponential_labels/_index|L15528_signed_differences_of_exponential_labels/]]: For exponential labels of scale K^(3+o(1)) with errors
+of order K, each nonzero difference has at most
+K^(1/2+o(1)) representations. The estimate extends
+to fixed exponents between two and three.
+
+[[theory/g0_cycles/L15529_minimum_growth_at_bounded_odd_spread/_index|L15529_minimum_growth_at_bounded_odd_spread/]]: If the limiting upper ratio of the greatest to the least
+odd site is at most four, the limiting lower exponent of the
+minimum in the least odd period exceeds 2.532. The table
+reaches ratio 4.74. The bounds use the rational Subspace
+Theorem and give no effective period threshold.
+
+[[theory/g0_cycles/L15530_three_halvings_between_odd_sites/_index|L15530_three_halvings_between_odd_sites/]]: On positive integer cycles with minimum at most K^(3+o(1)),
+limiting upper odd spread four forces the frequency of three
+halvings strictly between 0.0082 and 0.174 even on intervals
+of K^0.999999 odd dates. The bounds extend through spread
+4.77. They leave intermediate frequencies possible.
+
+[[theory/g0_cycles/L15532_convexity_near_odd_spread_four/_index|L15532_convexity_near_odd_spread_four/]]: For sufficiently large least odd period P and odd spread
+at most 4+(log_2 P)^(-5), the ordered dyadic lifts are
+strictly convex even across the end of the list. On arcs
+shorter than a specified multiple of sqrt(P), a sum of
+two lifts identifies the pair. Only O(log log X) distinct
+such periods occur through X.
+
+[[theory/g0_cycles/L15536_minima_at_the_first_coefficient_dip/_index|L15536_minima_at_the_first_coefficient_dip/]]: Classify the real and 2-adic limits of positive rational
+cycle minima returning at the first coefficient dip. Every
+finite limit occurs even at full reduced denominator. Count
+completions with and without cancellation at a fixed prefix.
+
+[[theory/g0_cycles/L15537_cycle_minima_in_a_prescribed_prefix/_index|L15537_cycle_minima_in_a_prescribed_prefix/]]: Count positive rational cycles whose minimum has any prescribed
+admissible parity prefix and lies just below a fixed real value.
+Even with full denominator, their simultaneous real and 2-adic
+limits are exactly the pairs passing all prefix comparisons.
+
+[[theory/g0_cycles/L15538_forced_cancellation_in_short_extensions/_index|L15538_forced_cancellation_in_short_extensions/]]: A single admissible path has arbitrarily late prefixes with
+exponentially many nearby rational cycle minima and no full
+denominator. The free length has order log log of the period.
+The path has irrational 2-adic address.
+
+[[theory/g0_cycles/L15561_lengths_from_comparable_divisors/_index|L15561_lengths_from_comparable_divisors/]]: A bounded list of comparable divisors with least common multiple
+n characterizes lengths attaining both small edit distance to a
+mixed periodic word and small logarithmic denominator, up to a
+fixed length multiplier. The divisors need not be coprime.
+
+[[theory/g0_cycles/L15562_counting_lengths_of_sparse_mixed_words/_index|L15562_counting_lengths_of_sparse_mixed_words/]]: For a fixed mixed comparison word, the minimum sum of edit
+distance and logarithmic denominator divided by the square
+root of the period tends to infinity in natural density.
+At sufficiently large fixed thresholds the exceptional lengths
+have the order of the multiplication table count.
+
+[[theory/g0_cycles/L15564_odd_spread_and_repeated_differences/_index|L15564_odd_spread_and_repeated_differences/]]: For positive integer cycles of least odd period K, minimum
+m, and odd spread S, the product K max(4-S,0) is little o
+of (m/K)^0.4471629. A cubic ceiling on the minimum would
+force S above 4-K^(-0.105674) and many repeated differences
+near four. Neither conclusion excludes all cycles.
+
+[[theory/g0_cycles/L15572_repeated_factors_after_unit_displacements/_index|L15572_repeated_factors_after_unit_displacements/]]: A balanced ceiling word can have a freely rearranged block
+of logarithmic length and one in fifty of its other odd
+positions moved forward by one. Repeated factors force a
+growing denominator. Clusters and residue classes permit a
+block of square root length.
+
+[[theory/g0_cycles/L15573_denominators_at_a_lag_with_few_exceptions/_index|L15573_denominators_at_a_lag_with_few_exceptions/]]: If all but boundedly many cyclic sums of h gaps agree,
+the rational return retains asymptotically all of the log
+conductor at coprime totals. The lag may vary, with no
+displacement bound and either sign. The cutoff is ineffective.
+
+[[theory/g0_cycles/L15582_cancellation_of_prime_powers_at_a_lag/_index|L15582_cancellation_of_prime_powers_at_a_lag/]]: For every lag on a positive integer cycle the sum of the
+logarithms of the common divisors costs at most half the
+total height, up to lower order terms. A smaller bound
+holds outside at most one pair of opposite lags.
+
+[[theory/g0_cycles/L15583_ranks_of_ratios_and_peak_sites/_index|L15583_ranks_of_ratios_and_peak_sites/]]: Every nonzero lag has multiplicative rank at least a
+constant times the square root of the peak bit length.
+On a short window ending at the peak, the sites themselves
+have nearly full rank over every prime field when the
+denominator is small.
+
+[[theory/g0_cycles/L15584_rise_groups_in_positive_cycles/_index|L15584_rise_groups_in_positive_cycles/]]: On a positive cycle count only maximal odd runs of length
+at least two. Their number grows at least as the four-thirds
+power of the log odd period divided by a cube root of a
+second logarithm. Few geometric windows can concentrate
+three quarters of their rises in a fixed number of groups.
+On a finite path one can count only groups above a chosen
+length and charge the remaining rises to the initial height.
+
+[[theory/g0_cycles/L15585_total_excess_of_gap_sums/_index|L15585_total_excess_of_gap_sums/]]: The excess number of gap sums over the balanced count on
+a positive integer cycle is at least a constant times the
+odd period to the power 3/2 divided by the square root of
+its logarithm. The argument allows both signs of rational
+returns with a restricted denominator. Large excess remains open.
+
+[[theory/g0_cycles/L15595_pointwise_mixing_of_parity_numerators/_index|L15595_pointwise_mixing_of_parity_numerators/]]: At a fixed weight and optionally a fixed number of runs,
+count every numerator residue with small relative error
+for moduli of a small positive exponential rate.
+
+[[theory/g0_cycles/L15600_cost_of_sparse_edits_to_a_mixed_word/_index|L15600_cost_of_sparse_edits_to_a_mixed_word/]]: When the edit distance grows sublinearly and tends to infinity, the
+limiting lower bound on cost is four times the baseline rate. The
+lower bound rises to nine times that rate above the square root
+scale. Constructions give upper examples at eight and eighteen.
+
+[[theory/g0_cycles/L15601_counting_states_at_bounded_edit_cost/_index|L15601_counting_states_at_bounded_edit_cost/]]: Counting possible states bounds the number of rational cycles at a
+fixed cost. The estimate uses a dyadic range below the square root
+scale and a uniform bound when both the distance and its
+complementary length scale are large.
+
+[[theory/g0_cycles/L15610_coprime_divisors_at_a_prescribed_ratio/_index|L15610_coprime_divisors_at_a_prescribed_ratio/]]: The number of coprime divisor pairs near a prescribed ratio has a
+sharp exponent in probability. Both factors lie in a growing
+logarithmic window. The result leaves open the critical resolution.
+
+[[theory/g0_cycles/L15611_edit_costs_at_typical_periods/_index|L15611_edit_costs_at_typical_periods/]]: Allowing the edit scale to vary realizes each fixed target at least
+eight times the baseline rate at almost every eligible period. The
+sharp resolution threshold concerns only the prescribed canonical
+family.
+
+[[theory/g0_cycles/L15612_counts_in_three_edit_cost_intervals/_index|L15612_counts_in_three_edit_cost_intervals/]]: Two schedules give exact exponents three, four and five in three
+intervals of edit cost. For every fixed mixed comparison word these
+counts hold at almost every multiple of the primitive root length in
+a growing distance window.
+
+[[theory/g0_cycles/L15613_alternating_edits_and_cycle_counts/_index|L15613_alternating_edits_and_cycle_counts/]]: Alternating insertions and deletions give a cost interval for every
+even counting exponent. This applies to 001 and to periodic
+comparison words containing both 00 and 101. The cost and distance
+windows are simultaneous.
+
+[[theory/g0_cycles/L15620_rational_limits_at_bounded_edit_distance/_index|L15620_rational_limits_at_bounded_edit_distance/]]: A bounded number of edits forces every limiting normalized cost to
+be positive and rational. At each fixed distance the degree that
+survives cancellation also limits the number of independent
+positions.
+
+[[theory/g0_cycles/L15621_cycle_counts_at_integer_and_irrational_costs/_index|L15621_cycle_counts_at_integer_and_irrational_costs/]]: At each fixed integer target at least five, the count over all odd
+fractions has exponent one less than the target along every multiple
+of the comparison length. At certain fixed irrational targets the
+smaller matching exponent holds for almost every eligible period.
+The window shrinks around a positive normalized cost.
+
+[[theory/g0_cycles/L15649_repeated_differences_above_cubic_height/_index|L15649_repeated_differences_above_cubic_height/]]: A nonzero difference between perturbed exponential labels on
+a short arc has at most K^(.244+o(1)) representations when
+the height exponent is at least 5.15. Lower heights above
+cubic scale give a sequence of weaker bounds.
+
+[[theory/g0_cycles/L15650_signed_records_with_unequal_letter_weights/_index|L15650_signed_records_with_unequal_letter_weights/]]: For words in three integer alphabets, unequal probabilities
+of changing letters force repeated signed records. Eleven
+numerical bounds cover the rates used for half-turns.
+
+[[theory/g0_cycles/L15651_hamming_separation_of_shortcut_cycles/_index|L15651_hamming_separation_of_shortcut_cycles/]]: For positive shortcut cycles of odd spread at most 8.08
+asymptotically, every nonidentity cyclic shift changes a
+positive fraction of the parity word. An additional height
+bound raises the cap to 8.16.
+
+[[theory/g0_cycles/L15668_fourth_moment_for_the_exponential_rank_profile/_index|L15668_fourth_moment_for_the_exponential_rank_profile/]]: For the K points 2^(j/K), the fourth moment of the
+normalized exponential sum is at most K^o(1) up to
+radius K^(1301/801), for each integer K. The estimate
+is asymptotic and concerns the exact progression.
+
+[[theory/g0_cycles/L15739_denominators_at_small_total_excess/_index|L15739_denominators_at_small_total_excess/]]: For primitive rational returns near the critical slope,
+small total excess forces a large reduced denominator.
+An elementary bound with exponent 4.09 separates the
+logarithms of two and three on both sides.
+
+[[theory/g0_cycles/L15764_parity_automata_and_cycle_rank/_index|L15764_parity_automata_and_cycle_rank/]]: Any extra positive cycle requires at least 41 states to
+compute its parities from binary indices. Its parity
+Hankel matrix has rational rank at least 456. Both bounds
+use the checked floor of two to the fortieth power.
+
+[[theory/g0_cycles/L15818_matching_paths_with_a_choice_of_clock/_index|L15818_matching_paths_with_a_choice_of_clock/]]: Compare two affine paths on stretches with identical
+steps and different starts. Between stretches the
+paths may take different routes if the changes in
+the chosen clock agree up to sublinear error.
+
+[[theory/g0_cycles/L15819_separate_references_for_marked_intervals/_index|L15819_separate_references_for_marked_intervals/]]: Compare one path to a separate rational reference on
+each of boundedly many intervals. Apply the estimate
+when the reference is given by a short period.
+
+[[theory/g0_cycles/L15820_common_disagreement_sets_for_rotations/_index|L15820_common_disagreement_sets_for_rotations/]]: Bound the measure of dates close to disagreements
+for every offset in a cluster at once. Give sharper
+bounds for small offsets and distinguish four
+readings of a cycle.
+
+[[theory/g0_cycles/L15821_cost_of_periodic_pieces/_index|L15821_cost_of_periodic_pieces/]]: Bound the edit cost of representing a path of distinct
+positive departures by a list of periodic pieces.
+Give a sharp starting height condition and remove
+that condition in the square root bound.
+
+[[theory/g0_cycles/L15822_inverse_distances_over_all_rotations/_index|L15822_inverse_distances_over_all_rotations/]]: Bound the number of rotations near a lap in Hamming
+distance. The sum of inverse powers of all nonzero
+rotation distances tends to zero on growing integer
+laps under the stated bounds.
+
+[[theory/g0_cycles/L15823_residues_of_offsets_times_the_odd_count/_index|L15823_residues_of_offsets_times_the_odd_count/]]: A rotation with few parity changes has a small multiple
+with small displacement. Give power bounds at offsets
+whose product with the odd count has small nonzero
+residue, without assuming coprimality.
+
+[[theory/g0_cycles/L15824_cycle_multiplicities_near_predicted_lines/_index|L15824_cycle_multiplicities_near_predicted_lines/]]: Predict a line from each interval of odd counts.
+Bound the total exceptional multiplicity for all
+translates and obtain a common progression of
+offsets with many parity changes.
+
+[[theory/g0_cycles/L15880_repeated_differences_on_separate_odd_paths/_index|L15880_repeated_differences_on_separate_odd_paths/]]: Four separate odd paths in (M,4M) lose and recover an
+equality of two lift sums. Over ceil(log_3(100M)) steps
+the sharp exponent for the number of disjoint pairs with
+a common difference record is 4-theta-3/theta, where
+theta=log_2 3. The paths need not lie on one cycle.
+
+[[theory/g0_cycles/L15881_longer_radius_for_the_exponential_rank_profile/_index|L15881_longer_radius_for_the_exponential_rank_profile/]]: Assuming Bourgain's Theorem 4 uniformly on smooth
+families, the normalized fourth moment on 2^(j/K)
+stays subpower through radius K^(785/482). Intervals
+of length O(K^(1-kappa)) save K^(3 kappa) through
+exponent 57/35 - 11 kappa/35 for 0 <= kappa <= 1/250.
+
+[[theory/g0_cycles/L15882_short_rank_intervals_from_an_auxiliary_mean/_index|L15882_short_rank_intervals_from_an_auxiliary_mean/]]: For 1/250 <= kappa <= 3/100, the fourth moment
+on short rank intervals saves K^(3 kappa) through
+exponent 57/35 - 4 kappa/9 under Bourgain's uniform
+estimate and the mean theorem of Robert and Sargos.
+
+[[theory/g0_cycles/L15883_signed_targets_and_shapes_on_short_arcs/_index|L15883_signed_targets_and_shapes_on_short_arcs/]]: A fourth moment for the exact rank progression
+bounds signed triples with a prescribed target
+and shapes with two prescribed side intervals.
+Label errors of order K cap the usable frequency.
+
+[[theory/g0_cycles/L15888_total_period_below_half_odd_density/_index|L15888_total_period_below_half_odd_density/]]: For positive cycles with odd fraction at most a fixed a below
+one half and denominators dividing B, the total period is
+O(B^H_2(a)/sqrt(1+log B)). The order is attained even at exact
+denominators. Bounding denominators separately doubles the upper
+exponent.
+
+[[theory/g0_cycles/L15889_denominator_series_for_positive_cycles/_index|L15889_denominator_series_for_positive_cycles/]]: For odd fractions in a fixed range below half or between half
+and the critical density, the count of positive cycles with
+denominators up to B is O(B^(2h)/(1+log B)^(3/2)), where h
+is the maximum binary entropy in the range. The reciprocal
+denominator series converges at exponent 2h.
+
+[[theory/g0_cycles/L15890_parity_mismatches_at_reduced_orders/_index|L15890_parity_mismatches_at_reduced_orders/]]: Through limiting odd spread 6 sqrt(3), shifts of reduced
+order at least three change a positive fraction of the
+shortcut parity word. At reduced order two, few mismatches
+force a height exponent above 3.02. Order one remains open here.
+
+[[theory/g0_cycles/L15891_parity_alignments_with_consecutive_lags/_index|L15891_parity_alignments_with_consecutive_lags/]]: For two or three consecutive nonidentity lags on a shortcut
+cycle, parity mismatches plus changes of lag have a linear
+lower bound at limiting odd spread 4.45 or 4.10 respectively.
+The three-lag case bounds edits with displacement at most one.
+
+[[theory/g0_cycles/L15892_witness_gaps_and_disjoint_translates/_index|L15892_witness_gaps_and_disjoint_translates/]]: On a short arc of a hypothetical positive cycle, many rank
+gaps witness a factor four between marks at a first failed
+equality. Each gap has a shape with many disjoint translates.
+The six rows through odd spread 4.264 assume height bounds
+and a uniform exponential sum estimate.
+
+[[theory/g0_cycles/L15893_witness_times_near_the_largest_odd_site/_index|L15893_witness_times_near_the_largest_odd_site/]]: In a short time window around the largest odd site,
+many distinct time differences have a pair with ratio
+near four and many disjoint terminal translates of a
+witnessing shape. Five rows through odd spread 4.264
+assume height bounds and a uniform exponential sum estimate.
+
+[[theory/g0_cycles/L15895_shapes_with_one_restricted_side/_index|L15895_shapes_with_one_restricted_side/]]: Restrict one opposite-sign side of an exponential
+shape to an interval of length O(K^(1-kappa)) at
+any center. A mixed fourth moment saves K^kappa
+in the shape count under the uniform Bourgain input.
+
+[[theory/g0_cycles/L15896_shapes_with_a_small_side/_index|L15896_shapes_with_a_small_side/]]: Restrict one opposite-sign side of a shape to an
+initial segment of length L. A mean over nonzero
+shifts gives a bound linear in L at every power
+scale, with finer estimates on two ranges.
+
+[[theory/g0_cycles/L15909_rational_cycles_at_fixed_moduli/_index|L15909_rational_cycles_at_fixed_moduli/]]: Construct positive rational cycles integral at any
+fixed finite set of primes. All odd sites have
+quadratic size in the period and the reduced
+denominator can grow as fast as the full determinant.
+
+[[theory/g0_cycles/L15910_odd_marks_and_residue_peaks/_index|L15910_odd_marks_and_residue_peaks/]]: The largest mean residue count divided by the odd count is
+7/13 on the distinct-state envelope and 6/13 after removing
+repetitions and single runs. A peak below the odd count
+suffices to exclude cycles. The peak test passes through 17
+odd steps and remains open in general.
+
+[[theory/g0_cycles/L15912_prime_factors_of_the_raw_cycle_denominator/_index|L15912_prime_factors_of_the_raw_cycle_denominator/]]: For a further positive integer cycle the largest prime in its raw
+denominator exceeds the square root of the odd count divided
+by 47. For a prime power the prime grows exponentially and
+its exponent is at most 9085. Cancellation remains open.
+
+[[theory/g0_cycles/L15927_spacing_at_cycle_crossings/_index|L15927_spacing_at_cycle_crossings/]]: Simultaneous restrictions on predecessors and successors
+give an explicit spacing bound on odd sites x paired
+with 8x+1. A separate period test isolates equality
+at the smallest possible odd peak for a pair.
+
+[[theory/g0_cycles/L15951_counts_at_fixed_prime_support/_index|L15951_counts_at_fixed_prime_support/]]: The complete carry count has a least period determined
+by the orders at the primes and their least common
+multiple. A divisor bound tests full coverage even
+when the modulus has repeated prime factors.
+
+[[theory/g0_cycles/L15965_cosine_peaks_near_rational_anchors/_index|L15965_cosine_peaks_near_rational_anchors/]]: A rational approximation of high precision at one cut limits
+collisions across every rotation of the selected
+necklaces. At 190537 ones and length 301994 the
+maximum count is at most 88 under the stated test.
+
+[[theory/g0_cycles/L15966_the_fourier_cost_of_cycle_majorants/_index|L15966_the_fourier_cost_of_cycle_majorants/]]: Even after cancellation within triangular frequency blocks,
+estimating a full cycle histogram by absolute values costs
+a power of the word count. Polynomial unblocked cost at
+one target requires nearly a grid's worth of total mass.
+
+[[theory/g0_cycles/L16004_dislocation_and_clearing/_index|L16004_dislocation_and_clearing/]]: Test for an integer in a prescribed class and interval at each
+cut of a cyclic parity word. The minimum positive failure count
+has lower limit two on ceiling dates, but is at least three at
+large upper convergents. A larger clearing permits at most 20
+failures on every large ceiling date.
+
+[[theory/g0_cycles/L16006_cycle_ceiling/_index|L16006_cycle_ceiling/]]: A partition of the dates on a lap gives the ceiling
+condition using descent below 294912. Five shifts give
+a bound below one on the sum of the 51/52 powers of
+the odd-site corrections over all extra cycles. A
+two-ended word count gives explicit entropy tails.
+
+[[theory/g0_cycles/L16008_cycle_polynomial_escape/_index|L16008_cycle_polynomial_escape/]]: At fixed gcd of the counts, a long simple positive cycle
+requires high noncyclotomic degree or large spread. For
+summable infinite words, interior controls admit free bits
+while escape requires a positive integer at the maximum.
+
+[[theory/g0_cycles/L16027_extremal_heights_of_mechanical_words/_index|L16027_extremal_heights_of_mechanical_words/]]: The two normalized mechanical sums converge uniformly
+for bounded offsets from an irrational slope. In the cell
+3^K < 2^A < 3^(K+1) the minimum of a positive rational
+cycle is below 0.72385/(2^(A/K)-3) for K >= 10^6 and
+below 0.72139/(2^(A/K)-3) for K >= 10^10. The limiting
+constant is sharp for rational cycles.
+
+[[theory/g0_cycles/L16035_binary_and_ternary_inversions/_index|L16035_binary_and_ternary_inversions/]]: Among distinct odd sites in n shortcut dates there are
+O(n^(4/3)) binary inversions, with O(sqrt(n)) per inner
+site. On a least cycle they correspond to ternary inversions
+of the full list, preserving the outer site. There is no
+restriction on the spread.
+
+[[theory/g0_cycles/L16044_high_cycles_by_bounded_changes/_index|L16044_high_cycles_by_bounded_changes/]]: A unit increase of selected odd shortcut images suffices
+for arbitrarily high cycles. Inside one octave the logarithm
+of the necessary correction cap has order odd period divided
+by the number of changed cycle sites, along upper convergents.
+Matching examples preserve prescribed finite inverse data.
+
+[[theory/g0_cycles/L16050_prime_support_near_an_odd_maximum/_index|L16050_prime_support_near_an_odd_maximum/]]: In the last H/sqrt(ln H) odd returns to a maximum of
+log size H, the prime count is at least
+(4 ln 2 / ln(9/2) - o(1)) H/ln H. The log lcm grows at least as H^(3/2).
+Rational abc gives the latter bound for the log radical
+and a linear prime count on a longer arc.
+
+[[theory/g0_cycles/L16051_occupation_of_disconnected_bands/_index|L16051_occupation_of_disconnected_bands/]]: Almost every logarithmic window of a positive odd cycle
+misses even adaptive unions of intervals of total binary
+log length 1.49 on a positive fraction of dates, with a
+height cutoff. An elementary range uses the period.
+Two scalar moment bounds extend the range.
+
+[[theory/g0_cycles/L16053_regular_lags_at_a_minimum/_index|L16053_regular_lags_at_a_minimum/]]: At a minimum m of a positive odd cycle, only O(m^0.31968)
+lags have halving totals differing by at most one. A local
+version forces pairs near powers of two in long finite paths.
+There is no upper bound assumed on the odd sites.
+
+[[theory/g0_cycles/L16055_paired_paths_in_translated_intervals/_index|L16055_paired_paths_in_translated_intervals/]]: In an interval of length X the number of positive odd starts
+admitting a long string of paired blocks is O(X^(31/160)),
+uniformly in the location, on the rational Subspace Theorem.
+With a separate logarithm bound this forces a power of the
+block count in the odd spread of paired cycles.
+
+[[theory/g0_cycles/L16066_sharp_spread_of_cyclic_residues/_index|L16066_sharp_spread_of_cyclic_residues/]]: On a nonzero cyclic residue path with a zero step the least
+possible normalized spread is 49/179. Up to 83/300 only a
+six-step path and its reflection occur. The smaller spread
+tests for subcritical carries are equivalent to excluding
+another positive integer cycle.
+
+[[theory/g0_cycles/L16073_closure_of_rational_cycles/_index|L16073_closure_of_rational_cycles/]]: Positive rational cycles approximate exactly the real and
+2-adic paths above a floor, with independent 3-adic unit
+and finite-prime data. The closure persists under the
+odd-run valuation bound and prescribed divisibility of the
+least-period determinant.
+
+[[theory/g0_cycles/L16079_occupation_near_the_cycle_minimum/_index|L16079_occupation_near_the_cycle_minimum/]]: Above an explicit length, more than 6.57 percent of odd
+sites exceed twice the cycle minimum, and more than 5.13
+percent miss any octave starting at most sixteen times
+that minimum. Eventually the minimum is below 96.4 percent
+of the balanced rational value. There is no bound on peaks.
+
+[[theory/g0_cycles/L16080_octave_visits_and_the_full_ascent/_index|L16080_octave_visits_and_the_full_ascent/]]: In an odd cycle, subtract the cost of climbing from the
+minimum to the maximum from the time outside any octave.
+The remainder dominates both log K and K divided by the
+log of the maximum. The bound uses the Subspace Theorem
+and gives no effective threshold.
+
+[[theory/g0_cycles/L16081_weighted_cycle_windows/_index|L16081_weighted_cycle_windows/]]: At minimum at least 2^71 a weighted count of odd windows
+excludes 1,519 of 7,342 candidate pairs through 10^13 odd
+sites. A separate bound subtracts a fixed fraction of the
+odd count from a rotation estimate at every large period.
+Neither test establishes existence at the other pairs.
+
+[[theory/g0_cycles/L16082_denominators_near_odd_spread_two/_index|L16082_denominators_near_odd_spread_two/]]: In positive rational cycles with odd spread at most two
+plus a vanishing excess, the denominator grows faster
+than every power of the shortcut period. A second bound
+for either sign assumes a growing least absolute odd site.
+
+[[theory/g0_cycles/L16083_denominators_below_odd_spread_three/_index|L16083_denominators_below_odd_spread_three/]]: On rational cycles of either sign and sufficiently large
+least shortcut period A, odd spread at most 3 minus
+A^(-1/20000) forces the reduced denominator above A^(8/5).
+The argument allows repeated ranks and gives no explicit
+period threshold.
+
+[[theory/g0_cycles/L16084_exponent_word_entropy_at_subpolynomial_spread/_index|L16084_exponent_word_entropy_at_subpolynomial_spread/]]: On positive integer cycles of subpolynomial odd spread,
+a cubic ceiling on the minimum in the reduced period
+forces at least 4 log_2(3)/9 bits per gap in the limit
+through three quarters of log_3 of the full odd period.
+The bound uses fixed-dimensional separation.
+
+[[theory/g0_cycles/L16089_pair_spread_of_integer_cycles/_index|L16089_pair_spread_of_integer_cycles/]]: On a nontrivial positive integer cycle, every orbit of the
+square of the shortcut map has maximum greater than three
+times its minimum. A floor rule for the numbers of odd
+departures in successive pairs of steps is impossible.
+
+[[theory/g0_cycles/L16090_many_cycles_at_one_small_denominator/_index|L16090_many_cycles_at_one_small_denominator/]]: At any fixed limiting odd density strictly between zero and one,
+many primitive cycles share one exact denominator. Its bit
+length grows as the square root of the period up to logarithms.
+A strip around their slope excludes shorter returns at that
+denominator. The same exponents give the primitive gcd moment rates.
+
+[[theory/g0_cycles/L16110_equal_digit_counts_in_any_order/_index|L16110_equal_digit_counts_in_any_order/]]: Sample a positive odd path in any order of size, with the
+same local binary counts, ends, and residues at every sample.
+Two consecutive laps can match all padded counts to the lap
+width without a repeated integer.
+
+[[theory/g0_cycles/L16121_short_windows_on_odd_paths/_index|L16121_short_windows_on_odd_paths/]]: Odd windows almost contained in a band of ratio 16/3
+have a common set of first visits of size O(V^0.497).
+The lower edge can vary up to V. This bounds periods
+at that spread. Finiteness needs a separate irrationality
+exponent hypothesis.
+
+[[theory/g0_cycles/L16161_periodic_excess_clock/_index|L16161_periodic_excess_clock/]]: Four ways to partition the dates on a lap bound the total
+binary excess of all nontrivial cycles below 0.275038819861.
+The calculation uses descent below 3 times 2^33 and counts
+nine extra parity bits at a cut determined by the site.
+
+[[theory/g0_cycles/L16162_periodic_site_exponent/_index|L16162_periodic_site_exponent/]]: There is a growth exponent below 0.9493 for the number
+of periodic sites through X. The proof compares pairs of
+trajectories across four blocks. It gives convergence of
+the sum of the binary excesses to power 0.9493.
+
+[[theory/g0_cycles/L16163_period_and_odd_range/_index|L16163_period_and_odd_range/]]: The least site on an extra cycle is below the sixteenth
+power of its odd count p, and below p^4 for p<2^512.
+The largest odd site exceeds the least by a factor
+greater than 2^(109/100).
+
+[[theory/g0_cycles/L16164_height_and_mechanical_edits/_index|L16164_height_and_mechanical_edits/]]: In every nontrivial positive integer cycle the normalized height
+at odd departures exceeds 1.27 somewhere and reaches one at
+more than one rank in 34. Rational returns satisfy edit and
+exchange bounds against mechanical words. These tests leave
+larger heights possible.
+
+[[theory/g0_cycles/L16165_phase_order_of_cycle_words/_index|L16165_phase_order_of_cycle_words/]]: Neighboring phases constrain the height and Hamming distances
+of rational lap words. On upper convergents with coprime counts
+and polynomial denominator the distance grows at least as the
+10/93 power of the period. The tests allow large distances.
+
+[[theory/g0_cycles/L16166_two_ends_of_ceiling_rays/_index|L16166_two_ends_of_ceiling_rays/]]: On the positive rational ceiling a count at fixed reduced
+denominator gains a logarithmic factor from constraints
+near both ends of a parity word. This gives summable
+denominator weights across directions for every positive
+excess cutoff. It allows an integer cycle.
+
+[[theory/g0_cycles/L16167_radial_gap_polynomial/_index|L16167_radial_gap_polynomial/]]: A radial integral bounds cyclotomic cancellation at the
+reduced period. Small residual degree forces large logarithmic
+odd range on long integer cycles. The alternatives do not
+exclude a second cycle.
+
+[[theory/g0_cycles/L16168_parity_words_from_excursions/_index|L16168_parity_words_from_excursions/]]: The climb from a cycle minimum and the final descent force
+distinct parity words. A second bound relates the common
+divisor of the period and odd count to Fourier phases and
+words near the minimum. It assumes a simple integer lap.
+
+[[theory/g0_cycles/L16169_cancellation_on_ceiling_words/_index|L16169_cancellation_on_ceiling_words/]]: Moving selected odd dates one step gives primitive words on
+the period ceiling. An exact formula allows the reduced
+denominator to lose almost all its bits. These positive
+rational returns have denominator greater than one.
+
+[[theory/g0_cycles/L16185_incoming_cost_of_periodic_sites/_index|L16185_incoming_cost_of_periodic_sites/]]: The sum of the binary excesses of all extra cycles to
+power 49/50 is below 0.94. The proof maximizes over
+incoming odd paths and charges three sets of forward
+dates. It checks descent on units below 3^13 times 2^18.
+
+[[theory/g0_cycles/L16186_high_moments_of_periodic_sites/_index|L16186_high_moments_of_periodic_sites/]]: Order-eleven moments of differences between parity words
+give a growth exponent below 0.9090 for periodic sites.
+A direct separation proof handles the joint observations.
+The limitations on local pair counts apply only to the
+specified estimates.
+
+[[theory/g0_cycles/L16187_odd_range_and_cycle_minimum/_index|L16187_odd_range_and_cycle_minimum/]]: The minimum m of an extra cycle with p odd sites is
+below p^(111/20), and below p^3 for p<2^4096. The odd
+sites span more than 1.28 bits of logarithmic height.
+The proof averages over 665 consecutive starting sites.
+
+[[theory/g0_cycles/L16191_spread_from_eight_sums/_index|L16191_spread_from_eight_sums/]]: Eight aligned odd labels distinguish multisets in a narrow height
+band. On any positive integer cycle other than one and two, the
+maximum odd height exceeds 1.409 and more than one eighteenth of
+the odd departures have height at least one.
+
+[[theory/g0_cycles/L16192_response_gap_on_integer_cycles/_index|L16192_response_gap_on_integer_cycles/]]: On growing nontrivial positive integer cycles the overlap between
+the normalized row and column energies of the cyclic inverse stays
+below the mechanical rational limit by more than 0.0026.
+
+[[theory/g0_cycles/L16193_phase_edits_and_rational_counts/_index|L16193_phase_edits_and_rational_counts/]]: Positive rational ceiling cycles with polynomially bounded
+denominator require many edits from every mechanical word.
+Counting across denominators gives summable weights even
+at twice the binary entropy of the limiting odd frequency.
+
+[[theory/g0_cycles/L16194_two_logarithms_and_reduced_period/_index|L16194_two_logarithms_and_reduced_period/]]: A two-interval integral gives an explicit separation for
+integer combinations of ln 2 and ln 3. The asymptotic
+growth of its clearing factor gives an exponent strictly
+below 33/8. On the ceiling the reduced period eventually
+exceeds the odd count to power 8/41.
+
+[[theory/g0_cycles/L16195_active_phases_and_denominator_growth/_index|L16195_active_phases_and_denominator_growth/]]: For a ceiling word of short excess width, the number
+of active roots of unity determines the leading logarithm
+of the reduced return denominator. The lower asymptotic
+for primitive words with growing common divisor is sharp.
+For primitive words with prime-power common divisor a wider
+window suffices for an exponential lower bound in the odd count.
+
+[[theory/g0_cycles/L16196_roots_and_odd_range/_index|L16196_roots_and_odd_range/]]: For ceiling words under either of two degree conditions,
+a small denominator forces a large log range. The range
+also depends on how many residual roots lie near one.
+Every sufficiently long nontrivial positive integer cycle
+in least period has residual degree above p^(8/41) or odd
+log range above p^(4/41).
+
+[[theory/g0_cycles/L16209_christoffel_words_in_both_orientations/_index|L16209_christoffel_words_in_both_orientations/]]: Subbarao classifies integer returns built from Christoffel
+words with slopes on one side of log base three of two. Each
+block may be reversed. An elementary proof gives a larger
+lower bound for the rational denominator.
+
+[[theory/g0_cycles/L16226_paired_sites_on_a_short_odd_interval/_index|L16226_paired_sites_on_a_short_odd_interval/]]: If the greatest odd site is less than ten times
+the least, all x paired with 8x+1 are 71 modulo 96.
+Their count gives a superlinear lower bound on the excess
+of the maximum over nine times the minimum.
+
+[[theory/g0_cycles/L16227_integer_spacing_and_the_mean_reciprocal/_index|L16227_integer_spacing_and_the_mean_reciprocal/]]: Distinct successive odd sites above m have mean
+m/x at most 1/(2 ln 2) minus 1/10 in the limit
+if m grows at most quadratically in their number,
+up to subpowers.
+
+[[theory/g0_cycles/L16231_sharp_denominators_for_primitive_critical_products/_index|L16231_sharp_denominators_for_primitive_critical_products/]]: Matching order for denominators at the critical
+weight. The lower bound holds also for arbitrary
+pairs of balanced words of distinct slopes and for
+arbitrary words with a repeated longest block, under
+a bound on the sum of absolute slope errors.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

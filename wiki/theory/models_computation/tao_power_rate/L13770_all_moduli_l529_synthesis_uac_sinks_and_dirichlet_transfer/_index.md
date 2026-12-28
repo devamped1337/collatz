@@ -167,7 +167,7 @@ depends_on:
   - L13759
   - L13769
 created: 2026-12-10T07:17:00Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-24T11:25:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer
@@ -408,6 +408,11 @@ ballot counting with zero Mazur imports:
 - Clause (a) lifts all four relative densities, the uniform-in-$V$ barrier mass
   $O(V^{-0.056032})$, and every clause of `L13757(a1)`–`(a3), (b1)` plus
   proportional-band equivalences to arbitrary eligible moduli $B \ge 1$.
+  The lower bound for invariant sets in
+  [[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614]]
+  (tier 0) gives item 1 of Clause (a2) on $3x + 1$, for universal
+  $1$-hitting and for bounded orbits, from the predecessor count of `L14132`
+  and `L13769(b1)`, without `L13707`.
 - Clause (b) turns `L13769`'s ballot counting into an explicit quantitative
   modulus $F_g$ comparing unrestricted and single-AP physical first-entrance
   laws at the **exact same** $(R, M, H, S)$, showing global and single-AP UAC

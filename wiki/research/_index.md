@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-27T05:30:29Z
 ---
 
 # research
@@ -67,8 +67,9 @@ kill.
 
 [[research/g2_original_source_carry/_index|g2_original_source_carry/]]: A fixed-J9 route to L528: conditional carry consumers, completed coordinates, exact finite failures, and an open charge for changing rational centers.
 
-[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: Map of open kills L526-L529 and the even-step linear floor (reports,
-derives nothing): targets at 1 - log_3 2; proved ceilings and dead-end
+[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: Map of open kills L526-L529 and the even-step linear floor, with
+derivations for rational controls and prefix lattices. Targets at
+1 - log_3 2, proved ceilings and dead-end
 kill-gates across norm, multi-octave, dual-lattice, Pade, Cheeger, CRT,
 Syracuse, Dirichlet, upper-relaxation, and Farkas methods; forty routes
 tried; open statements; live open doors and six post-barrier routes;

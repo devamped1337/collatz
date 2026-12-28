@@ -4,7 +4,7 @@ desc: "The sound half-period decoder consumer and an exact full-E counterexample
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/antiperiod_admission/half_consumer
@@ -60,6 +60,7 @@ extends this exact mechanism to arbitrary original period and normalized
 minimum, while checking every eligible half cut. Its
 [[theory/g0_cycles/L11669_conditional_single_loop_exclusion/_index|single-loop ordinary exclusion]]
 requires the full H information and explicit additional inputs.
+[[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] supplies those inputs from claims on file.
 
 **Verification.** The argument and witness are author-recorded. The
 [[research/g0_cycles/nonaffine_words/antiperiod_admission/evidence/_index|portable replay]]

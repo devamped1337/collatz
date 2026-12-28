@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/entry_crossing_run_ledger_l330/doors/capacity_composition_lp
@@ -66,6 +66,10 @@ earlier record: a cap on either band ALONE leaves the LP value at its
 sign-blind unbounded optimum -- demand simply relocates into the
 uncapped band -- so a single-band cap buys nothing through this
 harness.
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) caps all entries of level j, hence both bands together, at
+2^j/j^3 for every j >= 642, so the harness has its input; no run of the
+LP with that input is on file.
 Both live edges are entry-COUNT statements: they belong to the
 spray residual carried as the spray_chain_pinning program door on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]].

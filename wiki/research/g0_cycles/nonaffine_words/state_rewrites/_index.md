@@ -4,7 +4,7 @@ desc: "State-dependent word rewrites with complete conductor preservation and or
 tags: []
 sources: []
 created: 2026-10-28T20:12:26Z
-updated: 2026-10-28T23:34:10Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/state_rewrites
@@ -94,6 +94,7 @@ when the target clock is unrestricted. Its flexible smaller-period
 repair is tested but open. Under the explicit logarithmic hypothesis in
 [[theory/g0_cycles/L2824_balanced_state_exclusion/_index|L2824]], the three
 specified balanced families are all nonordinary; arbitrary block orders
-are not excluded. [[theory/g0_cycles/L2826_nonanalytic_state_bridge/_index|Power
+are not excluded. [[theory/g0_cycles/L14602_unconditional_balanced_state_exclusion/_index|L14602]] excludes the three families with no
+logarithmic hypothesis. [[theory/g0_cycles/L2826_nonanalytic_state_bridge/_index|Power
 state maps]] remove an analytic return-density restriction once both
 cycles are supplied, while leaving target selection unresolved.

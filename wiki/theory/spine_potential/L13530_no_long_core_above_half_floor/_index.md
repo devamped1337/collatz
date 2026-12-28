@@ -6,7 +6,7 @@ desc: |
   Nonexistence would give slope 16/7 and L527 by L13529. By L15000
   an exponent below 1/2 in the count by bit length suffices for
   L527 and every slope strictly above 16/7. The proved upper
-  exponent is 0.96446, below the 0.96664 limit of separate
+  exponent is 0.9628 (L14646), below the 0.96664 limit of separate
   fourth moments. One free block gives a limit near 0.95.
   Independent parities predict no large y. None occurs below 2^40.
 tags: []
@@ -25,7 +25,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor
@@ -59,7 +59,7 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
 
 | The exponent of `D(h)` | Value | What kind of statement |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.96446`; at most `0.97518` by an elementary argument | theorems: L13537; clause (d) of L13533 for `0.9654`; clause (b) of L13532 for `0.96928`; and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
+| Proved, with a published theorem as the only outside input | at most `0.9628`; at most `0.97518` by an elementary argument | theorems: L14646; L13537 for `0.96446`; clause (d) of L13533 for `0.9654`; clause (b) of L13532 for `0.96928`; and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
 | The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of the calculation of L13532, in outline on its card; the first row is below it |
 | Enough for every slope above `16/7` and L527 | any value below `1/2` | a threshold: clause (b) of L15000; that of clause (b) of L13529 is `21/64 = 0.328125` |
 | The least that one block of free parities can give | about `1 - eta = 0.9499...` | the ceiling of the method of one window |
@@ -91,6 +91,8 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
   runs the same estimate at the horizon `171/100`, with the moments of
   blocks of 8, 14 and 16 letters and a finer clock, and gets
   `0.96446`.
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) takes the local count from clause (2) of L14538 and gets `2407/2500 = 0.9628`]];
+  its constant is not effective either.
 - **The row of the ceiling.** In L13532 the second window is paid by
   the additive energy of four chunks, each bounded apart from the
   others. A bound of that form cannot give less than `(1 + 2E)/3`,
@@ -173,9 +175,11 @@ has to use the score of the core. With a prescribed stretch of
 ## Current standing
 
 Open. Nothing proved excludes one start, and nothing proved brings the
-exponent of `D(h)` below `0.96446`. The implication from the claim to
-L527 is proved, at tier 0, on the cards of L13529 and L13523. The
-partial results above are author-recorded.
+exponent of `D(h)` below the `0.9628` of
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0)]].
+The implication from the claim to L527 is proved, at tier 0, on the
+cards of L13529 and L13523. The partial results above are
+author-recorded.
 
 A y of the claim cannot have an orbit that reaches 1 with fewer than
 `16 b(y)` odd terms. Every start in the confirmed tables of delay

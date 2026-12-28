@@ -333,6 +333,112 @@ to that set. The proof in \cref{class_supply_completion} uses T2
 and the separation estimate T3.
 \end{proof}
 
+\subsection{First visits below a ceiling}\label{sec:first_visit_ceiling}
+
+The lower bound in T4 keeps every earlier site above a tilted
+multiple of the target. When a visit must take place in a
+finite interval we also need an upper bound. An odd start
+necessarily rises on the first shortcut step. We can make
+this first image even and keep every later site below the start.
+
+\begin{corollary}[Two height bounds]\label{first_visit_two_heights}
+Fix $A,c'>0$ and $0<\lambda<\gamma=1-\theta/2$. There is a
+$\rho_0>0$ with the following property. Let $y\in U_3$,
+$|H-2n|\le A\sqrt n$, $N=H-\theta n$, and
+$2^{-c'\sqrt n}\le\zeta\le1/4$. Prescribe any class modulo
+an odd $q\le2^{\rho_0 H}$. For all sufficiently large $n$,
+at least $c\zeta2^N/(q\sqrt n)$ starts $x$ in this class
+with $x\equiv1\bmod4$ satisfy
+\begin{gather*}
+ T^Hx=y,\qquad J_H(x)=n,\qquad
+            (y-\zeta)2^N<x<y2^N,\\
+ T^t x>2^{(H-t)/16}y\quad(0\le t<H),\qquad
+ T^t x<2^{-\lambda t}x\quad(2\le t\le H).
+\end{gather*}
+The constants and threshold depend only on the fixed data.
+The upper exponent cannot reach $\gamma$, since
+$T^2x=(3x+1)/4>2^{-2\gamma}x$.
+\end{corollary}
+
+\begin{proof}
+Choose $\eta>0$ so that $\mu=1-(1/2+\eta)\theta>\lambda$.
+Take a fixed large integer $M$ and divide the parity word
+into blocks of length $l=\lfloor H/M\rfloor$ until fewer
+than $32l$ bits remain. Require
+\[
+ 32/M<\gamma-\lambda,\qquad
+ 1/M<\gamma/4,\qquad \theta/M<\delta_4\gamma/4
+\]
+with $\delta_4$ from \cref{fa_trivial_class}. For block $j$
+counting from one put $d_j=b K^{j-M}l$, where
+$K\ge2$, $(\ln3)/(K-1)<2\eta$, and $0<2\theta b<\mu-\lambda$.
+Require every prefix and suffix of length $r$ in that block
+to contain at most $(1/2+\eta)r+d_j$ ones. Among all binary
+words of length $l$ the fraction failing this test is at most
+\[
+             2\sum_{r\ge1}e^{-2(\eta r+d_j)^2/r}
+                     \ll_\eta e^{-4\eta d_j}.
+\]
+We must estimate separately how many of these words can occur
+on a path to $y$.
+
+In the first block prescribe a one and then $R-1$ zeros for
+large fixed $R$. Require every prefix of length $r\ge R$ to
+have at most $(1/2+\eta)r$ ones. The conditional failure
+fraction is at most $\sum_{r\ge R}e^{-2\eta^2 r}<1/4$.
+A further fraction below $1/4$ fails $|2i-l|\le C\sqrt H$
+for the block count $i$ if $C$ is large. The original block
+test fails on a vanishing fraction even after the prescription.
+For each of the remaining $\gg2^l$ words impose its binary
+class as well as the class modulo $q$. Apply \cref{fa_trivial_class}
+with $\epsilon=1/2$, increasing the central range constant
+as needed. Indeed
+\[
+ N_L=N-l+\theta i>\gamma H/2,\quad
+ \log_2(3^i q)\le\theta l+\rho_0 H<\delta_4 N_L,\quad
+ 2^l q\le2^{N/2}
+\]
+for small enough $\rho_0$ and large $H$. This supplies the
+stated order of starts with the lower height bound.
+
+Suppose the first failed block is $j\ge2$. Fix the number
+$i$ of ones in the preceding $t=(j-1)l$ bits. Set
+\[
+ z=T^t x,\quad p=t-\theta i,\quad v=N-p,\quad
+                         D=\sum_{k<j}d_k<d_j/(K-1).
+\]
+The offset of the suffix from $z$ is between zero and $\zeta$,
+since deleting a prefix only removes nonnegative terms.
+Thus $z$ lies in an interval of length $\zeta2^v$. As
+$2^v y\ge z>2^{(H-t)/16}y$, we have $v>(H-t)/16\ge2l$.
+Each failed word restricts $z$ to one class modulo $2^l$,
+and $\zeta2^{v-l}\to\infty$. There are therefore
+$O_\eta(\zeta2^v e^{-4\eta d_j})$ possible $z$.
+
+Conversely, each suffix of length $r$ of the preceding
+$t$ bits has at most $(1/2+\eta)r+D$ ones. As in
+\cref{ll_guarded_words}, the bit at distance $r$ contributes
+$O(3^D2^{-\mu r})$ to the offset. Thus $z-2^{-p}x=O(3^D)$.
+Also $p\ge\mu t-\theta D>0$. Each $z$ gives $O(2^p3^D)$
+possible $x$. Summing over counts and blocks costs
+\[
+ \ll H\zeta2^N\sum_{j=2}^M e^{-2\eta d_j}
+                   =o\big(\zeta2^N/(q\sqrt n)\big),
+\]
+after decreasing $\rho_0$ if necessary, since $d_2/H$
+tends to a fixed positive number.
+
+For the retained paths $T^t x/x\le(4/3)2^{-t+\theta J_t(x)}$
+by the terminal affine formula. At $t=2$ use instead
+$(3x+1)/(4x)\to3/4$ uniformly. From $3$ through $R$ the count
+is one. Through the first block it is then at most
+$(1/2+\eta)t$, and from $t=l$ through the last complete block
+at most $(1/2+\eta)t+2bl$. Thus $\mu-2\theta b>\lambda$
+gives the upper bound for $R$ and then $H$ large enough.
+In the remaining segment use $T^t x\le2^{H-t}y$ and
+$32/M+\lambda<\gamma$.
+\end{proof}
+
 The rest of this section needs only the unrestricted count.
 
 \subsection{Removing repeated visits}
@@ -613,8 +719,8 @@ For every positive integer $y$ the limits
 \[
  B_y(I)=\lim_{l\to\infty}\sum_h D_l^I(h;y)
 \]
-are the interval masses of a finite atomless measure on $[0,M_s]$.
-On its support $d_y(U)\ge\max(D_*,\exp(-M_s/y))$. Uniformly in $y$,
+give a finite atomless measure on $[0,M_s]$. Its support
+satisfies $d_y(U)\ge\max(D_*,\exp(-M_s/y))$. Uniformly in $y$,
 \[
  B_y(\R)\ll1,\qquad
  B_y(I)\ll w_I(1+\log_2(1/w_I))\quad(0<w_I=|I|\le1).

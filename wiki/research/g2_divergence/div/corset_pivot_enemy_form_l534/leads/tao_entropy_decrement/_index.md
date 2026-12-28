@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
@@ -185,7 +185,10 @@ shelf — exponential sums only — has no home for it either]].
 `R_j = O(2^j / (j (log2 j)^{2+eps}))` pays
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547(e), the sharpened
 closing cap, whose fence names `R_j` as the sole open residual]] and
-delivers the reciprocal-sum floor on that orbit directly. The floor itself is
+delivers the reciprocal-sum floor on that orbit directly;
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves `R_j <= 2^j/j^3` for every `j >= 642`, which has that shape.
+The floor itself is
 already supplied on every divergent orbit by
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
 kernel-checked), so such a bound would give it a second route, not its last

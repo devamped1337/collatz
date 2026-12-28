@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:28:02Z
-updated: 2026-10-07T20:51:20Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification
@@ -36,7 +36,12 @@ carries the scope note. Everything else in K4's warrant chain
 (block form, Theorem P, monotonicity, encoding necessity) is proved
 in _proof.md, the block form and the pumping mechanics also
 machine-checked by the evidence; the twelve UNSAT verdicts are the
-one recorded-not-re-run link.
+one recorded-not-re-run link. The conclusion drawn from them, that no
+P1 certificate has at most four states, has a second proof that does
+not use them:
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0) excludes P1 certificates with any number of states. The
+verdicts themselves are not re-established by it.
 
 **Acceptance bar.** Any re-establishment must show: for every
 m in [39, 51), NO complete 4-state DFA satisfies the family

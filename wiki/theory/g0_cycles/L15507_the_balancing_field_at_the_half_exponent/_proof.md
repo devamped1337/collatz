@@ -1,0 +1,424 @@
+---
+name: theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_proof
+desc: |
+  A lattice area bound controls noncollinear hits. Short
+  differences control hits on a line. Two prime cutoffs depend
+  on the deviation, and the moments use both random exponents.
+  A separate derivative estimate gives deterministic centering.
+tags: []
+sources: []
+created: 2026-12-26T09:40:33Z
+updated: 2026-12-26T09:40:33Z
+---
+
+# theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_proof
+
+***
+
+We prove [[theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_index|L15507]]. Use the card's notation and the
+arithmetic reduction of [[theory/g0_cycles/L15419_primitive_pressure_and_critical_selection/_index|L15419]]. Since
+$3/2<\theta<8/5<\sqrt3$,
+$$
+ S(\theta)>S(3/2)=3g/2-h>g/2,\qquad
+ (\theta-1)\lambda=g/2-\log\theta>0.
+$$
+Thus $\beta>0$, the maximum of $S(x)-\beta h(x-1)$ on
+$[1,\theta]$ occurs at $\theta$, and its value is $g/2$.
+In particular $S(x)/g$ stays above $1/2$ by a fixed margin
+on the selected rows $(\theta-\xi)r<K<\theta r$.
+
+## The arithmetic sum at every horizon
+
+For $r\le K<\theta r$ and $W$ uniform modulo $D=3^r-2^K$ put
+$M_z(D)=\mathbb E\gcd(W,D)^z$. Then $M=M_{1/2}$. The local
+factor at $p^b\parallel D$ is
+$$
+ 1+(1-p^{-z})\sum_{i=1}^b p^{i(z-1)}
+$$
+by independence across primes and summation of valuation tails. At $z=1/2$ this becomes
+$1+p^{-1/2}-p^{-(b+1)/2}$. Its logarithm is zero for $b=0$,
+at most $p^{-1/2}$ always, and $\gg p^{-1/2}$ for $b\ge1$.
+
+For $|z-1/2|\le r^{-1/2}$ and large $r$, the local logarithm
+and its derivative in absolute value are $O(p^{z-1})$ and
+$O(p^{z-1}\log p)$ respectively. This follows by summing the
+geometric series and its derivative, since $D$ is prime to six
+and $p^{z-1}\le5^{-1/4}$ at each prime divisor.
+We use $\#\{P\le p<2P\}\ll P/\log(2P)$ for $P\ge2$, by taking
+logs of $\binom{2n}n\le4^n$ with $n=\lfloor P\rfloor$ and
+allowing the boundary integers.
+
+For $p\le r$, $p^{z-1}\ll p^{-1/2}$. Sum trivially through
+$\sqrt r$ and then in dyadic intervals using the prime bound.
+For $p>r$ use $p^{z-1}\le r^{z-1}\ll r^{-1/2}$ and
+$\sum_{p\mid D}\log p\le gr$. Thus uniformly in the rows
+$$
+ \log M_z(D)\ll H_r,\qquad |\partial_z\log M_z(D)|\ll\sqrt r .
+                                                                    \tag{2}
+$$
+By [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], $\|r\theta\|\gg r^{-133/10}$,
+where $\|\cdot\|$ is distance to the nearest integer. Hence
+$\log D=gr+\log(1-2^{K-\theta r})=gr+O(\log r)$.
+
+Write
+$$
+ F_r(t)=\sum_{(\theta-\xi)r<K<\theta r}
+       N_{r,K}e^{-\beta h(K-r)}D^t M_{-t}(D).
+$$
+Its value at $t_c$ is $A_r$. By $N_{r,K}\le e^{rS(K/r)}$ and
+the maximum computed above, (2) gives $\log A_r\le C H_r$.
+L15419 gives $A_r\gg r^{-C}$. The logarithmic derivative of
+$F_r$ averages the row derivatives
+$\log D-\partial_z\log M_z(D)|_{z=-t}$. Thus
+$$
+ |\log A_r|\ll H_r,\qquad
+ (\log F_r)'(t)=gr+O(\sqrt r)\quad(|t-t_c|\le r^{-1/2}).
+                                                                    \tag{3}
+$$
+
+By L15419 the log ratio of high to low differs from $\log F_r$
+by $O(e^{-c r^\alpha})$ throughout this interval for some
+$c,\alpha>0$. Its endpoint signs are opposite since the main
+change from $t_c$ in either direction has magnitude $g\sqrt r$,
+whereas $H_r=o(\sqrt r)$. Hence the unique balance lies inside.
+Now $\log F_r(t_r)=O(e^{-c r^\alpha})$, so (3) gives
+$|t_r-t_c|\ll H_r/r$. Integrating the error in (3) over this
+distance proves $gr(t_r-t_c)=-\log A_r+O(1/\log r)$.
+
+For $s=\theta r-K>0$ the arithmetic row at $t_c$ is exactly
+$$
+ u(K,r)e^{-\lambda s}(1-2^{-s})^{-1/2} M(D).                     \tag{4}
+$$
+Indeed $u(K,r)=p_0^r q_0^{K-r}N_{r,K}$,
+$-\log q_0=S'(\theta)$, and
+$-\log p_0-(\theta-1)\log q_0=S(\theta)$.
+The [[theory/g0_cycles/L15420_the_law_of_the_balancing_field/_proof|ballot argument in L15420]] only uses
+the walk at $p_0$. It gives
+$$
+ K^{3/2}u(K,r)\ll(1+s)^C,\qquad
+ K^{3/2}u(K,r)=\frac{V(s)}{\sqrt{2\pi p_0 q_0}}+o(1)
+ \quad(0<s\le\log^3 K),                                         \tag{5}
+$$
+with uniform error in the latter range, and $V(s)\ll1+s$.
+
+By (2) and (4), selected rows with $s\ge C_1 H_r$ have total
+arithmetic weight at most $O(r\exp((C_2-\lambda C_1)H_r))$,
+using $u(K,r)\le1$. The actual weight in **each** selected row
+is at most twice its arithmetic weight for large $r$ by
+[[theory/g0_cycles/L15418_cancellation_after_every_prefix_test/_index|L15418]] at $z=1/2$, with the entire
+word free. Outside the selected rows the high weight is
+$O(e^{-c r})$ by the [[theory/g0_cycles/L15419_primitive_pressure_and_critical_selection/_proof|sector bound in L15419]],
+equation (2) there. The total high weight is asymptotic to
+$A_r\gg r^{-C}$. Taking $C_1>C_2/\lambda$ proves the claimed
+conditional estimate.
+
+## Counting hits of each prime
+
+For primes $p>3$ let $d_p$ be the order of the subgroup
+generated by two and three modulo $p$. Write $\sum_P$ for
+the primes $p>3$ in $[P,2P)$ with $P\ge2$. We need
+$$
+ \#\{P\le p<2P:p>3,\ d_p\le L\}
+     \ll\frac{L^{3/2}}{\log(2P)}\quad(L\ge1),\qquad
+ \sum_P\frac1{d_p}\ll\frac{P^{1/3}}{\log(2P)}.                  \tag{6}
+$$
+Indeed the products $2^a3^b$ for $0\le a,b\le\lfloor\sqrt L\rfloor$
+outnumber the possible values modulo any prime counted on the
+left. Cancel common powers in a collision. Only the exponent
+differences matter, giving $O(L)$ possible nonzero integers
+divisible by such primes, each of absolute value at most
+$6^{\sqrt L}$. Take logs of the product of their absolute values.
+For the reciprocal sum, the range $L/2<d_p\le L$ costs
+$O(\sqrt L/\log(2P))$. Sum geometrically up to $P^{2/3}$,
+then use the prime count.
+
+Fix $j$ before sampling $r$. Let $N_p$ count the $r$ in
+$(R,2R]$ for which $p\mid D_j(r)$. The corresponding pairs
+$(r,K)$ lie in the kernel of $(a,b)\mapsto3^a2^{-b}\bmod p$.
+It has determinant $d_p$ by [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]], with
+coordinates interchanged and one sign reversed. The lattice
+description applies to every $p>3$ since $p\mid 2^{p-1}-3^{p-1}$.
+The points lie in the parallelogram
+$$
+ R<r\le2R,\qquad 0\le\theta r-K-j<1
+$$
+of area $R$. If they are noncollinear, triangulate their convex
+hull with all the points as vertices. Start at the extreme
+vertices and insert the others. Inserting a point on an edge
+or inside a triangle increases the count by at least one.
+There are at least $N_p-2$ triangles, each of area at least
+$d_p/2$ by the lattice determinant. Thus
+$(N_p-2)d_p\le2R$. Including singletons and dividing by the
+number of sampled integers, comparable to $R$, gives a mean
+hit count from these primes of at most
+$$
+ O\left(\frac{P/R+P^{1/3}}{\log(2P)}\right)                      \tag{7}
+$$
+by (6).
+
+For collinear sets with $N_p\ge2$, order the points by $r$
+and take a consecutive difference $(a,b)$ of smallest positive
+first coordinate. It is a positive scalar multiple of the
+difference of the extreme points, with multiplier at most
+$1/(N_p-1)$. In particular
+$$
+ 1\le a\le\frac R{N_p-1},\qquad
+ |\theta a-b|<\frac1{N_p-1},\qquad p\mid 3^a-2^b.                \tag{8}
+$$
+Here $b>0$ since $\theta>1$. We keep the actual difference.
+Dividing its coordinates by a common factor could lose the
+congruence.
+
+We use a count of $\{\theta a\}$ in any interval of the circle
+for $1\le a\le M$. The error from $M$ times its length is
+$O(M^{1-\kappa})$ with $\kappa=1/15$. In fact set
+$Q=\lfloor M^{14/15}\rfloor$. Pigeonholing $Q+1$ multiples
+gives a reduced fraction $l/q$ with $1\le q\le Q$ and
+$|q\theta-l|\le 1/Q$. By L328 this distance is $\gg q^{-14}$,
+so $q\gg M^{1/15}$. Each complete block of $q$ points differs
+from a translated $q$-grid by at most $1/Q$ pointwise after
+permutation. Counting the two boundary intervals and the last
+incomplete block gives error $O(M/q+M/Q+q)$ as asserted.
+
+Group these primes by dyadic $T\le N_p<2T$, $T\ge2$. For
+$a\le 2R/T$ we require $|\theta a-b|<1/(T-1)$. At $T=2$
+there are at most two choices of $b$ per $a$. At $T\ge4$
+the fractional part lies within $1/(T-1)$ of an endpoint
+and determines $b$ uniquely. By the interval count there are
+$$
+ O(R/T^2+(R/T)^{1-\kappa})
+$$
+possible pairs. Each nonzero $3^a-2^b$ has logarithmic
+absolute size $O(R/T)$. Count the primes dividing their
+product, or use the prime count if smaller. Each such prime
+in the group has fewer than $2T$ hits. Thus the mean count
+from collinear sets is at most a constant times
+$$
+ \frac1{\log(2P)}\sum_{\substack{T\ge2\\T\ {\rm dyadic}}}
+ \frac{T}{R}\min\{P,R^2/T^3+(R/T)^{2-\kappa}\}.
+$$
+Bound the minimum by the sum of the two separate minima.
+After multiplying by $T/R$ each resulting sum has geometric
+decay on either side of its crossing scale. For the first
+this is $T=(R^2/P)^{1/3}$, for the second $T=RP^{-1/(2-\kappa)}$.
+Extending the sums to all dyadic scales bounds them by
+$O(P^{2/3}R^{-1/3}+P^{1-1/(2-\kappa)})$ before the log divisor.
+
+Combine with (7) and use $p^{-1/2}\le P^{-1/2}$. For $2\le P\le R^2$,
+$\sqrt P/R\le(P/R^2)^{1/6}$. Since
+$1/(2-\kappa)-1/2=1/58$, we get
+$$
+ \mathbb E\sum_P p^{-1/2}{\bf1}_{p\mid D_j(r)}
+ \ll\frac{P^{-1/58}+(P/R^2)^{1/6}}{\log(2P)}.                   \tag{9}
+$$
+
+## Truncating primes and offsets
+
+For $2\le Y\le X\le R^2$, sum (9) over dyadic intervals
+meeting $[Y,X]$. Their left endpoints lie between $Y/2$ and
+$X$. Bounding the denominator below by a constant times
+$\log(2Y)$ and summing the two geometric series gives
+$$
+ \mathbb E\sum_{\substack{p\mid D_j(r)\\Y\le p\le X}}p^{-1/2}
+ \ll \frac{Y^{-1/58}+(X/R^2)^{1/6}}{\log(2Y)}.                 \tag{10}
+$$
+The contribution from $p\ge X$ is at most
+$2gR/(\sqrt X\log X)$ deterministically by $\log D_j(r)\le2gR$
+for $X\ge2$. Take $X=R^2$ in (10) when $Y\le R^2$. When
+$Y>R^2$ use just the deterministic bound at $Y$. This proves
+the first part of (1).
+
+For the second part take $u$ large and set
+$$
+ Y=(u/8)^2,\qquad X=(16R/u)^2 .
+$$
+Primes below $Y$ contribute at most $2\sqrt Y=u/4$ to
+$\log M(D_j(r))$. There are at most $2gR/\log 5$ prime
+divisors in total. Thus primes above $X$ contribute at most
+$2gR/(\sqrt X\log5)<u/4$, even if $X<2$. If $X<Y$ the
+event is impossible. Otherwise $X\le R^2$, and (10) bounds
+the expected remaining contribution by
+$O(u^{-1/29}+u^{-1/3})$. Markov's inequality gives the second
+part of (1), enlarging the constant for bounded $u$. In particular
+$$
+ \Pr\big(\exists j\ge J:\log M(D_j(r))>\lambda j/2\big)
+ \ll J^{-1/29}\qquad(J\ge1).                                  \tag{11}
+$$
+This union uses only the individual deterministic-offset bounds.
+
+## Moments in the limiting model
+
+For any ordered tuple of primes $p_1,\ldots,p_k$ with $p_i>3$
+and any fixed $j$, the simultaneous hits $v(p_i,j)\ge1$ have
+probability at most
+$$
+ \frac1{\operatorname{lcm}(d_{p_1},\ldots,d_{p_k})}.
+$$
+Indeed take a common multiple of the $p_i-1$ as period for
+both exponents. The event is the fiber through $(0,j)$ under
+$(x,y)\mapsto(3^x2^{-y}\bmod p_i)_i$. All nonempty fibers
+have equal mass and the image order is divisible by each
+projection order $d_{p_i}$. This uses both exponents jointly
+and allows repetitions.
+
+Let $L_{P,j}$ be the part of $\log M_j$ from $P\le p<2P$.
+In its $k$th moment, $k\ge1$ integral, each tuple costs at
+most $P^{-k/2}$ times the above probability bound. For a
+prefix with least common multiple $B$, appending an index
+multiplies the reciprocal bound by $\gcd(B,d_p)/d_p$. For
+$d_p=m$ the primes divide $3^m-1$ and are $1\bmod m$.
+Hence there are $O(\min(m,P/m))=O(\sqrt P)$ such primes.
+With $B\le(2P)^k$, for every $\eta>0$,
+$$
+ \sum_P\frac{\gcd(B,d_p)}{d_p}
+ \ll\sqrt P\sum_{m\le2P}\frac{\gcd(B,m)}m
+ \ll\sqrt P\,\tau(B)\log(2P)
+ \ll_{k,\eta} P^{1/2+\eta}.
+$$
+For the middle inequality sum $d$ over common divisors of
+$B,m$. For the last, $\tau(B)\ll_\epsilon B^\epsilon$ for
+any fixed $\epsilon>0$ since $e+1\le p^{\epsilon e}$ for
+all $e\ge1$ outside finitely many primes and the ratios are
+bounded at each remaining prime.
+
+Sum from the last index backwards, retaining (6) for the
+first. For $\eta=1/(12k)$ this gives
+$$
+ \mathbb E L_{P,j}^k
+ \ll_k P^{-k/2+1/3+(k-1)(1/2+\eta)}
+ \ll_k P^{-1/12}.
+$$
+Thus the $L^k$ norms are summable over dyadic intervals for
+each $k$. By the triangle inequality and monotone convergence,
+$\log M_j$ has every positive moment uniformly in $j$. There
+are only countably many offsets, so all products are finite
+simultaneously almost surely.
+For $k>1$, a union bound at $u+\lambda j/2$ yields
+$$
+ T=\sup_{j\ge0}(\log M_j-\lambda j/2)_+,\qquad
+ \Pr(T>u)\ll_k u^{1-k}\quad(u\ge1).
+$$
+Likewise the chance that $\log M_j>\lambda j/2$ for any
+$j\ge J$ is $O_k(J^{1-k})$. Since $1\le V(s)\ll1+s$ for
+$s>0$, the first term and the full series give
+$0<c_1\le A\le C e^T U^{-1/2}$. In particular $A$ is finite
+almost surely, and $|\log A|$ has all positive moments since
+both $T$ and $-\log U$ do.
+
+## Joint convergence
+
+For every fixed positive integer $m$,
+$$
+ (\{\theta r\},r\bmod m,\lfloor\theta r\rfloor\bmod m)
+ \ \Longrightarrow\ (U,R_0\bmod m,K_0\bmod m).
+$$
+On each progression for $r\bmod m$ the fractional parts of
+$\theta r/m$ are uniformly distributed in the limit. This
+follows from the interval bound used for (8), which allows
+an arbitrary initial translation. The $m$ equal subintervals
+specify the residue of $\lfloor\theta r\rfloor$ and rescaling
+within one gives the fractional part of $\theta r$.
+
+For fixed $J$ all offsets $0\le j<J$ occur in the selected
+rows eventually. For finitely many primes and a fixed power
+cutoff take $m$ divisible by the corresponding unit periods.
+This proves joint convergence of the truncated logarithms
+and the fractional part. At each retained prime the power
+truncation error tends to zero uniformly by geometric summation.
+The mean log error above $Y$ tends to zero uniformly by (1)
+in the finite model and by the dyadic norm bound in the limit.
+Thus the finite vector of full logs and the fractional part
+converges as well.
+
+On $\{\theta r\}\ge\epsilon_0>0$ apply (4) and (5), with
+$K/r\to\theta$ and $s=\{\theta r\}+j$. Exponentiation is
+continuous, and the monotone $V$ has only countably many
+discontinuities. Consequently the first $J$ terms of
+$r^{3/2}A_r$ converge in law to those of $A$, first cutting
+off phases below $\epsilon_0$ and then letting $\epsilon_0$
+decrease to zero since the discarded probability tends to
+$\epsilon_0$. On the complement of the event in (11) the
+remaining normalized sum is at most
+$$
+ C\sum_{j\ge J}(1+j)^C e^{-\lambda j/2}
+$$
+by (4), (5), and $K\ge r$. The same estimate holds in the
+limit outside the event bounded in the preceding section.
+Both errors vanish as $J$ grows. This proves
+$r^{3/2}A_r\Rightarrow A$.
+
+L15419 gives $Z_r(t_c)-1=(1+o(1))A_r$. The centered second
+coordinate is $-\log(r^{3/2}A_r)+o(1)$ by (3) and the
+centering estimate. The joint limit follows by continuity
+since $A>0$ almost surely. For
+$t=t_c+(\tfrac32\log r+v)/(gr)$, (3) gives
+$F_r(t)=(1+o(1))r^{3/2} e^v A_r$. By L15419 the low sum
+tends to one, high is asymptotic to $F_r(t)$, and the middle
+is exponentially small by its sector bound. The constant word
+has weight one. Taking the reciprocal proves the mass law.
+
+Thus $Z_r(t_c)\to1$ in probability on the dyadic blocks.
+For each $k\ge1$ choose increasing block thresholds beyond which
+the fraction with $Z_r(t_c)-1>1/k$ is at most $1/k$ on every
+block. Discard these exceptions between the $k$th and $(k+1)$st
+thresholds. Their proportion tends to zero on the blocks, hence
+also on initial segments by geometric summation, bounding the
+last partial block by the full one. This gives the asserted
+density-one set.
+
+## Regularity and support
+
+Fix exponents with $T<\infty$. Regard $A$ as a function $f(u)$
+of $U=u$. As in [[theory/g0_cycles/L15420_the_law_of_the_balancing_field/_proof|the support argument of L15420]],
+the series converges uniformly with summable total variations
+on compact subintervals of $(0,1)$. Indeed $V$ is increasing
+with at most linear growth and $w(s)=e^{-\lambda s}/\sqrt{1-2^{-s}}$
+satisfies $w,|w'|\ll_\epsilon e^{-\lambda s}$ for $s\ge\epsilon>0$.
+The derivative measure of $V$ is purely atomic by its defining
+sum. Thus the singular part of the derivative measure of $f$
+consists of nonnegative atoms. Its absolutely continuous part
+comes from $w'\le-\lambda w$, giving
+$f'(u)\le-\lambda f(u)<0$ almost everywhere.
+
+At every point with finite nonzero derivative there are
+positive integers $a,b$ with $|f(v)-f(u)|\ge|v-u|/a$ for
+$|v-u|<1/b$. Group such points by $a,b$ and restrict to
+intervals of length less than $1/b$. On each of these
+countably many sets the inverse on the image is Lipschitz,
+so preimages of null sets are null. This gives absolute
+continuity conditionally on the exponents.
+
+The strict cutoff in $V$ gives left continuity with right
+limits and no downward jumps, properties inherited by $f$.
+Since $f(u)\to\infty$ at zero, every level above $\inf f$
+is reached at the infimum of the points below that level.
+Left continuity gives positive probability in every neighborhood
+of the attained level. Thus the conditional support is
+$[\inf f,\infty)$. The lower endpoints are measurable by taking
+the infimum over rational $u$ and are at least $c_1$.
+Averaging gives an absolutely continuous law supported on the
+whole half-line from the essential infimum of these endpoints.
+Taking the negative logarithm proves the stated law.
+
+## Large values of the limit
+
+Assume $P(\gamma)$ of [[theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421]]. For $X$
+large let $L$ be the least common multiple of the predecessors
+$p-1$ counted there. Every prime power dividing $L$ is at most
+$BX$, and the primes involved are at most $X^\gamma$. Hence
+$\log L\ll X^\gamma\log X$. With probability $L^{-2}$ both
+Haar exponents vanish modulo $L$. Then each chosen prime occurs
+in $M_0$ and
+$$
+ \log M_0\gg\sum_{p\ {\rm chosen}}p^{-1/2}
+        \ge X^{1/2-o(1)}.
+$$
+The rest of the zeroth summand of $A$ is bounded below by a
+positive constant. Given $1<a<1/(2\gamma)$, choose
+$2<b<1/(a\gamma)$ and put $X=y^b$. On this event $\log A\ge y$
+for large $y$, and $2\log L\ll y^{1/a}$. This proves the lower
+bound. For every $\alpha>0$,
+$e^{\alpha y}\Pr(\log A\ge y)\to\infty$, proving divergence
+of the positive moment. The finite exceptional inequalities
+are the case $z=1/2>\gamma$ of L15421. Its construction of
+arbitrary mixtures is outside the argument.

@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L14132, L14136, L14401]
 created: 2026-12-24T09:48:43Z
-updated: 2026-12-24T09:56:29Z
+updated: 2026-12-26T03:08:32Z
 ---
 
 # theory/models_computation/tao_power_rate/L14560_coalescence_at_a_typical_shift
@@ -92,6 +92,16 @@ no asymptotic along every sequence of individual shifts. The proof
 uses the pair law only after extracting a typical change of a
 mark from the variance of its leading digits. The visits to five
 give a mark of positive variance whether or not the conjecture holds.
+
+[[theory/models_computation/tao_power_rate/L14667_constant_of_a_typical_shift/_index|L14667]]
+proves $L(0,k)\sim\sqrt{\log_2k/(\gamma\pi)}$ outside a set of shifts
+of density zero without the Subspace Theorem. With the bound of
+[[theory/models_computation/tao_power_rate/L14665_upper_bound_for_the_constant_of_a_shift/_index|L14665]]
+(b) for every shift, this gives the mean square limit in (b).
+The uniform estimate of
+[[theory/models_computation/tao_power_rate/L14401_two_labels_on_permanent_disagreement/_index|L14401]]
+then gives (c) in mean square as well. Neither deduction uses
+the Subspace Theorem. The mark law in (a) still uses it.
 
 ## Standing
 

@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L1150]
 created: '2026-10-24T22:56:41Z'
-updated: 2026-10-24T23:11:46Z
+updated: 2026-12-26T09:46:27Z
 ---
 
 # L1174: exact-size entropy and joint mixing
@@ -63,8 +63,13 @@ within a ternary fiber, irrespective of the global density's second moment.
 
 ## Roadmap
 
-There is no gap in the stated identities and equivalence. Exponential
-decay itself is open. A fixed-block relative information gain on the
+There is no gap in the stated identities and equivalence.
+[[theory/models_computation/tao_power_rate/L15366_joint_syracuse_decay/_index|L15366 (A)]]
+bounds $J_n=\|\nu_n-P\nu_n\|_1$ by
+$\exp(-c(\ln n)^{9/4}/(\ln\ln n)^{1/4})$ for all large $n$.
+By (6) of the proof, $D_n^A\le 2J_n$ and $V_n^A\le 3D_n^A$, so
+both have this bound with a smaller positive constant. Exponential
+decay in $n$ remains open. A fixed-block relative information gain on the
 actual law is sufficient, but not proved necessary.
 [[research/models_computation/tao_power_rate/conditional_entropy|The entropy research sketch]]
 distinguishes that input from the false universal contraction and from the

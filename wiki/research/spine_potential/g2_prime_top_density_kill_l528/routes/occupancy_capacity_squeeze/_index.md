@@ -3,16 +3,16 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/occupancy_c
 desc: |
   Open route (lead): the DIV-face kill as a block-occupancy capacity
   question. Filed rows force a divergent cofinally tame orbit to
-  nearly fill dyadic blocks infinitely often; the missing object is a
-  capacity shave for H2-and-CT orbits. Cheap shave routes dead by
-  named bricks; the local coset sub-lead killed by an exact
-  positive-density family at conductor 5; the surviving bar is global
-  — equivalently a backward-word complexity ceiling.
+  nearly fill dyadic blocks infinitely often; L14637 proves the
+  capacity shave that forbids this, on every divergent orbit. Cheap
+  shave routes dead by named bricks; the local coset sub-lead killed by an exact
+  positive-density family at conductor 5; a backward-word complexity
+  ceiling stays a separate question.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T15:40:00Z
-updated: 2026-10-07T20:55:18Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/occupancy_capacity_squeeze
@@ -98,20 +98,27 @@ entries, zero failures — re-run owed at minting). Composed with the
 forcing chain, Div ∧ CT forces p_x(m) ≥ 3^m/poly(m) infinitely often
 along m = m(j): the enemy's
 exponent word must realize backward-window carries at essentially FULL
-3-adic capacity, infinitely often. The bar restates as a complexity
-ceiling — H2 ∧ CT capping p_x(m) polynomially below 3^m eventually — the
-same open object in word coordinates, which is exactly where the seam
-dictionary
+3-adic capacity, infinitely often. An eventual bound
+$p_x(m)=O(3^m/m^{2+\epsilon})$ for some $\epsilon>0$ would therefore
+suffice. The inequality for $R_j$ runs in just one direction, so a
+bound on entries gives no converse for all words. The seam dictionary
 ([[research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary/_index|pd_word_class_dictionary]])
-places H2. Inherited fences: the 2^{−V} wall brick below bars any
+places H2 here. Inherited fences: the 2^{−V} wall brick below bars any
 per-step budget-counting proof of the ceiling (H2's anchors are cofinal
 only), and the creature is consistent (its word is eventually periodic,
 p_x bounded) — the ceiling must run through anchor structure, not window
 membership.
 
-**The bar (the route's missing object).** H2 ∧ CT ⟹ R_j ≤ 2^j/j^{2+ε}
-eventually — equivalently Psi < ∞, which through the chain above closes
-{Div ∧ CT ∧ H2} = ∅. Stated honestly: Psi is monotone, so clause (iii)
+**The bar.** [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves R_j ≤ 2^j/j^3 for every j ≥ 642 on every orbit with distinct
+values, so the bar below holds with no use of H2 or CT, in agreement with the
+exclusion of the cell Div ∧ CT through L683 and L325(e). The bar:
+H2 ∧ CT ⟹ R_j ≤ 2^j/j^{2+ε} eventually for some ε > 0. This implies
+Psi < ∞, and the chain above then closes {Div ∧ CT ∧ H2} = ∅.
+The numerical implication has no converse. For example, for
+$j\ge3$ the numbers $\lfloor2^j/(j^2\ln^2 j)\rfloor$ give a
+convergent weighted sum and violate every such power bound. They
+do not model an orbit. Psi is monotone, so clause (iii)
 (boundedness along cofinal pd times) equals boundedness, and proving it IS
 the kill restated — the route's value is that the kill becomes a single
 quantitative capacity question with the gap measured, the trivial bound

@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
-updated: 2026-11-25T08:37:20Z
+updated: 2026-12-24T23:41:47Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger
@@ -25,8 +25,8 @@ updated: 2026-11-25T08:37:20Z
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/certificate_class_strictness|certificate_class_strictness]]: Scoped obstruction record, not an impossibility theorem: per
 certificate class, the held direction and the exact obstruction
 to equivalence -- tag-termination theoremically empty (L19), the
-small P1 automatic class killed at every threshold (L347),
-validity decides no semantics (L91), L48/L91-only grammars
+P1 automatic class killed at every threshold and size (L347,
+L15204), validity decides no semantics (L91), L48/L91-only grammars
 sign-blind (L146/L147), fixed-r slices nonuniform (L274/L275).
 The common unpaid bridge: a sign-reading, relative, uniform
 proof-system completeness theorem. Tier-0 composition.

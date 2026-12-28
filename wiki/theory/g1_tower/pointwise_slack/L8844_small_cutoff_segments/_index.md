@@ -15,7 +15,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-28T04:58:45Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8844_small_cutoff_segments
@@ -60,4 +60,7 @@ actual Collatz cycle.
 This cutoff statement is refuted. The loop above forces k0>41 in any
 proof of U, and the seven-edge floor cycle of
 [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
-(tier 0, unreviewed) raises the requirement to k0>=100.
+(tier 0, unreviewed) raises the requirement to k0>=100. The
+sixteen-edge floor cycle of
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(tier 0, unreviewed) raises it to k0>=117.

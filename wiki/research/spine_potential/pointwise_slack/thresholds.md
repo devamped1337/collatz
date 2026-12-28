@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T15:26:19Z
-updated: 2026-10-28T15:26:19Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/pointwise_slack/thresholds
@@ -66,12 +66,15 @@ minimum-clock obligation]]. The retained cycles give exactly:
 
 | Length | min D | min K | Necessary UCT threshold |
 | --- | ---: | ---: | --- |
+| 16 | 116 | 131 | k_star>=132 when h<=116 |
 | 7 | 99 | 183 | k_star>=184 when h<=99 |
 | 94 | 5 | 235 | k_star>=236 when h<=5 |
 | 91 | 4 | 241 | k_star>=242 when h<=4 |
 
-No assertion at larger h follows; concatenating the last two controls
-also requires h<=4. A repeated bounded-clock cycle is outside the
+The cycle of length 16 is that of
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(tier 0). No assertion at larger h follows; concatenating the last two
+controls also requires h<=4. A repeated bounded-clock cycle is outside the
 growing-clock target. These finite controls are not an unbounded ladder.
 
 ## Why diagonal threshold selection does not pay the source

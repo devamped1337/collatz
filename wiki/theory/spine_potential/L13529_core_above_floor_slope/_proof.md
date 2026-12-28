@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope/_proof
@@ -370,8 +370,9 @@ change, since the second term is negative there.
 **Does not give.**
 
 - **No bound for $D_\tau$ near the threshold.** Between the exponent
-  proved at the half floor, $0.96446$ by L13537, and the $21/64$ that
-  clause (b) asks for, nothing is proved.
+  proved at the half floor, $0.9628$ by
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0)]],
+  and the $21/64$ that clause (b) asks for, nothing is proved.
   [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for an exponent below $1/2$]],
   with another predecessor count.
 - **No converse.** A slope above $16/7$ being admissible gives no bound
@@ -379,5 +380,7 @@ change, since the second term is negative there.
   a slope fail: it would only void the hypothesis of clause (a).
 - **Nothing at the slope $16/7$ itself in clause (b).** The margin
   $\mu$ is positive only for $a>16/7$.
-- **The horizon 16 and the test $16\,G\le7j$ are tied to $16/7$.** A
-  slope $a_0$ in place of $16/7$ changes both.
+- **The test $16\,G\le7j$ is tied to $16/7$.** A slope $a_0$ in place
+  of $16/7$ changes it. The horizon 16 is not tied to the slope. It
+  enters the proof of (a) only through $\Lambda$ and $B_0$, and
+  [[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|L15213, clause (b) (tier 0), has the transfer of clause (b) at every horizon $L>0$, with the threshold $1-\tau$]].

@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L13778, L13889, L13897]
 created: 2026-12-17T11:44:13Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-26T10:17:02Z
 ---
 
 # theory/g2_divergence/L14053_moving_levels_of_first_crossings
@@ -68,3 +68,11 @@ The reciprocal level $t=1/w$ in L14021 has a limit for every fixed $0<t<1$. Its 
 
 The two levels recover the mass at a given rate. They do not
 show which rates occur.
+
+For crossings at a fixed number of odd departures,
+[[theory/models_computation/tao_power_rate/L15383_sharp_crossings_at_cycle_sites/_index|L15383(a,b)]]
+gives a profile with infinitely many jumps on a bounded interval
+at site one when durations are unrestricted. Far below the
+transition, each odd site of an extra cycle has a limiting
+profile in $\ln w$ with least period $P_C\lambda_C\ln 2$.
+Summing over the odd sites removes the phase and gives $cp_C$.

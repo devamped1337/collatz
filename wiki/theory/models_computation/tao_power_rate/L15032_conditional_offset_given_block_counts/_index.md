@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L14301]
 created: 2026-12-24T19:06:43Z
-updated: 2026-12-24T19:06:43Z
+updated: 2026-12-26T10:10:56Z
 ---
 
 # theory/models_computation/tao_power_rate/L15032_conditional_offset_given_block_counts
@@ -58,6 +58,17 @@ list of counts.
 For fair bits the first case holds for $t\le14$, the second
 for $t\ge15$. The expected square norm can be infinite even
 when the density is square integrable almost surely.
+
+## What it says
+
+The same threshold governs matching the counts on a forward
+orbit. Under the rational Subspace Theorem at infinity, two
+and three, take a uniform start in $[1,2^v]$ for $3x+1$ with
+the odd step halved. For fixed $t$,
+[[theory/models_computation/tao_power_rate/L15378_capacity_of_a_parity_observation/_index|L15378(a,d)]]
+allows the block counts to match fair counts through the
+fair stopping date $\tau_t$ with probability tending to one
+exactly for $t\ge15$ as the cutoff $u\to\infty$ with $u=o(v)$.
 
 ## Standing
 

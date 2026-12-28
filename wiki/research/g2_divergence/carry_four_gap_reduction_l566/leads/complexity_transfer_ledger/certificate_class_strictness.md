@@ -5,15 +5,15 @@ desc: |
   Scoped obstruction record, not an impossibility theorem: per
   certificate class, the held direction and the exact obstruction
   to equivalence -- tag-termination theoremically empty (L19), the
-  small P1 automatic class killed at every threshold (L347),
-  validity decides no semantics (L91), L48/L91-only grammars
+  P1 automatic class killed at every threshold and size (L347,
+  L15204), validity decides no semantics (L91), L48/L91-only grammars
   sign-blind (L146/L147), fixed-r slices nonuniform (L274/L275).
   The common unpaid bridge: a sign-reading, relative, uniform
   proof-system completeness theorem. Tier-0 composition.
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-10-07T21:27:39Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Why the corpus certificate classes do not presently yield an equivalence
@@ -46,7 +46,7 @@ excluded in their stated scope.
 | Candidate class / complexity statement | Named fragment | Direction actually held | Exact obstruction to equivalence |
 |---|---|---|---|
 | A well-founded termination interpretation for De Mol's tag system \(D\) on **all** configurations | Termination from the unary encodings \(a^n\), equivalent to Collatz through L17/L18 | A sound global interpretation would imply encoded termination | L19 (tier 0) exhibits immortal configurations outside the invariant \(R\).  Hence the global certificate target is false independently of encoded behavior.  It must be relativized to a step-closed encoding superset such as \(R\); L19 does **not** kill that relative target. |
-| A P1 automatic descent certificate with at most four complete-DFA states | No nontrivial shortcut-map cycle (the certificate's soundness target) | Certificate existence would imply the fragment | L347 (tier 0) proves that no such certificate exists at any threshold.  An equivalence would therefore amount to a proof that the fragment is false, not to a positive certificate route.  \(N=5\) and other obligation classes remain open. |
+| A P1 automatic descent certificate with at most four complete-DFA states | No nontrivial shortcut-map cycle (the certificate's soundness target) | Certificate existence would imply the fragment | L347 (tier 0) proves that no such certificate exists at any threshold.  An equivalence would therefore amount to a proof that the fragment is false, not to a positive certificate route.  L15204 (tier 0) proves the same for every number of states, and part 2 of L15203 (tier 0) also gives it. |
 | “The NFA-presented word family is valid” | Convergence / descent coverage | Validity is only one necessary syntactic condition | L91 (tier 0) decides validity in polynomial time, but explicitly excludes annotations, thresholds, semantic coverage, and certificate semantics.  The empty or tiny valid family is a counterexample to validity \(\Rightarrow\) convergence.  Conversely, convergence supplies no NFA family. |
 | L47 survival-transfer statistics or any theorem derived solely from that structure | Convergence of \(3n+1\) | At most weaker-but-informative counting structure | L48 (tier 1) proves exact \(b\)-blindness and gives a \(3n-1\) positive cycle with the same survival quantities.  L146/L147 (tier 0) locate the sign datum in value/threshold identities and exhibit a schema true at \(c=+1\), false at \(c=-1\).  A grammar restricted to the L47 coefficient layer cannot be equivalent to that sign-consuming fragment. |
 | Per-fixed-\(r\) Büchi/automaton certificate or decider | An unbounded trajectory/cycle fragment | Each fixed-\(r\) slice is decidable | L274 (tier 0) proves only per-\(r\) definability and explicitly disclaims a uniform-in-\(r\) sentence; L275 (tier 0) realizes only \(r\le4\).  The unbounded quantifier is the missing bridge, so a fixed-slice complexity statement is strictly weaker in scope. |
@@ -65,8 +65,11 @@ triage and weaker logically:
   the Collatz fragment negatively;
 * it cannot serve as a positive proof-certificate route;
 * to recover a live candidate one must change the class (relative domain,
-  more states, a new obligation type), at which point a new completeness
-  bridge is owed.
+  a new obligation type), at which point a new completeness
+  bridge is owed. More states do not help:
+  [[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+  excludes P1 certificates of every size, and so does part 2 of
+  [[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]].
 
 Likewise, L91's decidable **validity** layer is not itself stronger than the
 fragment; it is too weak because coverage and thresholds are absent.  The
@@ -157,7 +160,7 @@ No equivalence exists **within the exact candidate statements above as a
 positive route**:
 
 * some certificate statements are theoremically empty (L19 global class,
-  L347 small P1 class);
+  L347 small P1 class, L15204 P1 class of every size);
 * some omit semantic coverage (L91 validity);
 * some are sign-blind (L48/L91-only grammars);
 * some are nonuniform finite slices (L274/L275).

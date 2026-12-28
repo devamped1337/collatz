@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L172]
 created: 2026-07-24T07:00:00Z
-updated: 2026-10-07T20:43:16Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # theory/g2_divergence/gf/L174_hankel_first_order_cap
@@ -95,9 +95,11 @@ determinant core through the adelic product formula at p = 2, and this page is
 the exact record of why that route cannot work: the requirement is quadratic in
 m, the entire first-order 2-adic toolbox delivers a parity-word functional that
 is linear in m, and the parity reduction (iii) shows there is no 2-adic source
-beyond first order in the orbit recurrences. This is why the door's residual
-route (d) asks for valuation growth at an ODD prime — the p = 2 side is closed
-here. The rationality engine the shape would have fed is
+beyond first order in the orbit recurrences. Route (d) of the same
+question asks for valuation growth at an odd prime. For every fixed
+integer window on a nonrepeating orbit,
+[[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|L15478(a)]]
+rules out strictly positive lower valuation growth per step there. The rationality engine the shape would have fed is
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] (rational
 generating function forces eventual periodicity), which is untouched: what dies
 is the 2-adic determinant mechanism, not the engine.
@@ -150,7 +152,6 @@ v_2(D) = 6 from its kept-column entry alone.
 
 ## Roadmap
 
-Closed as a mechanism death certificate -- nothing open on this card; the
-surviving residual route (valuation growth at an odd prime) lives on
-[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
-mt1 door]].
+The determinant obstruction is proved.
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|The discussion of L180]]
+records the separate obstruction at odd primes for fixed windows.

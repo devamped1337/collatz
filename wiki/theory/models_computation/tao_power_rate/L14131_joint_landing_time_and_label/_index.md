@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L14129, L14130]
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-26T09:31:04Z
 ---
 
 # theory/models_computation/tao_power_rate/L14131_joint_landing_time_and_label
@@ -143,3 +143,11 @@ denominator in the visitor corollary.
 ## Roadmap
 
 The two joint limits and the visitor corollary are proved.
+For starts in a progression,
+[[theory/models_computation/tao_power_rate/L15361_independent_samples_from_one_progression/_index|L15361(b) separates central and delayed visits]].
+Let $\rho$ be the density reaching one. After a fixed $m$ lifts, the
+eventual fraction reaching one tends to $\rho$ in probability
+over the coefficients. On the scale of that construction the
+Gaussian part has mass $\rho^{m+1}$.
+The other visitors have a delay of order $\log X$ outside a
+set of vanishing mass.

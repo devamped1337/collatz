@@ -4,7 +4,7 @@ desc: "Complete-source affine intervals, signed-form barriers and costed nonloca
 tags: []
 sources: []
 created: 2026-10-29T10:30:00Z
-updated: 2026-10-29T13:41:19Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # research/models_computation/constructive_cycle_residuals/nonlocal_energy/sparse_residuals/guarded_transfer/source_window_selection/affine_bands
@@ -39,6 +39,8 @@ zero fibre. The excess is only two.
 A separate restricted argument, [[theory/models_computation/L9680_narrow_strip_eventual_cycle_bound/_index|L9680 bounds periods for a globally narrow walk]],
 uses the author-recorded L2921 minimum estimate. Its width hypothesis and
 large threshold remain essential; it is not a universal cycle exclusion.
+No nontrivial cycle meets that width hypothesis, since [[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642]] shows that
+the width of every such cycle exceeds log2(12/5) > 5/4.
 
 The [[research/models_computation/constructive_cycle_residuals/nonlocal_energy/sparse_residuals/guarded_transfer/source_window_selection/affine_bands/evidence/_index|evidence entry point]] reconstructs all finite
 inputs, checks the complete filters and native controls, and preserves

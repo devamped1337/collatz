@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-17T12:57:23Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-26T09:44:08Z
 ---
 
 # theory/g2_divergence/L14056_short_intervals_for_binary_followers
@@ -69,3 +69,10 @@ This gives no estimate at a fixed exponential saving $8^{(1-\delta)L}$
 with $\delta>0$. At the smallest length covered by (2) the
 expected count still grows exponentially, so this does not
 exclude an individual positive start following the two digits forever.
+
+[[theory/models_computation/L15364_local_counts_for_confined_powers/_index|L15364(c)]]
+retains the arbitrary starting frequency and odd step in (1).
+It gives error $\exp(-c(\ln L)^2)$ for some $c>0$ after dropping
+a largest term through $\lceil\exp(4W)\rceil$, where
+$W=L\exp(-100000\sqrt{\ln L})$. This $W$ eventually exceeds
+every fixed $CL^b$ with $0<b<1$.

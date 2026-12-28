@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T22:41:41Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # theory/g2_divergence/gf/L180_pinning_package/_proof
@@ -79,19 +79,16 @@ holds on ANY orbit. "Not eventually periodic" is the reuse-relevant
 hypothesis, not the minimal one -- eventually periodic orbits also
 show recurring units, as the evidence harness exhibits.
 
-*Consequence, stated exactly.* A Borel-Dwork-type criterion
-(rationality from meromorphy at several places with radius product
-> 1) gets no traction from radii of convergence: under D2 those
-multiply to 1/lambda < 1 by hypothesis. Any such application must therefore
-SUPPLY meromorphic continuation past a convergence barrier at some place. Two
-routes exist: (a) raise a convergence radius by transforming the coefficient
-stream -- closed at p = 2 for all finite-window transforms (Prop W) and at every
-prime for the canonical faithful proxy (Prop W'); (b) prove genuine meromorphic
-continuation with poles (convergence radius 1 does not preclude meromorphy --
-any rational function shows that) -- no mechanism is known at any place; this is
-residual door (e) on
-[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|the
-MT1 door]].
+*Consequence for centered discs.* For $k=\pm1$, the D2 hypothesis
+makes the product of convergence radii $1/\lambda<1$. The strict
+product inequality in the proposed Borel–Dwork argument would need
+an increase in some radius. Props W and W' below exclude certain
+increases by integer windows. The stronger
+[[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|centered-disc obstruction in L15478]]
+rules out an increase for every nonzero fixed window on a
+nonrepeating orbit, even allowing poles. The
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|MT1 discussion]]
+distinguishes these operations from other transformations.
 
 ## Sub-lemma P (word periodicity forces orbit periodicity)
 
@@ -271,13 +268,12 @@ eventually periodic subset of N has bounded gaps. **QED.**
 
 *Remark (where the ratio set enters).* The H_T family has one-step
 coefficient ratios accumulating at {1, 2} -- disjoint from the
-orbit ratio data {1/2} u (a, a + 1] (C-norm, k = 1). The counterexample
-does not touch ratio-restricted criteria; it proves such a
-restriction is NECESSARY. The 3-versus-5 discriminant of any future
-positive result must therefore live in the ratio-set / margin data
-(3 < 2^2 < 5; density windows [log2/log6, 1/2] versus
-[log2/log10, 1/2]) -- radii cannot see the difference between 3x+1
-and 5x+1 (Lemma R pins both identically).
+orbit ratio data {1/2} u (a, a + 1] (C-norm, k = 1). This family alone
+does not test the ratio restriction. The
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|MT1 counterexample]]
+tests the stated interval of ratios directly. Neither the
+convergence radii in Lemma R nor the fixed-window obstruction
+distinguishes $3x+1$ from $5x+1$.
 
 ## Remark I (indicator series: an honest open dichotomy)
 

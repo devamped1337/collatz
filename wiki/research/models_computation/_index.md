@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-17T20:40:35Z
+updated: 2026-12-27T03:55:43Z
 ---
 
 # research/models_computation
@@ -50,10 +50,11 @@ search).
 [[research/models_computation/arithmetic_frieze/_index|arithmetic_frieze/]]: A finite integral cycle embedding, enlarged exchange constructions, and the unresolved decoder to a smaller integer cycle.
 
 [[research/models_computation/automatic_certificate_kills_l347/_index|automatic_certificate_kills_l347/]]: Approaches around L347's kills of small padding-stable 2-tape DFA
-descent certificates for the shortcut map. Open: N = 5 uniform window
-(60 residues, compute-bound) and third obligation class required by
-threshold-uniform impossibility. Dormant: re-establishing the twelve N =
-4 verdicts by re-runnable means, modulo-base search at N = 6..16, and
+descent certificates for the shortcut map. L15204 excludes them at
+every size and threshold, settling five states, the third obligation
+class and the modulo-base search. The sixty finite N = 5 systems stay
+undecided. Dormant:
+re-establishing the twelve N = 4 verdicts by re-runnable means, and the
 register-avoidance emptiness census. Open lead proposes transporting
 g0_cycles divisor lattice to the fooling census via Lemma C.
 
@@ -338,6 +339,11 @@ independently re-verified Farkas duals; no record retained); and walled
 adversarial program (existence attack, re-derivation, definition-order
 probe, D' falsifier, segment census).
 
+[[research/models_computation/prime_lifts/_index|prime_lifts/]]: Reports on prime lifts of a hypothetical least miss.
+Many heights on the same quotient can give a prime
+at the missed offset while all the neighboring offsets
+still reach one.
+
 [[research/models_computation/recursive_source_guards/_index|recursive_source_guards/]]: Parameterized literal merger certificates, finite-cap mass transport and the open arithmetic coverage of original source guards.
 
 [[research/models_computation/regular_over_approximation_l18/_index|regular_over_approximation_l18/]]: One walled refutation program against the invariant language R:
@@ -349,6 +355,9 @@ attack closed against the five-case closure proof; no live approach is
 recorded.
 
 [[research/models_computation/relational_induction/_index|relational_induction/]]: A guarded co-orbit induction with unequal clocks: exact donor clauses, arithmetic obstructions, and the open original-price trace condition.
+
+[[research/models_computation/relaxed_paths/_index|relaxed_paths/]]: Relaxed paths at prescribed heights and counts, the cost of
+a change, and what those quantities detect about ordinary orbits.
 
 [[research/models_computation/sigma_chi_agreement_l22/_index|sigma_chi_agreement_l22/]]: Around the sigma = chi agreement through level 30: the walled
 four-prong refutation program against the class audit (independent

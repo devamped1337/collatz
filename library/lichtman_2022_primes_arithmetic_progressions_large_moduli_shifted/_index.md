@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-12-26T09:50:38Z
 ---
 
 # Lichtman (2022): Primes in arithmetic progressions to large moduli and shifted primes without large prime factors
@@ -93,7 +93,7 @@ and the card cites the edition it names above.
 
 ## Bears on
 
-**Bears on.** Context, not a consumed result. The multiplicative orders of 2
+**Bears on.** The multiplicative orders of 2
 and 3 modulo a prime p divide p - 1, so the factorization of p - 1 limits the
 orders that can occur, and the library's primitive-root sources work through
 it.
@@ -106,10 +106,17 @@ classes modulo powers of an odd prime p are sufficient sets when 2 is a
 primitive root modulo p^2. With a = 1, Theorem 1.1 here gives the opposite
 regime, primes whose p - 1 has no prime factor above p^0.2844, and Theorem 1.4
 gives a level of distribution beyond x^(1/2) for moduli of a factored form;
-either is a possible technique for counting primes by the factorization of
-p - 1, nothing more. The primitive-roots preprint reproves two lemmas of
+both concern counts of primes with constraints on the factors of
+p - 1. The primitive-roots preprint reproves two lemmas of
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|a companion preprint on smooth shifted primes]],
 which claims, unverified, x^(1-o(1)) primes p with p - 1 free of prime
 factors above x^delta for every fixed delta > 0, beyond Theorem 1.1 here.
-The paper says nothing about multiplicative orders or primitive roots, and no
-claim or lead cites it.
+The paper says nothing about multiplicative orders or primitive roots.
+[[../wiki/theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421]]
+uses Theorem 1.1 with shift 1 for the prime count $P(\gamma)$
+when $15/(32\sqrt e)<\gamma\le0.2961$. This range suffices for
+the exceptional estimates subject to their parameter restrictions
+and for the construction of all critical mixtures.
+[[../wiki/theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_index|L15507]]
+uses the same prime count for a lower bound on the tail
+at the half exponent and for divergence of positive moments.

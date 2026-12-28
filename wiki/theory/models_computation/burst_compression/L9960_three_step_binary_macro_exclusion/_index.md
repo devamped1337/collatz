@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-12-24T03:30:36Z
+updated: 2026-12-27T00:58:55Z
 ---
 
 # Three-step binary macro exclusion
@@ -27,6 +27,16 @@ to that supplier is held.
 [[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) excludes one way to prove this: in the coordinate `(x + 5)/2` the two blocks are the rules `fffR -> 00R` and `tttR -> 22R`, and a termination certificate by affine maps over the naturals or the arctic semiring has no first stage for them]].
 That leaves the exclusion open and removes only that route.
 
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+gives $O(X^{0.277801})$ positive starts in any interval of
+length $X\ge2$ for the finite prefix test there with an odd
+endpoint.
+[[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+gives $0.264721$ at that deadline without an endpoint test
+and $0.262768$ for infinite followers. These bounds leave
+open whether the least positive start passing the finite
+test tends to infinity with the number of triples.
+
 ## Roadmap
 
 At block boundaries put $M=(x+7)/2$. Direct composition gives
@@ -37,6 +47,15 @@ At that mass,
 [[theory/g2_divergence/L14531_sparse_terminal_divisibility/_index|L14531 bounds the last shift needed for terminal divisibility and, assuming Evertse's estimate, the frequency near the bound]].
 These tests still need a reason for a suitable relation at one
 fixed binary start.
+
+A different test uses
+[[theory/models_computation/tao_power_rate/L15382_ternary_rows_and_escape/_index|L15382(c), equation (6)]].
+At stride two, use the odd sites congruent to $9$ or $11$
+modulo $16$. These give the gap pairs $(2,1)$ and $(1,2)$
+of the two blocks. The limit in (6) is half the density of
+starts in components admitting such a tail. The exclusion
+is equivalent to its vanishing. Test infinite intersection
+with the large sites only under the limiting law.
 
 Supply unbounded fully paid forms nonzero at the same positive source,
 or another direct integer exclusion. The exact prefix and content prices

@@ -8,7 +8,7 @@ status: "proved"
 depends_on: []
 tier: 0
 created: "2026-10-28T02:56:41Z"
-updated: 2026-10-28T02:56:41Z
+updated: 2026-12-26T05:03:22Z
 ---
 
 # A denominator divisor for mechanical exponent words
@@ -24,6 +24,12 @@ Let m>=3 be odd, r>=2, 0<b<r, gcd(r,b)=1, t,d>=1, and a_j=t+d*(floor((j+1)b/r)-f
 This excludes an explicitly specified infinite subfamily. It does not
 classify all words informally described as balanced and it does not
 exclude arbitrary primitive words or their one-edit perturbations.
+
+For a finite prefix,
+[[theory/g2_divergence/L15352_mechanical_gap_minors/_index|L15352 detects balance by two-row Hankel minors]].
+It uses the cyclic exchange argument in the spacing-one case
+to obtain an explicit witness for every odd positive start
+above one under the ordinary map.
 
 ## Evidence and standing
 

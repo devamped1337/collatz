@@ -46,7 +46,7 @@ depends_on:
   - L341
   - L536
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:41:14Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # theory/g2_divergence/div/L538_far_band_window_cap
@@ -85,17 +85,21 @@ as a proof of the cap.
 block and window conventions named in the statement's map bracket (blocks and
 windows per L341)]].
 
-**Standing and provenance.** Open, because the tree holds its
-statement and no proof of it; no fragment of it has been verified. The
-statement is quoted from the door page, which records only the cap's
-shape \(\sim2^{0.9502j}\), and from L565's superseded statement, which
-L565's page does not carry; L565's verification report
+**Standing and provenance.** The full statement is open.
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves the count of (i) for every \(j\ge642\) and every function
+\(r\), the count of (ii) for all windows of both exit types for every
+\(j\ge862\), and the upper bound \(2^{0.9502j}\) of (iii) for every
+\(j\ge16867\). In fact every such count is \(o(2^{0.9502j})\)
+by L14637(a), since \(h<0.9502\). A literal two-sided asymptotic
+would contradict the existence of any orbit with distinct values.
+The upper estimate leaves the radius \(r(j)\) and the routing of
+charges unspecified. The door page quotes the shape
+\(\sim2^{0.9502j}\). L565's verification report
 (`evidence/verify/report.md` under L565, Subject 1 checklist) quotes
-the finite range \(994\le j\le100000\). No proof of the cap is filed in
-this repository, and no independent adversarial pass has touched it
-here. The card records the statement, not a proof. `evidence/main.py`
-proves exact arithmetic on the bare exponent and the rounded linear
-thresholds (see below), which proves no clause of this row. A
+the finite range \(994\le j\le100000\).
+`evidence/main.py` proves exact arithmetic on the bare exponent and the
+rounded linear thresholds (see below), which proves no clause of this row. A
 companion recorded judgment says the supply deficit is exponential
 rather than polynomial, making this cap near-sharp; that contextual
 judgment is not filed as a clause of L538.
@@ -120,15 +124,17 @@ the asymptotic multiplier hidden by \(\sim\).
   filed with the no-proof-here disclosure explicit.
 - [ ] Recover the exact definition of \(r(j)\) and independently rerun
   the integer certificate on \(994\le j\le100000\).
-- [ ] Prove or certify the analytic up-window tail past \(j=100000\);
-  L565's corresponding gap remains open.
+- [x] The up-window count past \(j=100000\) is bounded at every level by
+  L14637. L565's corresponding gap keeps the charge per window.
 
 **Next:**
 
 1. Pin the quoted window convention and \(r(j)\) exactly.
-2. Supply an estimate or certificate valid at every level \(j>100000\),
-   such as a complete analytic estimate with its multiplicative constant.
-   No finite extension of the certificate closes L565's G2 gap: the
-   countermodel in L565's defect record, zero counts up to the last
-   certified level and \(\lfloor 2^j/j\rfloor\) after it, adapts to any
-   finite range.
+2. Bound the charge of one up-exit window at every large level, the half
+   of L565's G2 gap that the count of L14637 leaves open. The
+   numerical example in L565's defect record, zero counts up to a
+   cutoff and \(\lfloor 2^j/j\rfloor\) thereafter, tests only the
+   finite information. It violates L14637. Even one object per
+   large level meets the lifetime count caps but, at charge \(2^j\)
+   per object, gives infinite mass after weighting by \(2^{-j}\).
+   This tests a numerical implication and models no orbit.

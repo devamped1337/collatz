@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-24T06:33:22Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # Statements that follow by joining claims on file
@@ -307,6 +307,7 @@ L14485 and the halving at `2^40`.
 [[theory/g0_cycles/L11689_conditional_narrow_strip_tail/_index|L11689 (tier 0) proves that no positive primitive cycle has `K >= 2^7672`, `Omega < 11/10` for the width `Omega` that the claim defines, and the same logarithmic bound]].
 With the statement above, every positive primitive cycle with
 `K >= 2^7672` has `Omega >= 11/10`.
+[[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642 (tier 0) proves `Omega > log2(12/5) > 5/4` for every nontrivial cycle, with neither this bound nor a condition on K]].
 
 **Scope.** This derivation uses L13505 (b), an author-recorded
 estimate. The cited claims also describe the route through Rhin's
@@ -338,11 +339,24 @@ empty. Conversely, if B is empty then `V` is zero.
 **What it does not give.** SB is not proved. The equivalence shows
 that SB is not weaker than the conjecture.
 
+**A one-sided sum is enough.** Call n a loss of a set E if n is in E
+and `2n + 1` is not.
+[[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208(a) (tier 0) proves that a set E with `x in E` exactly when `T(x) in E` has natural density 0 or 1 if the sum of `1/n` over its losses is finite]].
+The complement of E meets the same condition, so by L14133 such an E
+is empty or contains every positive integer. If n is a loss of B, then
+`2n` is in B and `2n + 1` is not, so SB makes the sum of `1/n` over
+the losses of B finite. Since 1 is not in B, a finite sum over the
+losses of B makes B empty. So for B this condition too is equivalent
+to the conjecture, and is not weaker than SB. This argument does not
+use L715.
+
 **What was on file.** The page on the pair kernel states the
 equivalence as conditional on the outside corollary, and does not
 name L14133.
 [[research/kills_and_linear_floor/open_statements|The entry on SB in the list of open statements reports that conditional form, and points to this page for the form without the premise]].
-No other page names L14133 together with the summable boundary.
+Apart from the cards of L15208 and
+[[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209 (tier 0), whose clause (c) states the one-sided result]],
+no other page names L14133 together with the summable boundary.
 
 ## A count with a clock that is equivalent to the conjecture
 
@@ -404,7 +418,8 @@ deduction does not use that computation.
 
 **What was on file.** L8428 states its bound in K. No page of theory
 or research states the agreement for `chi(n) <= 1538`, and the only
-page that names both L8428 and the folder of L22 is the area index.
+pages that name both L8428 and the folder of L22 are the area index
+and the card of [[theory/models_computation/L14643_polynomial_ceiling_for_near_returns/_index|L14643]], on another bound.
 
 ## Open claims that assert one statement
 

@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L14311, L14401]
 created: 2026-12-24T07:08:48Z
-updated: 2026-12-24T09:48:43Z
+updated: 2026-12-24T13:04:20Z
 ---
 
 # theory/models_computation/tao_power_rate/L14558_coalescence_metric_on_affine_maps
@@ -164,8 +164,10 @@ is well below the seeded estimate. The
 already proves that $L(0,k)$ is unbounded.
 The statement concerns integer intercepts only. The inverse of
 a map of positive degree has slope $3^{-a}$ for $a>0$, so it
-lies outside $M$. Left composition
-is not shown to preserve $d$. Clause (f) counts failures to
+lies outside $M$. Left composition with $x+1$ does not preserve
+$d$, by
+[[theory/models_computation/tao_power_rate/L14683_stable_length_of_the_coalescence_metric/_index|L14683 (e)]].
+Clause (f) counts failures to
 coalesce. It does not count starts in different components, and it
 holds whether or not every positive integer reaches one.
 
@@ -241,6 +243,7 @@ the scaled failure probability at $9.5$. At date 16 the exact
 mean is $3473/2048$.
 
 [[theory/models_computation/tao_power_rate/L14560_coalescence_at_a_typical_shift/_index|L14560]] gives the typical size for a growing shift interval.
+[[theory/models_computation/tao_power_rate/L14667_constant_of_a_typical_shift/_index|L14667]] gives the size of $L(0,k)$ for almost every $k$ without the Subspace Theorem, and [[theory/models_computation/tao_power_rate/L14665_upper_bound_for_the_constant_of_a_shift/_index|L14665]] bounds it for every $k$.
 [[theory/models_computation/tao_power_rate/L14561_the_last_two_groups_of_affine_starts/_index|L14561]] gives weights on splits of any finite family.
 [[theory/models_computation/tao_power_rate/L14562_independence_of_affine_sections/_index|L14562]] establishes strict negative type.
 [[theory/models_computation/tao_power_rate/L14563_a_measure_of_splits_on_the_affine_group/_index|L14563]] extends the metric and weights to the affine group.

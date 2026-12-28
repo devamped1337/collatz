@@ -4,7 +4,7 @@ desc: "Closed-product heights, arbitrary-depth rotation discrepancy and exact fa
 tags: []
 sources: []
 created: 2026-10-28T15:00:00Z
-updated: 2026-10-28T15:39:12Z
+updated: 2026-12-25T23:13:28Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/height_rotation
@@ -42,10 +42,11 @@ repair. All results are author-recorded, tier 0.
    continued-fraction and boundary costs. The
    [[theory/g0_cycles/L2978_bounded_boundary_large_cycle_exclusion/_index|bounded-boundary consequence]]
    excludes coprime K>=2^24,d<=14 under the displayed minimum bound,
-   without gap-freeness. The
+   without gap-freeness. [[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640]] excludes coprime K>=2^18,d<=14
+   without that bound, using the least-element bound of L13505 (b). The
    [[theory/g0_cycles/L2979_three_component_profile_exclusion/_index|gap-free three-component theorem]]
    completes its finite remainder and infinite range under that
-   same explicit minimum premise.
+   same explicit minimum premise. [[theory/g0_cycles/L14603_unconditional_profile_exclusions/_index|L14603]] removes that premise.
 4. Full-norm strictness is false even at three components
    ([[theory/g0_cycles/L2981_three_component_full_norm_cover/_index|the exact norm counterexamples]]).
    Selected actual pairs remain available. A stronger proposed choice

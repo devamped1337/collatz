@@ -1,10 +1,10 @@
 /* Exact-integer zero-float Base-3 cubic (l^3) gap-operator certifier for L13707(b).
  *
- * Certifies an upper bound Lambda on the l^3 spectral norm of the reversed-gap
- * Markov recurrence X_a = 2^(-g) (1 + 3 X_(a-1)) mod 3^a with geometric gap law
- * P(g = j) = (1 - y) y^(j - 1), y = u / v = 37 / 100. Every averaging step,
- * tail truncation, three-way l^3 norm, and final componentwise ratio rounds
- * strictly upward in exact integer arithmetic (zero floating-point operations).
+ * Certifies the comparison T(V) <= Lambda V for the twisted correlations
+ * of the reversed-gap law X_a = 2^(-g) (1 + 3 X_(a-1)) mod 3^a with geometric gap law
+ * P(g = j) = (1 - y) y^(j - 1), y = u / v = 37 / 100. The final sweep
+ * rounds the averages, three-way l^3 norms and ratios upward. Initializing
+ * both tails at M bounds the infinite sums in Step 3 of the proof.
  *
  * Usage:
  *   base3_cubic_cert [d_max [nthreads]]
@@ -215,9 +215,11 @@ static uint64_t run_base3_cubic(int d_max, uint64_t u, uint64_t v,
                                      J_rat, K_rat, V, T, pow2, w_even, ind2,
                                      (ti * n_tiles) / nt, ((ti + 1) * n_tiles) / nt,
                                      n_tiles, tile_w};
-                pthread_create(&ths[ti], NULL, b3_worker, &tasks[ti]);
+                if (pthread_create(&ths[ti], NULL, b3_worker, &tasks[ti]) != 0) exit(4);
             }
-            for (int ti = 0; ti < nt; ti++) pthread_join(ths[ti], NULL);
+            for (int ti = 0; ti < nt; ti++) {
+                if (pthread_join(ths[ti], NULL) != 0) exit(4);
+            }
 
             uint32_t maxT = 0;
             for (size_t i = 0; i < sz; i++) if (T[i] > maxT) maxT = T[i];
@@ -232,9 +234,11 @@ static uint64_t run_base3_cubic(int d_max, uint64_t u, uint64_t v,
                                      J_rat, K_rat, V, T, pow2, w_even, ind2,
                                      (ti * n_tiles) / nt, ((ti + 1) * n_tiles) / nt,
                                      n_tiles, tile_w};
-                pthread_create(&ths[ti], NULL, b3_worker, &tasks[ti]);
+                if (pthread_create(&ths[ti], NULL, b3_worker, &tasks[ti]) != 0) exit(4);
             }
-            for (int ti = 0; ti < nt; ti++) pthread_join(ths[ti], NULL);
+            for (int ti = 0; ti < nt; ti++) {
+                if (pthread_join(ths[ti], NULL) != 0) exit(4);
+            }
         }
         free(ths);
         free(tasks);

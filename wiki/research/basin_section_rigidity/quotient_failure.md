@@ -4,7 +4,7 @@ desc: Fair pair absorption yields a one-dimensional section quotient for both si
 tags: []
 sources: []
 created: 2026-10-26T06:45:18Z
-updated: 2026-12-02T17:47:14Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/basin_section_rigidity/quotient_failure
@@ -75,3 +75,6 @@ Fredholm argument.
 
 Density zero also gives no limit along the scales $2^h$.
 [[research/basin_section_rigidity/harmonic_criterion|The page on the harmonic criterion states the summability that gives one, and what then follows for the map $3x+1$]].
+For both signs, and for $(ax+c)/2$ with any odd $a\ge3$ and $c$,
+[[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208 (tier 0) proves, for every positive divisor $q$ of $c$ prime to $a$, that an invariant set $E$ is a union of residue classes modulo $q$ up to density zero if the sum of $1/n$ over the $n\in E$ with $2n+q\notin E$ is finite]].
+At $q=1$ this is density 0 or 1.

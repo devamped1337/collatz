@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T04:20:00Z
-updated: 2026-10-07T21:06:06Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/corridor_injectivity_plank
@@ -47,7 +47,11 @@ C 2^{(1-delta) j} for ANY delta > 0, then sum_j j A_j 2^{-j}
 converges and the corridor channel drops out of the spray residual
 list — any exponent strictly below 1 suffices, polynomial savings
 are not needed. This is the plank's whole demand: a certified
-sub-capacity bound on realized corridor words.
+sub-capacity bound on realized corridor words. For the windows of one orbit
+with distinct values,
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) gives such a bound with exponent 0.94995...; for the realized
+corridor words of the whole block it does not.
 
 **What stands (recorded census data, exact scanned ranges,
 never coverage beyond them).** Exhaustive per-block first-return

@@ -113,7 +113,7 @@ tier: 0
 depends_on:
   - L13534
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion
@@ -376,6 +376,9 @@ certificate ($N = 7{,}475{,}709$ bits).
 ## Roadmap
 
 - [ ] Independent adversarial verification for tier-1 promotion.
-- [ ] Extend formal dilate independence (a2) to the $R = 1$ boundary and
-  all-orbit ODE exclusion to implicit first-order ADEs at oscillating
-  positive even density.
+- [ ] Extend formal dilate independence (a2) to the $R = 1$ boundary.
+- [x] [[theory/g2_divergence/gf/L15484_even_times_at_oscillating_density/_index|L15484]]
+  gives a natural boundary for $F$ and $G$ and excludes implicit
+  first-order algebraic differential equations also at oscillating
+  positive even density. The proof uses the ratios of consecutive
+  coefficients of $G$.

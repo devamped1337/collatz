@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L2977"]
 created: 2026-10-28T15:00:00Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # theory/g0_cycles/L2978_bounded_boundary_large_cycle_exclusion
@@ -45,4 +45,4 @@ The [[research/g0_cycles/cyclic_lag_minors/height_rotation/evidence/_index|evide
 
 ## Roadmap
 
-The displayed conditional conclusion is complete at author standing. The [[research/g0_cycles/cyclic_lag_minors/height_rotation/_index|uniform source-conditioned selection sketch]] remains open at the compatible ordinary-source case.
+The displayed conditional conclusion is complete at author standing. [[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640]] proves the same exclusion of d<=14 from K>=2^18 without the minimum premise, with the least-element bound of L13505 (b) in its place. The [[research/g0_cycles/cyclic_lag_minors/height_rotation/_index|uniform source-conditioned selection sketch]] remains open at the compatible ordinary-source case.

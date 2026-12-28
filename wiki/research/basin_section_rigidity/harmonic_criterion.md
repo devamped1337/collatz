@@ -4,7 +4,7 @@ desc: A one-sided harmonic criterion. Every positive orbit reaches 1 exactly whe
 tags: []
 sources: []
 created: 2026-12-02T17:46:34Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # research/basin_section_rigidity/harmonic_criterion
@@ -29,6 +29,15 @@ has a tier. The theorem uses two claims on file:
 [[theory/models_computation/source_elimination/L12442_almost_sure_affine_coalescence/_index|L12442 (tier 0), at the relation $Y=X+1$ only]],
 and
 [[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522 (tier 0), which is checked by Lean against an outside formal development and not in the corpus's own Lean tree]].
+The limit argument is also a claim on file:
+[[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208 (tier 0)]] proves that under (H) below the set of starts that
+reach 1 has natural density 0 or 1. For the odd branch $(ax+c)/2$,
+take odd $a\ge3$ and odd $c$, with $q$ a positive divisor of $c$
+prime to $a$. Under the corresponding loss condition, an invariant
+set agrees off a set of density zero with a union of residue classes
+modulo $q$ stable under multiplication by 2 and $a$.
+Its clause (e) derives estimate (1) below from (H), so that proof does
+not use L12442. L13522 is still what excludes the two constants.
 
 ## The statement
 
@@ -205,14 +214,21 @@ $(5\cdot2^{2k+1}-1)/3$ that are prime to 3.
   that is unbounded along $j=(3^k-1)/4$, $k$ even.
 - For $3x-1$ the conclusion is false, since it has three cycles.
   L13522 is a statement about $3x+1$, and the compression uses the
-  coordinate $z+1$; neither is available there.
+  coordinate $z+1$; neither is available there. In place of L13522,
+  L14213 at offset $-1$ (next item) supplies the density, and
+  [[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209(c) (tier 0) proves that statements 1 and 2 are equivalent for $3x-1$ too, where both are false]].
 - *Computed in an earlier work, not rerun here; its program is not in
   the repository.* For $3x-1$ and the basin of its fixed point 1,
   samples of $n$ from $[2^h,2^{h+1})$ at $h=16,64,256,1024$ gave the
   shares 0.161, 0.119, 0.0705 and 0.0405 of starts that reach 1 while
   $2n+1$ does not. At the larger sizes that is a decay of about
   $h^{-0.4}$; if it continues, the harmonic sum of those losses
-  diverges. On $3x+1$ the same samples had no loss, and the share of
+  diverges. The divergence itself is proved without the samples:
+  [[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208(a) (tier 0) makes the density of a basin with a finite sum 0 or 1]],
+  and
+  [[theory/models_computation/tao_power_rate/L14213_signed_arrivals_in_prescribed_residues/_index|L14213 (tier 0) gives each of the three basins positive lower density]].
+  [[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209(d) (tier 0) states it for every invariant set of $3x-1$ that is neither empty nor everything]].
+  On $3x+1$ the same samples had no loss, and the share of
   the pairs $2n$, $2n+1$ that had not reached a common term with
   equal numbers of odd steps by the clock $h+1$ was 0.46, 0.38, 0.30
   and 0.22. So the merging behind (1) bounds the losses of a block

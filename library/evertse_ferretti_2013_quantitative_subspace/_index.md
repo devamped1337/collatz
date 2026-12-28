@@ -8,7 +8,7 @@ license:
   evertse_ferretti_2013_quantitative_subspace.pdf: reserved
   evertse_ferretti_2013_quantitative_subspace_author_preprint.pdf: unstated
 created: "2026-10-27T00:00:00Z"
-updated: 2026-12-22T21:20:15Z
+updated: 2026-12-27T04:55:53Z
 ---
 
 # Evertse–Ferretti (2013): A further improvement of the Quantitative Subspace Theorem
@@ -23,13 +23,17 @@ updated: 2026-12-22T21:20:15Z
 
 [[evertse_ferretti_2013_quantitative_subspace/equation_1_1|equation_1_1]]: A finite union of proper subspaces over the chosen number field for a fixed system of local forms.
 
+[[evertse_ferretti_2013_quantitative_subspace/proposition_12_1|proposition_12_1]]: An order bound for a nonzero normalized derivative at a grid point on a product of hyperplanes of large Euclidean height.
+
 [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4|proposition_4_4]]: The printed single-space claim is separated from the finite-union conclusion supported by its class argument.
+
+[[evertse_ferretti_2013_quantitative_subspace/proposition_9_2|proposition_9_2]]: Two bounds on the product of the successive infima for algebraic vectors, including systems with nonzero total weight.
 
 [[evertse_ferretti_2013_quantitative_subspace/quantitative_comparison|quantitative_comparison]]: A comparison of the selected 2002 preprint and 2013 journal bounds, preserving normalization, quantifier and effectivity limits.
 
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_1|theorem_2_1]]: The explicit large-Q count with its full determinant, height, dimension and saving dependence.
 
-[[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|theorem_2_2]]: The printed single-space conclusion is contradicted; a separate conditional union bound avoids the defective final count simplification.
+[[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|theorem_2_2]]: The single-space conclusion is contradicted. A separate determinant partition proves the printed count for a union over the ground field.
 
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_3|theorem_2_3]]: The explicit interval count and width leave interval locations unknown; the distinguished space has a separate coefficient-height bound.
 
@@ -81,6 +85,11 @@ merging their normalizations. The
 separates direct cutoff use from prospective replacements of qualitative
 arithmetic inputs and records the estimates that remain open.
 
+[[../wiki/theory/models_computation/tao_power_rate/L15799_split_paths_from_integer_and_inverse_samples/_index|L15799(a)]]
+uses (1.1) over the rationals at infinity, two and
+three through the two-label comparison of L14401.
+The finite counted agreement test uses only fair bits.
+
 **Read status: claims checked at the stated scope, with the small-Q
 quantifier and count qualifications and partial Corollary 3.2 coverage
 below; proof not verified.**
@@ -92,12 +101,14 @@ clause with journal page images. Printed page $p$ is file page $p-512$.
 | [[evertse_ferretti_2013_quantitative_subspace/definitions\|Definitions]] | 513 (1), 518–520 (6–8), 523 (11), 534–536 (22–24) | Normalized absolute values, (2.1)–(2.15), sup and Euclidean heights, actual coefficient fields |
 | [[evertse_ferretti_2013_quantitative_subspace/equation_1_1\|Equation (1.1)]] | 513–514 (1–2) | Qualitative Subspace Theorem over a number field for a finite set of places |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_2_1\|Theorem 2.1]] | 520 (8) | Large-Q count, cutoff and quantifiers |
-| [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2\|Theorem 2.2]] | 521 (9), 529–530 (17–18) | Printed count and contradicted single-space conclusion; defective final count simplification; separate author conditional union bound |
+| [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2\|Theorem 2.2]] | 521 (9), 529–530 (17–18) | Printed count, contradicted single-space conclusion, and defective final count simplification. L15446 proves the count for a union. |
 | [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4\|Proposition 4.4]] | 527–528 (15–16) | Printed statement, class argument and qualified finite-union reading |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_2_3\|Theorem 2.3]] | 521–522 (9–10) | Exceptional-space definition, interval count, widths and unknown locations |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_3_1\|Theorem 3.1]] | 523–524 (11–12) | All absolute-inequality hypotheses, coefficient costs, count and cutoff |
 | [[evertse_ferretti_2013_quantitative_subspace/corollary_3_2\|Corollary 3.2]] | 524 (12), with 533 (21) | Partial: printed product and count checked; numerical meaning of $H_0$ for the product reduction unresolved |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_3_3\|Theorem 3.3]] | 524–525 (12–13) | Absolute height intervals outside a computable space |
+| [[evertse_ferretti_2013_quantitative_subspace/proposition_9_2\|Proposition 9.2]] | 541–542 (29–30) | Product bounds on absolute successive infima for general weights |
+| [[evertse_ferretti_2013_quantitative_subspace/proposition_12_1\|Proposition 12.1]] | 551–552 (39–40) | Nonvanishing on grids in hyperplanes, including the degree ratios, height threshold, and derivative order |
 
 The short gap arguments and deductions on pp 525–530 and pp 533–534 were
 read at the scopes recorded on the result pages. The coefficient-height
@@ -107,10 +118,33 @@ proof of Theorem 2.3 and its full dependencies were not verified. Other
 theorems, including the full filtration results, are not extracted.
 No whole-paper verification or independent acceptance is claimed.
 
+[[../wiki/theory/models_computation/tao_power_rate/L15791_a_fair_word_for_fixed_lists_of_shifts/_index|L15791]]
+uses (1.1) over the rationals at infinity, two and three
+through the occupied cells lemma. It groups frequencies
+before comparing a fixed list on one binary word.
+
+[[../wiki/theory/models_computation/L15422_moving_subspace_scales/_index|L15422]]
+uses the existence conclusion of Proposition 12.1 for the last
+columns in a system of minors.
+[[../wiki/theory/models_computation/L15423_polynomial_subspace_intervals/_index|L15423]]
+also uses the upper bound in Proposition 9.2 for a fixed twisted
+height and a separate approximation system. Both implications
+are author-recorded and conditional on the indicated estimates.
+
+[[../wiki/theory/models_computation/tao_power_rate/L15782_two_observations_after_shared_bits/_index|L15782]]
+uses (1.1) over the rationals at infinity, two, and
+three. At fixed dimension it rules out concentration
+of the nonzero digits in too few cells.
+
 [[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765
 uses (1.1) for linear independence of two Perron series values with 1]].
 The forms are fixed over the coefficient field. The argument needs
 only a finite union of proper subspaces, with no bound on their number.
+
+[[../wiki/theory/models_computation/tao_power_rate/L15783_first_visits_at_matching_scales/_index|L15783]]
+uses (1.1) at infinity, two and three for occupied cells
+in the Fourier comparison of two stopped clocks. The
+subdivision is fixed before taking the height to infinity.
 
 The [[../wiki/research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/quantitative_scope|growing-burst quantitative scope calculation]] is a consumer of these
 thresholds, with the independent small-point example recorded as
@@ -136,20 +170,17 @@ proper spaces. The two independent rational points in L8173
 contradict that single-space wording. The printed proof divides points
 into finitely many archimedean classes and proves dependence within each
 class, which supports a finite union conditional on the stated Lemma 4.3.
-The final numerical simplification on p 530 is separately false: at
-$n=2$, $d=1$, $\delta=1$, its left-minus-right exceeds $18802$.
-This invalid calculation does not refute a union assertion with the
-printed count, which remains unresolved here. The
-[[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|canonical count discussion]]
-gives a separate bound obtained by counting the two families of parameter
-intervals and retaining their class costs, with the full hypotheses and
-endpoint conventions. That replacement is author-recorded and conditional
-on Lemma 4.3, whose external proof has not been re-derived. The supporting
-definitions and local gap/class calculations on pp 518–520 and 525–530
-were compared on images; no independent acceptance of the replacement is
-claimed. These are repository-derived qualifications, not a published
-erratum. The disputed wording agrees with the print; no OCR correction is
-asserted.
+The final numerical simplification on p 530 fails at
+$n=2$, $d=1$, $\delta=1$, where its left-minus-right exceeds $18802$.
+The [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|canonical count discussion]]
+records the calculation and a conditional union bound retaining the
+original class costs. A separate [[../wiki/theory/models_computation/L15446_projective_determinant_cover/_index|author-recorded proof in L15446]]
+gives the printed count for the **union** over $1\le Q<C_0$.
+It uses a direct partition at the infinite places and does not assume
+Lemma 4.3. The space may depend on the point at a given $Q$.
+The supporting definitions and local gap and class calculations on
+pp 518–520 and 525–530 were compared on images. These qualifications
+carry no independent acceptance or claim of a published erratum.
 The consumer uses an elementary finite-box cover for its rational
 unimodular systems, stated with proof, and does not need the stronger
 printed quantifier. No failure of the large-Q theorem is inferred.

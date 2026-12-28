@@ -4,7 +4,7 @@ desc: Three statements, each equivalent to the absence of a second positive cycl
 tags: []
 sources: []
 created: 2026-12-02T21:13:00Z
-updated: 2026-12-04T02:53:16Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/g0_cycles/second_cycle_density_criteria
@@ -296,6 +296,9 @@ This is the form for cycles of
 - **What the maps must have.** The merging of adjacent starts with
   equal counts, (K1), fails for $x\to(3x+q)/2$ with $q>1$ prime to 6:
   equal ends and equal counts at $z$ and $z+1$ would give $q\mid3^k$.
+  At distance $q$ such a merging does hold for almost every 2-adic
+  start:
+  [[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209 (tier 0) proves it on the way to its clause (a)]].
   Lau's theorem is for the addend 1 and positive starts.
 
 ## What was on file

@@ -4,7 +4,7 @@ desc: "Couple both paid quotient depths, force ordinary balanced relations, and 
 tags: []
 sources: []
 created: 2026-10-29T18:17:06Z
-updated: 2026-10-29T18:32:47Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/normalized_quotient_coupling
@@ -62,6 +62,7 @@ separate treatment. Native windows of width 2c do not force equality.
    every following-depth count. This is the explicit conditional
    [[theory/g0_cycles/L12662_ordinary_depth_balanced_relations/_index|relation
    theorem]], using the published Rhin bound. No period floor is imported.
+   [[theory/g0_cycles/L14606_unconditional_depth_balanced_relations/_index|L14606]] holds the theorem with no logarithmic hypothesis.
 3. Transform that relation into the paid base-four carry vector of
    [[theory/g0_cycles/L12663_depth_balanced_integer_carries/_index|L12663]]:
    held, but possibly zero and with no smallness conclusion.

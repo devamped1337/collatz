@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:03:16Z
-updated: 2026-10-26T14:40:13Z
+updated: 2026-12-24T23:40:11Z
 ---
 
 # Bruyère–Hansel–Michaux–Villemaire (1994): Logic and p-recognizable sets of integers
@@ -151,6 +151,14 @@ stated finite-union-of-products restriction. The exploration's
 [[../wiki/theory/models_computation/L5450_finite_rectangle_height/_index|L5450]]
 re-derives that restriction and its bounded-height consequence directly,
 and numerical order separates it from the synchronous class.
+
+[[../wiki/theory/models_computation/L15207_one_kernel_rigidity_in_base_m/_index|L15207]]
+(tier 0) assumes Cobham's theorem in the "only if" parts of its clauses (a) and
+(b): an invariant function of a positive map x/m, (ax+c_r)/m with a finite
+kernel in base m, or in base a, is periodic. It cites Theorem 7.7 for sequences
+in one variable, with Theorem 7.3, by which such a sequence is definable in
+⟨N, +⟩ exactly when it is ultimately periodic. It uses Theorem 6.1 only in a
+comparison with a recorded result on the reachability relation.
 
 **Read status: claims checked.** The definitions of V_p, of p-definable and of
 p-recognizable sets and sequences (pages 199, 205 and 207), the formula for the

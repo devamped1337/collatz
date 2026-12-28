@@ -4,7 +4,7 @@ desc: "For each fixed rotation boundary count an effective conditional exclusion
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # theory/g0_cycles/L2986_fixed_boundary_cycle_exclusion/_proof
@@ -116,6 +116,9 @@ The statement is for each fixed d, with a threshold depending on d.
 It gives no exclusion for arbitrary growing boundary count. The minimum
 hypothesis remains conditional, with
 [[theory/g0_cycles/L2921_uniform_sector_cycle_minimum/_index|L2921 supplying its source-qualified motivation, not an upstream audit here]].
+For coprime totals, [[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640]] excludes $d\le13$, $d\le14$ and $d\le20$
+from $K\ge2^{16}$, $2^{18}$ and $2^{19}$ without this premise, with the
+least-element bound of L13505 (b) in its place.
 Literal forcing clearings multiply the height and change the minimum
 premise. Negative labels, negative forcing and native multiplier five do
 not satisfy the unit positive assumptions. The result is author-recorded.

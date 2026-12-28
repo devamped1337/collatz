@@ -67,7 +67,7 @@ tier: 0
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-12-09T06:13:26Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills
@@ -163,9 +163,21 @@ the
 door. Lemma C is stated and proved for every integer solution Y (T extended to
 Z); the per-solution domain checks — thresholds, positivity, nonzero margins,
 non-straddling — are part of the statement and travel with every downstream use.
-N = 5 is open and compute-bound; nothing here asserts anything about five or
-more states. The high-threshold fooling census and the register-avoidance
-phenomenology are downstream programs, recorded at the doors, not claimed here.
+The kills proved here stop at four states. The question of five or more, which
+the statement lists as open at N = 5, is settled by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0): no P1 certificate exists with any number of states, at any threshold.
+This includes the conclusions of K3 and K4, by a proof without enumeration or
+SAT. The exclusion also follows from Corollary 0.3 of [_proof.md](_proof.md):
+the converse of a certificate at N0 contains every orbit pair of T above N0 - 1
+and the reverse of none, and part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0) excludes such a synchronous relation. For T the theorem
+`thm_run_pair_cycles` (b) of
+`paper/parts/p06_certificates/automatic_relations.tex` excludes it too. The
+sixty finite systems of the N = 5 window remain undecided. The high-threshold
+fooling census and the register-avoidance phenomenology are downstream programs,
+recorded at the doors, not claimed here.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the automatic-certificate lane this claim sweeps:
@@ -206,11 +218,12 @@ collapse lemma are all derived in-page; no corpus claim is consumed
 (the adjacent margin-equation and register material used by other
 areas' fooling censuses is re-derived here in the form Lemma C
 needs). Machine evidence green in quick and full modes. Doors record
-the live frontier (N = 5 window), the certificate-direction
-architecture (exact regular base + searched tail), the
+the N = 5 window, the certificate-direction
+architecture (exact regular base + searched tail) and the
+third-obligation-class question, whose questions about certificates
+L15204 answers, and the
 register-avoidance/deterministic-emptiness program with the repaired
-census discipline, and the third-obligation-class question that any
-uniform impossibility proof must answer. **Kernel scope disclosure**:
+census discipline. **Kernel scope disclosure**:
 the Lean surface `Collatz.L347.statement`/`.claim` renders the abstract
 pumping core alone — walkPeriodicity, blockSplitting, windowTransfer
 (abstract over any obligation family with an m-independent base
@@ -243,36 +256,29 @@ author-recorded until a record is filed under `evidence/verify/`.
   the abstract pumping core only; K3, Lemma C, and the concrete-family
   half of Theorem P are evidence-warranted, K4 by its pinned SAT-derived
   window verdicts.
-- [ ] The N = 5 uniform window (sixty residues, compute-bound):
+- [x] Five or more states: no P1 certificate exists with any number of
+  states, by
+  [[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]].
+  The N = 5 uniform window (sixty residues, compute-bound) is not needed for
+  this:
   [[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window]].
 - [ ] K4's twelve SAT-derived verdicts pinned but not re-run in-tree:
   [[research/models_computation/automatic_certificate_kills_l347/doors/n4_window_reverification/_index|n4_window_reverification]].
-- [ ] The third obligation class any uniform-in-threshold impossibility proof
-  must exhibit:
+- [x] The third obligation class any uniform-in-threshold impossibility proof
+  must exhibit, supplied by the forced orbit pairs of
+  [[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]:
   [[research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class/_index|third_obligation_class]].
-- [ ] The certificate-direction modulo-base search (N = 6..16, r = 2..4):
+- [x] The certificate-direction modulo-base search (N = 6..16, r = 2..4),
+  answered in the negative, since B u U would be a P1 certificate:
   [[research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture/_index|modulo_base_architecture]].
 - [ ] The register-avoidance census completion and unconditional emptiness
   mechanism:
   [[research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance/_index|register_avoidance]].
 
-**Next:**
-1. Execute the N = 5 window [40, 100) — Theorem P fixes everything
-   except the compute; partial windows prove nothing, so the run is
-   all sixty residues or nothing (n5_window).
-2. Re-establish the twelve N = 4 verdicts by re-runnable means (a
-   sanctioned-solver verification round or solver-free backtracking
-   enumeration), closing the one recorded-not-re-run link in K4's
-   warrant (n4_window_reverification).
-3. Hunt the third obligation class — inductivity chains, where the
-   N >= 5 hardness empirically lives — since both known enemy webs
-   collapse as wall material at high thresholds
-   (third_obligation_class).
-4. Push the modulo-base tail search at N = 6..16, r = 2..4: UNSAT
-   extends the kills modulo the base; a surviving candidate that also
-   passes the exact automaton checks of (a)-(c), with Lemma 0.1's
-   finite check below the threshold, would be a G0 proof
-   (modulo_base_architecture).
+**Next:** Re-establish the twelve N = 4 verdicts by re-runnable means (a
+sanctioned-solver verification round or solver-free backtracking
+enumeration), closing the one recorded-not-re-run link in K4's
+warrant (n4_window_reverification).
 
 ## Research
 

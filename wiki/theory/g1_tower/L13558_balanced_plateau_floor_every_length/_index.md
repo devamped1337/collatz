@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:10:55Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/g1_tower/L13558_balanced_plateau_floor_every_length
@@ -183,6 +183,13 @@ number of factors of length $n$ can be $4n$.
 - **No statement for other words of low complexity** beyond the
   report above.
   [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0) has a floor of $3N/5$ bits for a tape of the blocks $1^{d+e}0^{1+g}$ at every depth $d\ge4$ and every length $N\ge N_0(h)$, when the kind of block changes at most $h$ times in each window $[s,4s)$; the threshold $N_0(h)$ is not effective]].
+  For infinite parity words that are not eventually periodic,
+  [[theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index|L15202(b),(c) (tier 0)]]
+  carry out the early repetition for words with few factors, with a
+  height floor for rational followers of either sign. L15202(a) bounds
+  the length of one repetition that does not continue forever, for
+  either sign and every period. For positive rationals and
+  $3^K>2^{|Y|}$, clause (a) of this claim implies that bound.
 - **Not a linear floor for the even steps.** It is a floor for the
   height of a follower of given letters.
 

@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L13782, L13783, L13784]
 created: 2026-12-12T13:08:02Z
-updated: 2026-12-12T13:08:02Z
+updated: 2026-12-26T19:31:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L13797_positive_sampling_of_ternary_densities
@@ -139,6 +139,12 @@ here applies to every list and uses two congruences at the
 split. These comparisons come from searches of the ledger,
 theory and research for ternary densities, reciprocal sums,
 discounts and first visits.
+
+For an escaping component $E$ the deficit $c\rho_E-D_E$
+is the mass $m_E$ in [[theory/models_computation/tao_power_rate/L15575_bilinear_tests_on_ternary_rows/_index|L15575(b)]].
+The signed sum at a single odd depth in (4a) tends to the
+sum of these deficits. The clipped second moment in (3)
+recovers the sum of their squares.
 
 ## Standing
 

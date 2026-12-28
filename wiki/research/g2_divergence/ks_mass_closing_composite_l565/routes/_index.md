@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes
@@ -29,13 +29,10 @@ weaker than the KS-mass close, measured in occupancy mass rather
 than ledger positivity. Tier-0 lead material, not probed; the
 probed copy under L416 is the one to consume.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing/]]: Open route: finance the ST-free charge honestly. "Chain factor ~0.66j"
-has no carrying clause in any filed row; repair is the ST-priority /
-low-chain / high-chain three-way split forced by gap-weighted census,
-failing 0.66j at j = 10 and every level 16-30; corridor dip-filter
-excludes nothing at enumerable levels (census-undecidable); leg (i) is
-graved by exact horizon/saturation checks at tested levels; (DECAY) is
-the recorded sufficient target.
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing/]]: The proposed linear bound on chained runs fails in the finite
+census at j = 10 and j = 16–30. On one distinct orbit L14637(e)
+controls the sum of run counts in all down-windows. The census
+over all exits and the charges of up-windows remain separate.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt proposes an unconditional class bound for the exit-side census pose at its stated j^-4 target, author-recorded and not yet stated with constants or checked by a harness; g-constant, so the weighted leg stays open.
 
@@ -58,6 +55,8 @@ target, not yet written up or checked by a harness; it is
 g-constant, so the weighted leg stays open. The plus-side
 linear-cone occupancy reformulation pinches an in-strip plus-side
 ride into an exact linear value cone, so plus-side in-strip
-finiteness follows from NO-PERSISTENT-DENSITY; this copy predates
+finiteness follows from NO-PERSISTENT-DENSITY, which
+[[theory/g2_divergence/L14636_level_counts_below_the_entropy_rate/_index|L14636]]
+at tier 0 proves; this copy predates
 the probe, and the probed copy under L416 is the one to consume.
 All four are author-recorded candidates, tier 0 by construction.

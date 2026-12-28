@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-10-07T22:34:07Z
+updated: 2026-12-24T22:16:56Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/sharp_g_collapse
@@ -54,7 +54,8 @@ within-stratum conductor of
 gives injectivity of V |-> x_d(V) mod 2^t at level t = A - 1 and
 says nothing at levels j > A, which is where the collapse lives.
 The adelic-rigidity dichotomy P1 quoted as the external input on
-[[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]]
+[[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]],
+which is [[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218]] of this corpus,
 decides cycle-or-void from a word's residue with a no-near-cycle
 margin -- integrality margins, not landing counts at 2-power levels
 beyond A. And any single-cell

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-12-24T16:36:51Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # Claims on the no-nontrivial-cycles problem
@@ -91,6 +91,11 @@ checked in Python), superseded here by L13762 (m >= 138); partial.
 of distinct slopes all on one side of log base three of two,
 with the same conclusion for upper words. The report covers
 both signs and arbitrary numbers of laps. Partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_12_27_subbarao|2026_12_27_subbarao]]: For blocks of slopes all below or all above log base three of two,
+Subbarao classifies integer returns with either orientation at each
+block. The words at block boundaries are powers of six short words.
+Partial.
 
 ***
 

@@ -1,0 +1,437 @@
+---
+name: theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_proof
+desc: |
+  Use Laurent monomials and a triangular change of forms at
+  two for irrational sources. Real size orders the forms on a
+  high rational interval. First occurrences and gap expansion
+  give the word consequences.
+created: 2026-12-26T04:46:59Z
+updated: 2026-12-26T05:26:55Z
+---
+
+# theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_proof
+
+[[theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_index|..]]
+
+***
+
+This proves [[theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_index|L15351]].
+The only theorem imported for the Diophantine estimates is the
+[[../library/evertse_ferretti_2013_quantitative_subspace/equation_1_1|finite-place Subspace Theorem (1.1)]].
+All logs are binary. Fix $q,c$ as in the statement.
+
+## 1. Inverse words
+
+Put $S=\{\infty\}\cup\{p:p\mid 2q\}$. Use $|p|_p=p^{-1}$.
+For a word $W$ of length $\ell$ with $k$ ones, write
+$D(W)=2^\ell/q^k$ for its inverse slope, distinct from the
+total length $D$ in the statement. The inverse branches are
+$y\mapsto 2y$ and $y\mapsto (2y-c)/q$. Each forces its indicated
+parity. Composition gives $y\mapsto D(W)y-cz(W)$.
+For a word of length $t$ partitioned into pieces $W_i$, let
+$D_i$ be the product of the slopes of the earlier pieces.
+Then the input and output satisfy
+$$
+ x+c\sum_iD_i z(W_i)=2^t q^{-J_t}T^t x.                  \tag{1}
+$$
+The set of sources with a given prefix is one coset modulo
+$2^t$ in $\mathbb Z_2$. Nested cosets give existence and
+uniqueness for infinite words. An eventually periodic word
+has a rational source by solving the fixed point equation for
+its period, whose inverse slope has positive valuation at two.
+A word that is not eventually periodic has distinct states.
+
+For a rational $z\ne0$ write $|z|_S=\prod_{v\in S}|z|_v$.
+An $S$-integer has denominator supported on the finite primes
+of $S$. For such $z$, $|z|_S$ is the absolute numerator stripped
+of these primes, so it is at least one. For an $S$-unit both
+$z$ and $1/z$ are $S$-integers and $|z|_S=1$.
+Thus $D_i$ is a positive $S$-unit, and $w(W)=\log|z(W)|_S$
+when $z(W)\ne0$. Since
+$$
+ 0\le q^kz(W)\le\sum_{s<\ell}2^s q^{\ell-1-s}<q^\ell,
+$$
+we have $\mathcal C\le LD$. For lengths at most $N$ all these
+rational data have log height $O(N)$, where the height of a
+reduced fraction is the larger absolute numerator or denominator.
+
+## 2. Fixed forms and sequences
+
+For rational $S$-integer vectors $v$ of dimension $m\ge2$ write
+$H(v)=\prod_u\max_i|v_i|_u$ over all places of $\mathbb Q$.
+At each place in $S$ use a fixed independent system of $m$
+linear forms with algebraic coefficients, with a chosen local
+embedding. For any fixed $\epsilon>0$ the nonzero vectors with
+$$
+ \prod_{u\in S}\prod_i |L_{i,u}(v)|_u\le H(v)^{-\epsilon} \tag{2}
+$$
+lie in finitely many proper rational subspaces.
+
+Indeed take a finite Galois field containing all coefficients.
+For each $u$ transport the chosen forms to **every** place over
+$u$. If $w=\sigma w_0$ above $u$, use $\sigma L$ at $w$ for
+the form $L$ at $w_0$. Since $v$ is rational, all unweighted
+evaluations have the same absolute value there. The local
+degree weights sum to one over $u$, giving exactly the product
+in (2). The height is unchanged by the same calculation. The
+product of the vector norms over the selected places is at
+least $H(v)$ by integrality elsewhere. Dividing by its $m$th
+power gives the hypothesis of (1.1) in the cited theorem.
+Expanding a nonzero defining form in a rational basis of the
+field gives at least one nonzero rational relation on the
+rational points of each exceptional subspace.
+
+We use (2) for vectors of log height $O(N)$ on which no fixed
+nonzero rational relation recurs infinitely often. Their log
+product cannot be at most $-\epsilon N$ infinitely often for
+any fixed $\epsilon>0$, by taking a sufficiently small exponent
+in (2). In dimension one this follows from $|v_1|_S\ge1$ and
+the fixed nonzero coefficients.
+
+In either (a) or the interval assertion of (b), failure gives
+a sequence violating the bound by a fixed positive multiple
+of $N$. Fix the piece count, the pattern of equal words, and
+the zero intercepts on a subsequence. Discard zero terms in
+sums. Regard all rational input data of the calculation as
+sequences, identifying sequences eventually equal. Stabilize
+all rational polynomial zero tests in those finitely many
+sequences, including the $D_i$ and their inverses. Also
+stabilize every comparison of valuations at two of products
+of integer powers of the $D_i$. There are countably many
+tests. For each take an infinite subsequence with a constant
+answer, then choose a strictly increasing diagonal. Each
+answer is eventually constant. The resulting sequence algebra
+is a domain because each nonzero element is eventually nonzero.
+These choices work for every later fixed box size.
+
+The multiplicative group generated by the $D_i$ modulo eventual
+constants is finitely generated and torsion-free, since the
+$D_i$ are positive. Choose monomial representatives $T_1,\ldots,T_b$
+of a free basis. Then $D_i$ is a fixed rational multiple of
+some $T^h=\prod_a T_a^{h_a}$ for $h\in\mathbb Z^b$.
+Distinct monomials have ratios tending to infinity in height.
+Otherwise a ratio would have a constant value infinitely often
+by finiteness at bounded height, and hence eventually.
+
+**Independence.** Suppose there is a shortest rational relation
+among distinct monomials. It has at least three terms. Absorb
+the coefficients in the terms and include their primes in $S$
+temporarily, giving $S$-units $u_1,\ldots,u_k$ with sum zero.
+Take the first $k-1$ terms as coordinates, the last being minus
+their sum. At each place omit a largest of the $k$ terms in
+local absolute value, fixing choices on a subsequence. The
+other $k-1$ forms are independent. Their product over places
+is $1/H(u_1,\ldots,u_k)$ by the product formula, since all
+terms are units outside $S$. This is at most the inverse height
+of the coordinate sublist. By (2) a shorter relation holds
+infinitely often, hence eventually, a contradiction. In
+particular the field $K=\mathbb Q(T_1,\ldots,T_b)$ inside the
+fraction field is a rational function field.
+
+For each fixed nonempty finite support with nonzero rational
+coefficients one also has
+$$
+ \left|\sum_h a_h T^h\right|\ge 2^{-o(N)}\max_h |T^h|.    \tag{3}
+$$
+Indeed replace a largest monomial at infinity by that sum,
+leaving all other forms unchanged. The original log product
+was zero. A fixed linear loss on a subsequence contradicts
+independence by (2), fixing the maximizing index first.
+
+## 3. The algebraic irrational source
+
+For the whole prefix let $F=x+Z$ with
+$Z=c\sum_i D_i z(W_i)$. By (1), $v_2(F)\ge N$.
+Extend $1$ to a basis $1,b_1,\ldots,b_s$ of the $K$-span of
+$1$ and the intercepts $z(W_i)$ by selecting some of those
+intercepts. Express $Z$ in this basis and clear denominators.
+For fixed rational Laurent polynomials $Q\ne0,P,P_j$ we get
+$$
+ QF=xQ+P+\sum_{j=1}^s P_j b_j.                             \tag{4}
+$$
+The rational identities used here hold eventually by Section 2.
+At each exponent in the union of the supports of $Q,P$ the
+coefficient of $xQ+P$ is nonzero, since $x$ is irrational.
+
+Order exponents by eventual comparison of $v_2(T^h)$, breaking
+ties lexicographically. This is a translation invariant total
+order. Let $h_0$ be least in that union. Every monomial in
+$T^{-h_0}Q$ has nonnegative valuation eventually, so
+$v_2(T^{-h_0}Q)\ge-O(1)$ including the fixed coefficients.
+The pure part $T^{-h_0}(xQ+P)$ has a nonzero constant coefficient
+and all its other exponents follow zero in the order.
+
+Write $B_J=[-J,J]^b\cap\mathbb Z^b$. Fix $R$ large enough for
+all supports in (4) shifted by $-h_0$ to lie in $B_R$.
+Use as coordinates
+$$
+ T^h,\ T^h b_1,\ldots,T^h b_s\qquad(h\in B_{J+R}).
+$$
+These are rational $S$-integers independent as sequences over
+$\mathbb Q$ by the two basis choices. At every place use the
+coordinate forms, except at two where for each $g\in B_J$
+replace $T^g$ by the form in (4) evaluating to
+$$
+ T^{g-h_0}QF.
+$$
+All coefficients are fixed and algebraic. Deleting the
+unchanged rows and corresponding columns leaves a triangular
+matrix with the nonzero constant coefficient of
+$T^{-h_0}(xQ+P)$ on its diagonal. The exponents in the $P_j$
+do not affect this minor. In particular a generator whose
+first one is very late costs no extra loss in the replacement.
+
+Each substituted form saves at least $N-O(1)$ bits at two
+relative to $T^g$. Each $b_j$ occurs once per monomial and
+is charged its stripped numerator. The new log product is
+at most
+$$
+ |B_{J+R}|\mathcal C-|B_J|(N-O(1)).
+$$
+On the violating sequence $\mathcal C\le(1-\epsilon)N$.
+Choose $J$ large and fixed with
+$(1-\epsilon)|B_{J+R}|<|B_J|$. This works also for $b=0$,
+when each box has one element. The log height is $O_J(N)$
+and the product contradicts Section 2. This proves (a).
+
+## 4. The high interval for a rational source
+
+Restart (1) at $l$ with the local slopes $D_i$. Put $X=|Y_l|$
+and fix the sign $\sigma$ of $Y_l$ on a subsequence. For each
+distinct piece with nonzero intercept use one generator
+$u_j=d z(W)$, and let $j(i)$ denote the index used at piece $i$.
+Then
+$$
+ F=X+\sigma c\sum_i D_i u_{j(i)}
+   =\sigma 2^{r-l}q^{-k}Y_r,\qquad v_2(F)\ge r-l,            \tag{5}
+$$
+where $k$ counts the ones on $[l,r)$. Each $u_j$ is an
+$S$-integer, with total log cost at most
+$\mathcal C+O(\log d)=\mathcal C+o(N)$.
+All log heights are $O(N)$ by the recurrence and Section 1.
+
+Multiply each numerator along the segment by the inverse slope
+from $l$ up to its date. The resulting values divided by $Y_l$
+are partial products of $1+cd/(qY_i)$ over odd steps. Since
+$|Y_i|\ge 2^{\delta N}$ and $\log d=o(N)$, these products are
+uniformly $1+O(N2^{-\delta N+o(N)})$. Taking differences across
+pieces gives
+$$
+ |D_i u_{j(i)}|\le 2^{-\delta N/2}X
+$$
+eventually. This is where the high interval enters.
+
+Use Section 2 with these rational data. Take $R$ covering the
+exponents of the $D_i$. Begin a rational basis with all
+$X_g=T^g X$ for $g\in B_J$. They are independent by cancellation
+of $X$. Extend to a basis of the span with the list
+$T^h u_j$, $h\in B_{J+R}$, taking the latter in order of
+increasing real magnitude and keeping just those increasing
+the dimension. Fix the finite orders of both lists on a
+subsequence. A skipped term uses only the $X_g$ (unrestricted in size)
+and retained generator terms of no greater magnitude.
+
+At two replace each $X_g$ by $T^g F$. Each correction term is a
+fixed multiple of a listed generator term of magnitude at most
+$O_J(2^{-\delta N/2}|X_g|)$. After expanding in the basis and
+subtracting the contributions of retained generator terms,
+the remaining combination of $X_h$ satisfies the same bound.
+If nonempty, divide by $X$ and apply (3). Every $X_h$ involved
+is strictly smaller in magnitude than $X_g$. Thus modulo
+the retained terms the replacement is triangular with diagonal
+one, even if no generator term was retained.
+
+At other places use coordinates. For each $g$ the combined
+product from $X_g$ is at most $X2^{-(r-l)}$, since $X$ is an
+integer and $T^g$ is an $S$-unit. Explicitly,
+$$
+ \left(\prod_{u\in S,\ u\ne2}|T^g X|_u\right)|T^g F|_2
+ = X|F|_2\prod_{p\mid q}|X|_p \le X2^{-(r-l)}.
+$$
+Each retained term contributes
+$|u_j|_S\ge1$. Thus the log product is at most
+$$
+ |B_J|(\log X-(r-l))+|B_{J+R}|(\mathcal C+o(N)).
+$$
+Since $\mathcal C\le LN$, a fixed positive linear violation
+of (b) again gives a negative linear bound for sufficiently
+large fixed $J$. Section 2 excludes this and proves the
+interval assertion.
+
+## 5. Distinct inputs
+
+Restricting a partition to an interval need not preserve
+$\mathcal C$. It does preserve the upper bound on $D$ if we
+split every copy of each affected piece at the same offsets
+before restriction. At most three times as many pieces result.
+
+Put $h_i=\log(d+|Y_i|)$. The recurrence bounds each upward
+increment by $K_0=\log(q+|c|+2)$. Suppose first that
+$h_0=o(N)$ along a sequence as in the second part of (b).
+Use (C) with $\eta=1/2$. At least half the length is in copies
+after the first, so some repeated piece has length
+$m\ge N/(2M(1/2))$. Its two starting numerators differ by a
+nonzero multiple of $2^m$ by (1) and distinctness. Some
+$h_i$ therefore exceeds $\beta N$ for fixed $\beta>0$.
+
+Take $0<\delta<\min(\beta/2,\beta/(8K_0))$. Before the first
+crossing of $\beta N$ start just after the last height below
+$\delta N$. The interval to the crossing has initial height
+at most $\delta N+K_0$ and length at least
+$\beta N/(2K_0)-1$. Throughout, $|Y_i|\ge2^{\delta N/2}$
+eventually since $\log d=o(N)$. Use a second partition from
+(C) with $L\eta<\beta/(8K_0)$ and restrict as above.
+Section 4 bounds the length by $\delta N+K_0+L\eta N+o(N)$,
+a contradiction.
+
+If $h_0\le(1-\epsilon)N$ for fixed $0<\epsilon<1$ along a
+subsequence, the minimum through $\lfloor(1-\epsilon/2)N\rfloor$
+must be $o(N)$. Otherwise Section 4 on that whole prefix with
+$L\eta<\epsilon/2$ gives a contradiction on a further
+subsequence. Cut at a minimizing position. The remaining length
+is at least $\epsilon N/2$ and (C) holds on the suffix by using
+accuracy $\eta\epsilon/2$ before restricting. This contradicts
+the small initial height case. Since $h_0-\log(1+|Y_0|)$ is
+between zero and $\log d$, this finishes (b).
+
+## 6. Words
+
+For a fixed rational source in $\mathbb Z_2$ the denominator
+is odd and fixed. If the word is not eventually periodic, (b)
+rules out (C) along any sequence of prefixes. For an algebraic
+irrational use (a) and $L\eta<1$. This proves the first test
+in (c).
+
+**Exponential growth.** Let $s_j=|h(\sigma^j(a))|$ as in (c).
+The output prefixes are nested, so $s_j$ is nondecreasing.
+It is a matrix-power sequence by counting letters, and hence
+satisfies a fixed linear recurrence. A vector of successive
+terms of the recurrence order is a matrix orbit. Its norm in
+Jordan coordinates is of order $j^u\lambda^j$ for the largest
+active modulus and then the largest active polynomial degree.
+Indeed the blocks occupy separate coordinates and the leading
+term in an active coordinate of that degree has magnitude
+asymptotic to a positive constant times $j^u\lambda^j$.
+Nilpotent blocks vanish eventually. Monotonicity compares the
+norm to the last entry, giving $s_j\asymp j^u\lambda^j$ with
+$\lambda>1$ by hypothesis.
+
+Choose $j$ least with $s_j\ge N$. Each reachable letter occurs
+in $\sigma^R(a)$ for one fixed $R$ by nesting. For fixed $t$
+and large $j$, cut the output according to the letters in
+$\sigma^t(a)$. Each image has length at most $s_{j-t+R}$.
+There are at most the alphabet size many distinct images.
+Omit empty ones. Since $N>s_{j-1}$, the upper limit of $D/N$
+is $O(\lambda^{R+1-t})$ with constant independent of $t$.
+Choose $t$ large, then restrict to the first $N$ letters by
+Section 5. This gives (C).
+
+**First occurrences.** In a finite word of length $N$ let $p$
+count its length-$m$ factors. Suppose one repeats. For integer
+$1\le s\le m/2$, cut into pieces of length $s$ with a possibly
+shorter last piece. Locate the first occurrence of each piece.
+Their union misses
+$$
+ [i+s-1,i+m-s+1)
+$$
+whenever the length-$m$ factor at $i$ occurred earlier.
+Indeed any of the chosen intervals meeting this middle part
+lies within the factor, and could be moved earlier. There are
+$N-m+1-p$ such middle parts with distinct left ends and common
+length $m-2s+2$. Together they exclude at least $N-p-2s+2$
+letters. Cut the first occurrences at all their endpoints and
+copy the subdivisions back. Each resulting piece copies one
+cell of the union. Thus $D\le p+2s-2$ using at most
+$O((N/s+1)^2)$ pieces.
+
+**One test length.** Suppose $p(m)\le Cm$ infinitely often
+with $C\ge1$. Take $N=Km$ for a fixed integer $K>C+2$.
+The prefix has a repeat and taking $s=\lfloor m/2\rfloor$
+gives $D\le(C+1)m$. For algebraic irrational sources choose
+$K>L(C+1)$ to contradict (a).
+
+For a fixed rational source with distinct inputs, among the
+starts $0,\ldots,N-m$ at most $Cm$ have $|Y_i|<2^{m-1}$.
+Two such starts with the same factor would have equal
+numerators modulo $2^m$, hence equal numerators. All others
+have $h_i\ge m-1$. Consider the maximal consecutive intervals
+with $h_i\ge m/3$ reaching $m-1$. Each starts with
+$h_i\le m/3+K_0$ since $h_0$ is fixed. Its ascent to $m-1$
+uses at least $m/(2K_0)$ of the small starts for large $m$.
+There are at most $2K_0C+1$ such intervals. On each,
+$\log |Y_i|\ge m/4$ eventually. Restrict the partition to the
+steps between its endpoints. By Section 4 each interval has
+at most $(1+L(C+1))m+o(m)$ sites. This counts all but at most
+$Cm$ starts and fails for
+$$
+ K>2+C+(2K_0C+1)(1+L(C+1)).
+$$
+This proves (c) even for a sparse sequence of test lengths.
+
+**Two examples.** For a $k$-automatic word, let a finite
+automaton read the base-$k$ digits of the index, most
+significant first. A new initial state can ignore leading
+zeros and output the letter at zero when it reads only zeros.
+If there are $s$ states, at most $s$ aligned blocks of length
+$k^a$ occur. The state just before the last $a$ digits
+determines the entire block. Take $a$ least with $k^a\ge m$.
+A factor of length $m$ lies in two adjacent blocks and is
+specified by their types and its offset. Hence
+$p(m)\le s^2 k^a\le s^2 k m$.
+
+An episturmian word on $s$ letters has its factors closed
+under reversal and at most one right-special factor of each
+length, meaning one with two or more right extensions. Counting
+right extensions gives $p(m+1)-p(m)\le s-1$. Both arguments
+apply to a finite alphabet of positive gaps as well.
+
+## 7. Expansion of the gaps
+
+The expanded ones are at $A_j$. Taking the two-adic limit in
+(1) gives $x=-(c/q)U$. Eventual periodicity of the bits would
+give eventual periodicity of the spacings. If all gaps are at
+most $b$, the starting offset and $m$ gaps determine a length-$m$
+binary factor. Thus the binary count is at most $b$ times the
+gap count. For unbounded gaps every positive length has
+infinitely many gap factors. This proves the transcendence
+tests of (d).
+
+Suppose now $U$ is algebraic and $A_n/n\to\theta<\infty$.
+Then $\max_{j\le n}|A_j-\theta j|=o(n)$ by separating a fixed
+initial segment. For any piece of $b$ gaps with internal
+partial sums $B_j$ we have $B_j=\theta j+o(n)$ uniformly.
+Its expanded intercept has numerator before reduction
+$$
+ \sum_{j<b} q^{b-1-j}2^{B_j}
+ \le b\,2^{\max(\theta,L)b+o(n)}
+$$
+over $q^b$. Hence $\mathcal C\le\max(\theta,L)D_g+o(n)$.
+For irrational $x$ use (a) with $N=A_n$.
+
+For rational $x$ write $X_i=Y_{A_i}$. These are distinct
+nonzero odd integers. The recurrence gives
+$$
+ \log|X_i|=\log|X_0|+Li-A_i+
+     \sum_{j<i}\log|1+cd/(qX_j)|
+   =(L-\theta)i+o(n)
+$$
+uniformly for $i\le n$. The correction sum is $O(\log(n+2))$
+by distinctness, bounding the large terms in $|X_j|$ by
+a constant times $1/|X_j|$ and isolating finitely many small
+values. Thus $\theta\le L$. If equality holds, all odd log
+heights are $o(n)$, so a repeated piece has $o(n)$ gaps by
+congruence at its two distinct starts. Boundedly many pieces
+then give $D_g=n-o(n)$.
+
+If $\theta<L$, discard the first $i=\lfloor\delta n\rfloor$
+gaps for fixed $0<\delta<1$, splitting all copies at the cut.
+The distinct length in gaps does not increase. The remaining
+odd log heights exceed $(L-\theta)\delta n/2$ eventually,
+and between two odd sites each intermediate even site has
+magnitude at least that of the next odd site. Apply Section 4
+to the expanded tail with the numerator estimate above to get
+$$
+ A_n-A_i\le (L-\theta)i+L D_g+o(n).
+$$
+Divide by $n$ and let $\delta$ decrease to zero. This proves
+the aggregate bound for both types of algebraic source.

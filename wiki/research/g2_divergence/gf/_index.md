@@ -1,30 +1,25 @@
 ---
 name: research/g2_divergence/gf
 desc: |
-  The gf family, the orbit generating-function line: a divergent orbit
-  forces an irrational generating function (L172: rational generating
-  functions force eventual periodicity, Bell-Lagarias resolution), and
-  L180's pinning package records why transcendence-grade upgrades stall at
-  convergence radii; research situates L172 in literature and holds L180's
-  open doors. Open: an analytic input separating divergent from convergent
-  orbit series.
+  Generating functions of orbits. L172 connects rationality
+  with periodicity. L180 and L15478 constrain attempts to use
+  the radii across all places. The arithmetic progression
+  question concerns the value-set indicator.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # research/g2_divergence/gf
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/gf/pinning_package_l180/_index|pinning_package_l180/]]: Research on L180's radius-pinning walls for orbit generating functions:
-whether any rationality criterion below radius 1 holds (MT1 target,
-fenced by package constraints, with odd-prime valuation-growth crossing
-shape and 5x+1 kill test), and whether Remark-I's arithmetic-progression
-dichotomy for value-set indicator series resolves. AP branch is narrowed
-3-adically (3 | d, offset prime to 3) but unclosed, and gives no D2
-leverage.
+[[research/g2_divergence/gf/pinning_package_l180/_index|pinning_package_l180/]]: The ratio-set counterexample and the obstruction to a
+centered-disc argument for orbit series below radius one.
+Remark I asks about arithmetic progressions in the value set.
+Any surviving progression must have common difference divisible
+by three and offset prime to three.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/_index|rational_genfun_periodicity_l172/]]: Research around L172 (a rational orbit generating function forces
 eventual periodicity): placing the proof's back half against
@@ -38,9 +33,11 @@ transports verbatim under negation).
 ***
 
 The gf family follows the orbit generating function: a divergent orbit forces an
-irrational series, since rational series force eventual periodicity. Upgrading
-irrationality to a transcendence-grade exclusion is walled at the level of
-convergence radii by the pinning package's theorems; its live doors are the
-below-radius-1 criterion those walls fence and the radius-1 AP dichotomy, and
-the obstruction is that no analytic input yet separates divergent from
-convergent orbit series.
+irrational series, since rational series force eventual periodicity. The
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|criterion below radius one]]
+fails under a restriction on the interval of ratios alone. For
+actual nonrepeating orbits the centered-disc product condition fails
+even for fixed windows, by [[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|L15478]].
+The
+[[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|arithmetic progression question]]
+instead asks about an indicator series indexed by value.

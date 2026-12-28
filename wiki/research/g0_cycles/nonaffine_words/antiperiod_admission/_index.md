@@ -4,7 +4,7 @@ desc: "Full half-factor admission, coalescing seeds, a conditional family exclus
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/antiperiod_admission
@@ -70,6 +70,8 @@ cancels E completely but makes every half fold coalesce. The
 uses the missing H admission and resolves it for that family. The
 [[research/g0_cycles/nonaffine_words/antiperiod_admission/mixed_loops|ordered many-loop case]]
 has a [[theory/g0_cycles/L11674_balanced_twisted_family_exclusion/_index|conditional exclusion for coprime two-type Christoffel lists]].
+[[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] holds both exclusions, and that of L11673, with no
+logarithmic or floor hypothesis.
 Arbitrary ordered lists still have no uniform exclusion or useful target;
 the balanced transfer does not supply a grammar for them.
 

@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-23T02:48:40Z
-updated: 2026-12-23T03:18:23Z
+updated: 2026-12-26T04:57:33Z
 ---
 
 # theory/g2_divergence/L14405_delayed_contact_without_extra_affine_congruences
@@ -188,6 +188,11 @@ of the word remains random in each base. All finite arithmetic
 is displayed in the proof.
 
 ## Roadmap
+
+For inverse comparisons restricted to equal odd depths,
+[[theory/g2_divergence/L15353_odd_return_score_gap/_index|L15353 gives the sharp factor $3/2$]]
+when the reference has only ones and isolated twos.
+Its bound deteriorates with an earlier start on the other path.
 
 The finite obstruction is complete. Forcing contact from
 congruences on a longer path relative to the starting bit length

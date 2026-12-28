@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T22:16:56Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack
@@ -62,6 +62,8 @@ No single repeated cycle tests K_i tending to infinity.
 The active lower-profile supplier permits B_(M,c,phi) and requires
 K_i>=phi(i) with phi tending to infinity. Its conditional equivalence
 to the exclusion is [[theory/g1_tower/pointwise_slack/L8846_profile_supplier_equivalence/_index|L8846]].
+[[theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index|L14618]]
+derives the premise of L8846 from Evertse's Theorem 2.
 That separate statement does not change this card's quantifiers.
 
 Open. Neither a finite path census nor the surviving tree identities

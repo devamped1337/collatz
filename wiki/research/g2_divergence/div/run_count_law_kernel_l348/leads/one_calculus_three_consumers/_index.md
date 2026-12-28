@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers
@@ -109,7 +109,9 @@ approach by squeezing the spray residual --
 the DIV face's sole remainder under L343's single-residual reduction, carried
 on [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325, the
 reciprocal-sum floor program both extension doors feed]]; that program is an
-alternative route, since the floor itself is held by L683 (tier 0). A
+alternative route, since the floor itself is held by L683 (tier 0), and
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds the count in that residual without a complexity bound. A
 discharged L536 caveat does not reach
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
 top-density target, whose roadmap closes the DIV face on the L683 + L325(e)

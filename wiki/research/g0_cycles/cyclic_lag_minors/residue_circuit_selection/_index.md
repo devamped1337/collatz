@@ -4,7 +4,7 @@ desc: "Local residue-circuit certificates and their exact limitations leave the 
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-29T04:23:05Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/residue_circuit_selection
@@ -54,6 +54,7 @@ small-coefficient certificates. There is no uniform selection theorem.
    paid ordinary floors. [[theory/g0_cycles/L2956_repeated_expanding_contexts/_index|L2956 gives the repetition identity]], and
    [[theory/g0_cycles/L2982_three_run_contracting_core_exclusion/_index|L2982 gives a conditional variable-core three-run exclusion]].
    Neither proves the full cover. [[theory/g0_cycles/L2986_fixed_boundary_cycle_exclusion/_index|The fixed-boundary theorem]] also retains its fixed-class quantifier.
+   [[theory/g0_cycles/L14604_unconditional_three_run_core_exclusion/_index|L14604]] removes the minimum premise of L2982.
 6. A sufficient supplier in steps 4--5 would contradict the integral norm
    floor. A different strict nontrivial ordinary unit target would instead
    allow descent. [[theory/g0_cycles/L2990_dyadic_rounding_cycle_rigidity/_index|The tested dyadic rounding class supplies no such target]].

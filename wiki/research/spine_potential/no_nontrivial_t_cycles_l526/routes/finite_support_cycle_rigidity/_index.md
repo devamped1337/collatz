@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: open
 created: 2026-10-24T09:25:00Z
-updated: 2026-10-24T13:06:49Z
+updated: 2026-12-26T10:19:08Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity
@@ -166,6 +166,13 @@ fixed vector vanishes there. Consequently
 If the range were closed, the bounded inverse theorem on the quotient
 by the kernel would give a constant bounding the first quantity by
 the second. This contradiction proves nonclosed range on `ell^1`.
+
+Passing to the odd return also fails to give a finite index.
+On counting $\ell^1$ of positive odd integers,
+[[theory/models_computation/tao_power_rate/L15381_essential_spectrum_of_the_skew_map/_index|L15381(3) gives the closed unit disk as the essential spectrum]]
+for $A=3$, $c=1$, $t=0$. In particular $I-U_0$ is not Fredholm.
+The proof uses arbitrarily long finite rises from varying
+starts and requires no escaping orbit.
 
 ## Positivity repair
 

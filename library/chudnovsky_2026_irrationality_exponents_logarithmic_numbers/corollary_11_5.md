@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T05:14:34Z
-updated: 2026-11-25T05:14:34Z
+updated: 2026-12-26T09:04:43Z
 ---
 
 # Corollary 11.5: a homogeneous two-logarithm measure with exponent 2 + eps
@@ -70,7 +70,12 @@ formalized evidence here.
 
 ## Corpus use
 
-No corpus page consumes the corollary. For `(a, b) = (2, 3)` it bounds the
+[[../wiki/theory/g0_cycles/L15500_odd_spread_near_four/_index|L15500]]
+assumes the estimate for 2 and 3 at exponent 2.0001 to bound the
+odd spread of positive integer cycles from below for sufficiently
+large odd period. It gives no numerical threshold.
+
+For `(a, b) = (2, 3)` it bounds the
 form that Rhin's 1987 Proposition bounds with `u_0 = 0`, by
 `H^(-13.3)` for `H = max(|u_1|, |u_2|) >= 2`, every constant in print.
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328 applies

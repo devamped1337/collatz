@@ -4,7 +4,7 @@ desc: "Positive-height localization, common-context bounds, exact failures and s
 tags: []
 sources: []
 created: 2026-10-29T10:30:00Z
-updated: 2026-10-29T12:56:57Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # research/models_computation/constructive_cycle_residuals/nonlocal_energy/sparse_residuals/guarded_transfer/source_window_selection/affine_bands/selection
@@ -155,7 +155,8 @@ A larger atom count or positive collision mass does not force its
 strict excess; that is the missing universal input.
 
 The narrow-strip count of L9680 applies to an entire nonwrapping
-walk. Sparse visits do not bound the language of intervening excursions.
+walk of width at most 5/4. No nontrivial cycle has a walk that narrow: [[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642]] shows that the
+width exceeds log2(12/5) > 5/4. Sparse visits do not bound the language of intervening excursions.
 The small-germ examples leave the width-5/4 strip, so a fixed-width
 assumption cannot cover the rational-source test domain.
 No ordinary-source width bound has been proved here.

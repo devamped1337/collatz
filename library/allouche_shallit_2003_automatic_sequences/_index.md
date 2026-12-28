@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-12-04T04:00:35Z
+updated: 2026-12-24T23:40:11Z
 ---
 
 # Allouche–Shallit (2003): Automatic Sequences: Theory, Applications, Generalizations
@@ -63,3 +63,12 @@ Theorem 13.5.1 (printed page 391) is Ridout's theorem, which the book states
 without proof. It is the form that
 [[../wiki/research/g2_divergence/occupation_exponent_l980/_index|Step 3b(vi) of the occupation-exponent sketch applies, in a report that is not derived there, to get decay without a rate at a fixed numerator prime to 3]].
 The read status above does not cover it.
+
+Theorem 6.6.2 says that a sequence is k-automatic if and only if its k-kernel
+is finite. Theorems 11.2.1 and 11.2.2 are Cobham's theorem for sets of integers
+and for sequences: what is automatic in two multiplicatively independent bases
+is ultimately periodic.
+[[../wiki/theory/models_computation/L15207_one_kernel_rigidity_in_base_m/_index|L15207 (tier 0) assumes Theorem 11.2.2 to show that an invariant function of a positive map x/m, (ax+c_r)/m with a finite kernel in base m, or in base a, is periodic]];
+it proves the form of Theorem 6.6.2 that it uses. The three statements were
+read in a transcription of the book, not on the page images, and their proofs
+were not verified. The read status above does not cover them.

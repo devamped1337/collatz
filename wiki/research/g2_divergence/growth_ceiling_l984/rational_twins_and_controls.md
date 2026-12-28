@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Rational and p-adic controls for proofs of the linear floor
@@ -360,6 +360,10 @@ there are these two instances, recomputed for this page.
 The construction here is of the same kind. It has any number of
 progressions, cells of density as near to `c_0` as wanted and
 pairwise distinct phases, and it is set against the floor.
+[[theory/g2_divergence/L15200_distinct_segment_carry_across_denominators/_index|L15200 (tier 0) has cycles of the two cells with `A = 5` and `G = 3`, with the moduli `k l` for `l <= k` in place of `m p_l`]].
+It reads them as segments of distinct states of the maps `3x + d`
+and shows that their carry `ln(2^n/3^K)`, with K the number of
+letters O, is bounded by no power of the logarithm of the height.
 
 **Standing.** *Report.* From a working text. A second reader
 checked the argument for the cells `W_0, W_1`, and confirmed the

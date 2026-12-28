@@ -4,7 +4,7 @@ desc: "Actual occupancy, strip scope and Fourier examples prevent unsupported me
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T00:00:00Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_selection/limits
@@ -75,7 +75,9 @@ At (K,A)=(15601,24727), Omega<2 gives an ordinary maximum below
 counts at widths 1.1,1.5,1.7,1.8,1.9,1.94 are respectively
 94,23552,140544,279936,613008,1096416. This test excludes width
 below 1.1 at that count pair, but not the other listed widths. The
-[[theory/g0_cycles/L11689_conditional_narrow_strip_tail/_index|conditional uniform tail]] has its own explicit hypothesis and huge threshold. A rate comparison
+[[theory/g0_cycles/L11689_conditional_narrow_strip_tail/_index|conditional uniform tail]] has its own explicit hypothesis and huge threshold.
+No nontrivial cycle meets its strip hypothesis Omega<11/10: [[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642]] shows that every
+such cycle has Omega > log2(12/5) > 5/4. A rate comparison
 near 1.94 without an effective continued-fraction bound does not justify
 discarding every narrower source or declaring the wider remainder the
 whole open target.

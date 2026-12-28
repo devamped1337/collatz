@@ -75,9 +75,10 @@ zero. See \cref{sec:related_work} for the uniform upper bound and
 the deduction of the limit from earlier preprints.
 
 \begin{proof}[Proof of \cref{theorem_c_pair_law}]
-Each allowed block contains every residue modulo $2^m$ exactly once.
-By \cref{pair_low_digits}, the failure probability $p_m$ on that block
-equals $\Pr(\tau>m)$ on fair bits. Since $d\ge0$, $I\in\Z$ and
+In each allowed block the residues modulo $2^m$ occur once
+each. Hence \cref{pair_low_digits} identifies the failure
+probability $p_m$ on the block with $\Pr(\tau>m)$ on fair bits.
+Since $d\ge0$, $I\in\Z$, and
 $(d,I)\ne(0,0)$, \cref{eng_pair_lemma} applies with denominator
 exponent $\beta$ equal to zero and gives both bounds. With
 $H=|I|/(1+3^d)$ we obtain

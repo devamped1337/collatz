@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T18:17:06Z
-updated: 2026-10-29T18:17:06Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # theory/g0_cycles/L12663_depth_balanced_integer_carries
@@ -35,6 +35,7 @@ The hypotheses can be supplied conditionally by
 [[theory/g0_cycles/L12662_ordinary_depth_balanced_relations/_index|the
 ordinary relation theorem]], but the implication here requires no period
 bound or external logarithm estimate.
+[[theory/g0_cycles/L14606_unconditional_depth_balanced_relations/_index|L14606]] supplies them with no logarithmic hypothesis for K>=2^26.
 
 The [_proof.md](_proof.md) records the argument. The
 [[research/g0_cycles/normalized_quotient_coupling/evidence/_index|shared evidence account]] states the exact finite

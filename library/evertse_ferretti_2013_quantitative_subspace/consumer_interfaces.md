@@ -5,7 +5,7 @@ desc: "Five arithmetic uses, their actual source dependencies, and the estimates
 tags: []
 sources: []
 created: 2026-10-27T17:40:07Z
-updated: 2026-12-09T06:13:11Z
+updated: 2026-12-26T08:26:46Z
 ---
 
 # Consumer interfaces for quantitative Subspace bounds
@@ -17,12 +17,13 @@ is a source-selection guide. This page records application interfaces; it
 does not prove the orbit estimates or upgrade the consuming arguments.
 The 2002 bounds refer to the selected author preprint, with only the journal
 edition's statement of Theorem 2.1 (printed p 27) compared and the source
-proofs not re-derived. The 2013 large-$Q$
-statements have been extracted from the journal; the small-$Q$ single-space
-quantifier is contradicted, and a union with the printed global count remains
-unresolved. The separate author-recorded union bound is conditional on its
-stated class lemma. These limitations and Corollary 3.2's unresolved cutoff
-remain in force at every use; extraction does not verify the source proofs.
+proofs not re-derived. The 2013 large-$Q$ statements were extracted
+from the journal. The small-$Q$ single-space quantifier is contradicted.
+[[../wiki/theory/models_computation/L15446_projective_determinant_cover/_index|L15446]]
+proves the printed global count for a ground-field union at author
+standing. The separate source-based argument assumes its class lemma.
+Corollary 3.2's cutoff remains unresolved. Extraction does not verify
+the source proofs.
 
 | Consumer | Actual arithmetic input | Role of these quantitative sources | Missing application input |
 | --- | --- | --- | --- |

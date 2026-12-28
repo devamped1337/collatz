@@ -4,7 +4,7 @@ desc: "Formal identity scope, exact native controls, and the open coupling from 
 tags: []
 sources: []
 created: 2026-10-29T03:56:06Z
-updated: 2026-10-29T07:45:29Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_coupling
@@ -36,6 +36,7 @@ The finite ordinary floor in L2823 gives K>=1024 and minimum at least
 330750. The later local-rewrite exclusions in L2823-L2824 use their
 explicit un-rederived logarithmic premise and contiguous-support scope;
 those exclusions are not needed for the finite floor.
+[[theory/g0_cycles/L14602_unconditional_balanced_state_exclusion/_index|L14602]] holds the exclusion of the balanced families with no logarithmic premise.
 
 Split according to an original equal-count half cut. No even totals or
 repeated presentation are assumed. With two halves of counts (t,R), let

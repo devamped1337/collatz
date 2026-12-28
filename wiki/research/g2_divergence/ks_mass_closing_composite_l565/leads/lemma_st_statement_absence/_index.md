@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence
@@ -72,7 +72,10 @@ down-window and corridor-only by its own fence (so "the wedge kill
 everywhere" overstates on two axes); L538's clause (ii) states no
 exit-type or gap quantifier (a one-line quantifier, load-bearing for
 any up-exit use below the exact-certificate end, with no reachable
-source to import it from); and
+source to import it from), while
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves its count for all windows of both exit types from level
+862; and
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]](c)'s "every
 other window class" quantifies over a partition that exists only in the
 source registry.

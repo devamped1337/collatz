@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T00:05:43Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-26T08:20:03Z
 ---
 
 # The finite game of L13506 and the transform of a self-similar measure
@@ -129,10 +129,18 @@ biased coin. It follows from the bound `M_k <= A^(k+1)`, and it gives
 one of L984 and far above the proved one. The same claim bounds `phi`
 at the shifted endpoint of an orbit directly, so that decay
 `exp(-a (ln m)^beta)` of `phi` at the integers gives a floor
-`t^beta / ln t`. What is proved towards (T) is
-[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511 (c)]]:
-`A ln ln m` far phases, for every A. (T) is not known to give the bound
-for the game.
+`t^beta / ln t`. For every fixed A,
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511 (c)]]
+gives at least `A ln ln m` far phases for large m.
+[[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543]]
+gives a lower bound of order `(ln ln m)^2`. The same order follows by
+reading the phases in reverse and applying
+[[theory/models_computation/tao_power_rate/L15426_clusters_of_algebraic_powers/_index|L15426]]
+at base `3/2`.
+[[theory/models_computation/tao_power_rate/L15427_covering_arbitrary_phase_targets/_index|L15427]]
+bounds the number of distinct walk endpoints at fixed cost.
+The length bound in (T) remains open. It is not known whether (T)
+would give the bound for the game.
 [[research/g2_divergence/growth_ceiling_l984/one_ratio_numerals|A page has three reports on the numerals in base `-3/2` that carry (T): the least multiple of `6^R` whose numeral cuts into two integers has a cofactor of about `2^(2.7095... R)`; a residue of a root has at most one lift whose consecutive squares share an empty interval; and two such intervals can follow each other across `O(log b)` occupied columns]].
 
 **Data on the paths of the one ratio (reports).** None of this was

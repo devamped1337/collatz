@@ -4,7 +4,7 @@ desc: "Exact pair states, fair-prefix compression, signed boundary transfer, and
 tags: []
 sources: []
 created: 2026-10-24T12:19:46Z
-updated: 2026-12-04T04:37:51Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/pair_kernel
@@ -523,6 +523,11 @@ sum_(j=1)^J 2^(-j) V_b(2^j) = sum_(k=0)^(J-1) (2^(-k)-2^(-J)) D_k.
 So SB holds exactly when sum_(k>=0) 2^(-k) D_k is finite, that is,
 exactly when the sum of 1/n over the boundaries n is finite.
 
+A one-sided sum is enough for the same conclusion.
+[[theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index|L15208 (tier 0) derives density 0 or 1 from (INV) and a finite sum of 1/n over the n with b(n)=1 and b(2n+1)=0 alone, and proves the like for every multiplier that is not a power of 2]].
+For such an n the number 2n is a boundary, so SB implies that this sum
+is finite.
+
 **Proof for s=1.** Here (INV) reads b(2m+1)=b(3m+2). For j>=1 and
 0<=u<1 put
 
@@ -596,6 +601,8 @@ fails if the starts that reach 1 and the starts that reach the cycle
 5,7,10 both have positive upper density. The first density excludes
 density 1 for the starts that never reach 1, and the second excludes
 density 0. The two cycles alone give neither density.
+[[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209(c) (tier 0, through L14213) proves that both sets have positive lower density]],
+so SB fails for 3x-1.
 
 **Consequence in the corpus.** Let B be the set of starts n>=1 with
 T^t(n) different from 1 for every t>=0. If SB holds for the indicator of

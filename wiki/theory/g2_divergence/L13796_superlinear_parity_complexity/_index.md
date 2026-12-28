@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-12T12:42:17Z
-updated: 2026-12-12T12:51:32Z
+updated: 2026-12-26T04:46:59Z
 ---
 
 # theory/g2_divergence/L13796_superlinear_parity_complexity
@@ -111,6 +111,11 @@ Here the multiplier depends on both the length and the
 number of ones. We use products of powers of two and three
 and keep track of when each contribution occurs. Regular
 returns to small states replace any assumption on growth.
+[[theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_index|L15351]]
+uses a triangular change at two for algebraic irrational
+sources. For a bounded number of pieces its lower bound on
+partition cost is the prefix length up to sublinear error.
+
 The comparison comes from searches of the ledger, theory,
 research and library for parity words, repetitions, automatic
 sequences, factor complexity and Subspace Theorem arguments.

@@ -12,7 +12,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T07:13:00Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/spine_potential/paid_excursion/L9002_clock_free_source_price
@@ -35,6 +35,11 @@ the bit length, and if and only if T^t(n)+1<=C'(n+1)^gamma holds
 uniformly for some gamma and C'. For gamma>=2 the exponents match as
 A=gamma-1. Through L3924 it gives a second route from this price to
 L529.
+
+[[theory/spine_potential/paid_excursion/L15210_live_price_gives_excursion_under_carry_exponent/_index|L15210 (tier 0) gives a third route, for exponents A<8, without L6000 or L3924]]:
+this price then gives T^t(n)+1<=C'(n+1)^(9(A+1)/(8-A)), from an
+elementary bound on the carry of distinct states. L15001 covers every A
+with the smaller exponent A+1.
 
 [[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0) shows that each of four other open prices implies this one]]:
 L8989, L8995, L8996 and the rank price L9005. So a refutation of this

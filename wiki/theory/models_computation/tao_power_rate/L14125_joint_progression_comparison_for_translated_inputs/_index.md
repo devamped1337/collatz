@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13794, L13860]
 created: 2026-12-19T17:42:08Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-27T00:28:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L14125_joint_progression_comparison_for_translated_inputs
@@ -111,4 +111,24 @@ $1-o(1)$.
 
 ## Roadmap
 
-The case of equality at $1-\beta$ remains open.
+At equality $\xi=1-\beta$ the joint comparison fails.
+Take the single form $x$ on $[1,X]$ and any fixed odd prime
+$p_0$ in the allowed support. For
+$q=p_0^{\lfloor\beta\log_{p_0} X\rfloor}$,
+[[theory/models_computation/tao_power_rate/L15801_optimal_sampling_of_first_entries/_index|L15801]] gives distance tending to one on **every** class
+already for the first site and date. Projection gives
+the same lower bound for any observation retaining
+these two coordinates. For the site alone it gives
+distance bounded away from zero. The stronger site-only
+limit one in [[theory/models_computation/tao_power_rate/L15803_first_sites_on_selected_odd_progressions/_index|L15803]] uses selected odd moduli without
+fixed prime support.
+
+Dropping the restriction on prime factors can spoil even the
+endpoint comparison above the threshold. On $[X,2X)$ take
+$p=\lceil N/\nu\rceil$ and test $T^p x\in\{1,2\}$.
+The unrestricted probability stays bounded away from zero by
+[[theory/models_computation/tao_power_rate/L14131_joint_landing_time_and_label/_index|L14131's visitor law]]
+applied at $2X$ and $X$. In the selected classes of
+[[theory/models_computation/tao_power_rate/L15360_timed_arrivals_at_sparse_moduli/_index|L15360(c) with upper endpoint $2X$]]
+the probability is $o(1)$. Their moduli satisfy $q\le X^\beta$
+for some fixed $\beta<1$, so $p-(\log q)/\nu\ge(1-\beta)N/\nu$.

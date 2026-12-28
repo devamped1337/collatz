@@ -7,12 +7,12 @@ desc: |
   absorption, the mod-3 sieved packing cap, occupancy capacity,
   run-count laws, dwell caps and in-block dwell rigidity, the
   supercritical count escape. The floor holds through the Garcia-Tal
-  import (L683); the internal floor program's residual is the spray
-  count.
+  import (L683). L14637 bounds the spray count, the residual of the
+  internal floor program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T12:13:21Z
 ---
 
 # research/g2_divergence/div
@@ -54,13 +54,13 @@ in L31's limit-measure frame; no Collatz cross-scale transport analog is
 recorded in-tree.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|divclose_equivalence_package_l325/]]: Doors of the reciprocal-sum floor program set up by L325's five-way
-equivalence (the floor is proved by L683). The live spray residual
-asks for a cap R_j = O(2^j/(j^2 (log j)^{1+eps})) on
-block-run entry counts by chain pinning, whose open core is whether
-joint entry-pair class counts grow slower than the product of single
-counts. Dormant doors record the author-recorded
-chain-pin/entrance-band pass (residual: the middle-band wedge) and a
-face-internal route blocked on an unproved sweeper pin.
+equivalence (the floor is proved by L683). The spray residual's
+cap R_j = O(2^j/(j^2 (log j)^{1+eps})) on block-run entry counts
+holds by L14637; the chain-pinning door asks whether joint
+entry-pair class counts grow slower than products of single counts.
+Dormant doors record the author-recorded chain-pin/entrance-band
+pass (residual: the middle-band wedge) and a face-internal route
+blocked on an unproved sweeper pin.
 
 [[research/g2_divergence/div/dwell_cap_theorem_l343/_index|dwell_cap_theorem_l343/]]: Observations on the dwell-cap theorem L343 rather than attacks on
 it: the one lead records that L533, L547, and L534 consume its
@@ -107,12 +107,12 @@ other two dormant.
 
 [[research/g2_divergence/div/logarithmic_corset_l547/_index|logarithmic_corset_l547/]]: Approaches around L547's logarithmic corset: for every c > 2/3 the
 runs of dwell at least c log2 j carry finite mass, so an orbit of
-infinite run mass carries it on runs shorter than c log2 j, and the
-run count R_j is the sole open residual. The one lead lowers the
-location threshold to c > 1/log2 3 = 0.63093 by composing L348(d)'s
-endpoint-residue run count with L343(a)'s dwell cap, held rows only;
-it is author-recorded and awaits a consumer of the sharper constant
-before minting as a claim.
+infinite run mass carries it on runs shorter than c log2 j. The
+residual left is the run count R_j, which L14637 bounds. The one
+lead lowers the location threshold to c > 1/log2 3 = 0.63093 by
+composing L348(d)'s endpoint-residue run count with L343(a)'s dwell
+cap, held rows only; it is author-recorded and awaits a consumer of
+the sharper constant before minting.
 
 [[research/g2_divergence/div/mod3_sieved_packing_cap_l326/_index|mod3_sieved_packing_cap_l326/]]: Approaches around L326's mod-3 sieved cap on the growth product P_k
 = prod (1 + 1/(3 x_j)), with its exponent 1/9 and packing prices.
@@ -188,5 +188,8 @@ would close hover via L335.
 
 The div family runs the direct DIV-close program: emptying the divergent set
 through the reciprocal-sum floor and the accounting of what a divergent orbit
-must spend. The floor holds through the Garcia-Tal import (L683); the live door
-is the internal floor program's residual, the spray count.
+must spend. The floor holds through the Garcia-Tal import (L683). The internal
+floor program leaves the spray count, which
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds by R_j <= 2^j/j^3 for every j >= 642; the contraction question
+for chained runs stays open.

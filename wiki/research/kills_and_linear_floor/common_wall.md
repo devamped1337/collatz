@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T00:54:19Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:25:18Z
 ---
 
 # The common wall: the least positive start of a word
@@ -298,9 +298,13 @@ have density 1 in one class, where the count may be easier. *It stops at:*
 under a linear lower bound for the predecessors of a fixed start, which the
 claims on predecessor counts state with their premises, a nonempty set of
 failing starts has a positive share of every eligible class; so density 1 in
-one class is the whole problem. *Argument, in outline; reported, not confirmed
-here.* Take the predecessors of one failing start, strip powers of 2, replace a
-multiple u of 3 by `4u + 1`, which has the same next odd term because
+one class is the whole problem.
+[[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614 (tier 0)]]
+proves this for every class, with the linear lower bound of L14132.
+*Derived twice.* The card's author and a later reader, two sessions of the
+Claude family, each derived its proof. *Argument, in outline.* Take the
+predecessors of one failing start, strip powers of 2, replace a multiple u of 3
+by `4u + 1`, which has the same next odd term because
 `3(4u + 1) + 1 = 4(3u + 1)` (derived), and carry each to an ancestor in the
 class at bounded distance and bounded dilation. The last step is
 [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|clause (b) of L13769 (tier 0)]],
@@ -693,7 +697,7 @@ whether it was rerun.
 | 3 | Spectral gap | C | derived | A weight not bounded below, with a use of the gap that survives an orbit along which the weight decays |
 | 4 | Rationality criteria | C | derived; the capacities not confirmed | A criterion whose hypothesis fails for the digits 0 to 7 |
 | 5 | Counting, then amplifying | C | derived; the constant 48 not rerun | A count of bad starts, with multiplicity, that is false for `3x - 1` |
-| 6 | Density in one class | G | not confirmed | A count in one class that does not pass through the predecessors of one failing start |
+| 6 | Density in one class | G | card, L14614 | A count in one class that does not pass through the predecessors of one failing start |
 | 7 | Quadratic characters, GRH | G | derived | A use of the direction of the displacement `x_k - x_0`, which is negative on the square witness |
 | 8 | Mahler measure | G | derived | An upper bound that uses exact closure and not two moments in each residue class |
 | 9 | Denominators of halves | G | derived | An exclusion from a small denominator of a half, for the pairs with G dividing `a - b` |

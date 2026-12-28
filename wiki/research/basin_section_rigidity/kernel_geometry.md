@@ -4,7 +4,7 @@ desc: Under the Subspace Theorem the affine sections of any invariant have the s
 tags: []
 sources: []
 created: 2026-12-24T07:08:48Z
-updated: 2026-12-24T10:15:17Z
+updated: 2026-12-26T04:36:42Z
 ---
 
 # research/basin_section_rigidity/kernel_geometry
@@ -65,6 +65,11 @@ Three consequences bear on the route.
   has infinite dimension. This also follows from the theorem
   on Mahler functions in two bases by the
   [[research/basin_section_rigidity/_index|section-span argument]].
+  With Cobham's theorem in place of the Subspace Theorem,
+  [[theory/models_computation/L14628_odd_base_automatic_invariants_are_constant/_index|L14628]]
+  gives an infinite ternary kernel and
+  [[theory/models_computation/L14629_binary_automatic_invariants_are_constant/_index|L14629]]
+  an infinite binary kernel, for $3x+1$ and for $3x-1$.
 * Fix any two distinct reduced labels. Equality of the
   corresponding sections of the indicator of reaching 1
   is equivalent to the conjecture. The same holds for equality
@@ -83,6 +88,11 @@ scale.
 | $(0,0)$, $(0,k)$, $k\ge1$ | [[theory/models_computation/tao_power_rate/L13875_ordered_pair_comparison/_index\|L13875]] | the constant $b(k)=L(0,k)$ exists and is at least 1 |
 | $(0,0)$, $(a,I)$ | [[theory/models_computation/tao_power_rate/L14311_permanent_failure_of_counted_coalescence/_index\|L14311]] | the count of pairs that never coalesce and the law of their components |
 | $(0,0)$, $(a,I)$ | [[theory/models_computation/tao_power_rate/L14401_two_labels_on_permanent_disagreement/_index\|L14401]] | the same count on a ternary class, and the mean squared difference of a bounded mark |
+
+With no hypothesis,
+[[theory/models_computation/tao_power_rate/L14672_sections_of_low_level_are_distinct/_index|L14672 (tier 0) extends the first row to every pair of different reduced labels of level at most three]],
+and
+[[theory/models_computation/tao_power_rate/L14673_terminal_relations_through_modulus_81/_index|L14673 (tier 0) reduces eventual equality of two sections with different reduced labels of any level to the relation $f(3w+1)=f(w)$ for all large $w$ in one residue class modulo a power of three]].
 
 L14559 (e) gives the rate for the second row: if the target fails,
 the harmonic sum through $X$ grows like a constant times
@@ -114,6 +124,12 @@ $(j-m)\binom{2m}j=m(\binom{2m-1}{j-1}-\binom{2m-1}j)$
 over $j>m$ and double. Together with the upper bound of L14135
 this gives order $\sqrt{\ln N}$ for the maximum and the mean
 over $1\le k\le N$, by comparison with powers of two.
+[[theory/models_computation/tao_power_rate/L14667_constant_of_a_typical_shift/_index|L14667]]
+(d) gives the mean asymptotically, as $\sqrt{\log_2N/(\gamma\pi)}$, and
+[[theory/models_computation/tao_power_rate/L14665_upper_bound_for_the_constant_of_a_shift/_index|L14665]]
+(b) bounds the maximum by
+$(1+\epsilon)\sqrt{2\log_2N/(\gamma\pi)}+C_\epsilon$ for every
+$\epsilon>0$.
 
 ## Observations
 
@@ -210,7 +226,12 @@ the constant one, allowing $o(\log X)$ exceptions through $X$,
 exists exactly when the mark is eventually constant. This
 also characterizes marks whose power series
 satisfies a nonzero homogeneous linear differential equation
-with polynomial coefficients.
+with polynomial coefficients. For Mahler equations, which join
+$F(z),F(z^b),F(z^{b^2}),\ldots$ in one base $b=2$ or $3$,
+[[theory/models_computation/L14630_generating_series_of_invariants_are_not_mahler/_index|L14630]]
+shows under two published theorems that the series of a
+nonconstant invariant with finitely many values satisfies none,
+for either sign in $3x\pm1$.
 
 The group extension of [[theory/models_computation/tao_power_rate/L14563_a_measure_of_splits_on_the_affine_group/_index|L14563]] takes integer exponents,
 including negative ones, and intercepts in $\mathbb Z[1/3]$.
@@ -227,7 +248,11 @@ $$
                        \frac1{\sqrt{\pi\gamma}}
 $$
 
-in mean square. An exact value at an individual nonzero shift
+in mean square.
+[[theory/models_computation/tao_power_rate/L14667_constant_of_a_typical_shift/_index|L14667]]
+proves $L(0,k)\sim\sqrt{\log_2k/(\gamma\pi)}$ outside a set of shifts
+of density zero on fair digits alone, so this scale does not need the
+Subspace Theorem. An exact value at an individual nonzero shift
 does not follow.
 
 ## Remaining questions
@@ -245,6 +270,10 @@ a search for priority in the literature.
 2. **Transport.** Does the analogue of the asymptotic section
    count hold for $3x-1$? For the four labels above, each
    limiting proportion would enter $\kappa$.
+   For the minus map the limiting
+   proportions exist and every component meeting the positive
+   integers has positive density there, by
+   [[theory/models_computation/tao_power_rate/L14710_invariant_densities_for_signed_offsets/_index|L14710 (b) and (c) at $q=-1$]].
 3. **The constant.** For $3x+1$, forcing $\kappa(f)=0$ for
    every invariant would force every invariant to be constant.
    This uses the positive density of every component. The map
@@ -252,3 +281,4 @@ a search for priority in the literature.
    invariants. A proof of constancy must use more than the
    metric shared by the two maps. For the minus map the cycles
    alone imply no positivity of the limiting proportions.
+   [[theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index|L15209(c) (tier 0, through L14213) proves that each of the three basins has positive lower density, and gives no value]].

@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-22T21:09:09Z
+updated: 2026-12-27T03:23:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L14135_coalescence_with_a_moving_count_offset
@@ -76,6 +76,12 @@ same time. Both equalities persist once attained. For fixed
 $(d,I)\ne(0,0)$ the failure probability has order $m^{-1/2}$.
 Both parameters and the interval may vary in the limit.
 
+[[theory/models_computation/tao_power_rate/L15782_two_observations_after_shared_bits/_index|L15782(b)]]
+uses the upper bound at $d=0$ while retaining both
+count observations. In each row the actual site and
+its translated approximation have the same odd slope
+in the unread bits.
+
 ## What it does not give
 
 Failure by time $m$ allows later agreement. The chance of
@@ -120,3 +126,8 @@ The bounds and limit for failure by the deadline are proved.
 The [first meeting date bound](meeting_dates.md) applies the upper
 bound to starts such as $n,5n$ when the meeting site and differences
 of odd counts are known.
+The error-function limit also controls the cost of replacing
+many adjusted counts by one reference count in
+[[theory/models_computation/tao_power_rate/L15370_random_arrival_profiles/_index|L15370(c)'s variance bound]].
+There the low bits of one random intercept affect the fraction
+of a whole residue class reaching one by a central deadline.

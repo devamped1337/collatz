@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-24T11:35:06Z
+updated: 2026-12-27T05:28:33Z
 ---
 
 # research/g0_cycles
@@ -85,6 +85,14 @@ verification obligations. The bounded-start threshold supplement is
 author-recorded; the repaired L620 phase law remains provisional.
 
 [[research/g0_cycles/coupled_height_excursions/_index|coupled_height_excursions/]]: A coupled selector with exact height-strip transport, boundary-pair order gaps, macro exclusions and forcing controls; ordinary unit-source occupancy remains open.
+
+[[research/g0_cycles/critical_product_denominators|critical_product_denominators]]: A proposed logarithmic gain in L14456(1) for primitive critical
+products of neighboring Christoffel words, using signed relations
+among several rotations.
+
+[[research/g0_cycles/critical_product_spectrum|critical_product_spectrum]]: The Fourier support of the gap counts determines small reduced
+denominators to first order. A sharp lower bound for primitive
+products in L14456(1).
 
 [[research/g0_cycles/cycle_completion_separation/_index|cycle_completion_separation/]]: A report. Fix the outer part of a cycle word of the shortcut map and
 the step counts of a missing middle part that starts high above the
@@ -275,6 +283,10 @@ dissolved L261 leg G2'-Z's demands).
 [[research/g0_cycles/nonone_returns/_index|nonone_returns/]]: Literal non-one returns with source residues, both count phases and the unresolved ordinary cyclic selector.
 
 [[research/g0_cycles/normalized_quotient_coupling/_index|normalized_quotient_coupling/]]: Couple both paid quotient depths, force ordinary balanced relations, and isolate the still-open closed-source carry selector.
+
+[[research/g0_cycles/odd_prime_support/_index|odd_prime_support/]]: Bound the prime support near a large maximum and across six odd
+sites. Track the squarefree parts separately to determine the
+subgroup they generate modulo 24.
 
 [[research/g0_cycles/ordered_gap_transport/_index|ordered_gap_transport/]]: Compares consecutive-rank rounding with residue-filtered integer matching. Explicit cuts reject the prescribed close-gap rational fixtures; a large-gap fixture defeats all bounded-weight row cuts and admits locally exact integer matchings. Value coupling and uniform domain selection remain missing.
 

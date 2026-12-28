@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T19:29:52Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sub_kappa_stratum_kill
@@ -78,6 +78,15 @@ at the envelope `Φ(n) = U_0·2^{αn}` — its Corollary A1 case on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]
 — cited, not re-proved; steps (1)–(2), the tape-to-realizer transfer, are
 what this page adds. Theorem B of the floor page is not needed.
+
+For words that are not eventually periodic,
+[[theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index|L15202(c)]]
+(tier 0, unreviewed) proves a stronger conclusion without `DIV*`: if
+`liminf_N p_w(N)/N < κ`, then `ν(w)` is not a rational of odd
+denominator, of either sign. It runs the divisibility and growth
+argument of steps (3)–(4) on signed numerators and does not use the
+floors consumed here. Eventually periodic words, some of which satisfy
+`DIV*`, are outside it.
 
 **What the stratum kill buys on this ladder.** L601 holds `L527 ⟺ TIF*`:
 every DIV*∧H1 word must have infinite tape. This lemma discharges that

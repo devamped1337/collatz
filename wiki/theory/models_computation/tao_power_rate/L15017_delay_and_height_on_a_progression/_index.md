@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L14134]
 created: 2026-12-24T12:19:54Z
-updated: 2026-12-24T12:27:03Z
+updated: 2026-12-26T10:15:44Z
 ---
 
 # theory/models_computation/tao_power_rate/L15017_delay_and_height_on_a_progression
@@ -83,6 +83,17 @@ The two hypotheses on the exceptional counts are open.
 Restricting the first test to visitors leaves the misses out
 of the conclusion. Polynomial height implies eventual repetition
 without identifying the cycle.
+
+For fixed $A,B,d$ in (i),
+[[theory/models_computation/tao_power_rate/L15387_uniformity_in_prime_lists/_index|the strict arrival estimate of L15387(c)]]
+allows an extra arbitrary odd factor at most $N^\rho$ in $q$
+for some $\rho>0$, still requiring $m\le N^B$. Removing the
+binary prefix multiplies $q$ only by a power of three. In the
+[[theory/models_computation/tao_power_rate/L15017_delay_and_height_on_a_progression/_proof|prefix calculation]]
+the new scale satisfies $R\ge N^{1-d}/2$. Thus for the exponent
+$\delta$ in that arrival estimate one may take
+$\rho=(1-d)\delta/2$. This does not give a single positive
+exponent for all delay margins $A$ in the time test.
 
 ## How to verify
 

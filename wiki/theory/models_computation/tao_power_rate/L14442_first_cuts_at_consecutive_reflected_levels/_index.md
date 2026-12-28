@@ -5,7 +5,7 @@ desc: |
   cuts across a prescribed growing interval of levels have
   the ordinary hit frequency. Pairs alone also give a growing
   square of successes before first reaching k, chosen after
-  observation. The full rectangle frequency needs extra inputs.
+  observation. The proof here uses extra inputs for rectangles.
 tags: []
 sources: []
 id: L14442
@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13756, L13778, L13786, L14121, L14122, L14123, L14124, L14165]
 created: 2026-12-23T03:08:46Z
-updated: 2026-12-23T03:18:23Z
+updated: 2026-12-26T08:42:41Z
 ---
 
 # theory/models_computation/tao_power_rate/L14442_first_cuts_at_consecutive_reflected_levels
@@ -196,6 +196,14 @@ list length on disjoint runs. No finite search is used.
 
 ## Roadmap
 
-An exact rectangle frequency without (S) and (V) would need
-further control of joint labels. Quantitative bounds would be
-needed to prescribe a growing square size.
+For a fixed rectangle, §4 of the proof invokes (S) and (V)
+through L14122 (1) only for the longer lists.
+[[theory/models_computation/tao_power_rate/L15455_sampling_many_starts/_index|L15455]]
+supplies the same product law directly. Take the first-hit set
+empty and read the component. For each of the finitely many
+completed patterns at fixed $H,l$, the input interval is fixed
+after scaling by $3^j$ and (10) gives a positive lower bound
+on every scaled separation. The partition is therefore discrete
+with probability tending to one. This removes the need for (S)
+and (V) in that step. A prescribed growing square still needs
+quantitative control.

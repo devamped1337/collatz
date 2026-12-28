@@ -124,7 +124,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-24T11:14:56Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -155,7 +155,8 @@ ships fenced; extract to scan_ext.c and compile with cc -O3.
 
 Author-recorded (tier 0); (I), P1, C1, (V), (B) are candidate
 proofs, (K) is a candidate proof conditional on H2 (named in the
-statement), and (L) is a division of the
+statement, and proved for heads of both parities in
+[[theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index|L14622]]), and (L) is a division of the
 [[research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events/_index|margin_events]]
 door's published event-center identity — all pending fresh-context
 adversarial verification. This claim is the P+ arm's instrument and
@@ -279,7 +280,7 @@ C source (see the scan_ext_c page; ~minutes at -O3).
 
 1. Attack the open P+ side: the base-vs-companion carry comparison
    at word-divergence epochs (the door's P+ brick).
-2. Prove or refute H2 as its own claim — (K)'s only hypothesis;
-   its machine record is universal over every swept event.
+2. H2, (K)'s only hypothesis, is proved for heads of both parities in
+   [[theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index|L14622]].
 3. Probe the (L) locus at larger |r|: the swept slice is small-|r|
    only and |r| is a priori unbounded.

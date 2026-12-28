@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:40:00Z
-updated: 2026-10-07T20:29:54Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary
@@ -59,7 +59,16 @@ PROBE 1).
   divergent rational 2-adic's word has liminf ones-density
   `≥ ln2/ln3` — DIV\*∧H1 words satisfy it, so density yields no
   contradiction) and cycle exclusions (bounded depth — the other side
-  of H1).
+  of H1). On file, two claims proved at tier 0 and unreviewed exclude
+  rational seeds of either sign for words of low complexity. Let `p(m)`
+  count the length-`m` factors of a word that is not eventually
+  periodic.
+  [[theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(3)]]
+  with `k = 1` excludes a rational seed whenever `liminf p(m)/m` is
+  finite, assuming the finite-place Subspace Theorem.
+  [[theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index|L15202(c)]]
+  does so by an elementary argument when that liminf is below
+  `1/(log2 3 − 1)`. The half stays open.
 - Monks–Yazinski Theorem 2.1 chains the equivalences: Periodicity ⟺
   Autoconjugacy (`Ω = Φ∘V∘Φ⁻¹` preserving Q_odd) ⟺ no rational 2-adic
   has a divergent T-orbit; and `Ω(Z⁺) ⊆ Q_odd` ⟺ the Divergent Orbits
@@ -139,7 +148,7 @@ genres. The first genre has unrefereed 2026 entries on the Sturmian
 family, recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence/_index|the
 Sturmian transcendence lead]]: three notes claim that Φ is irrational
-on every Sturmian word, which would settle the open half there, and a
-fourth claims transcendence on the characteristic words of slope below
-about 0.8259, their 0- and 1-prefixed forms and all their shifts. The
-second genre stays empty.
+on every Sturmian word, which L15202(c) proves and which settles the
+open half there, and a fourth claims transcendence on the
+characteristic words of slope below about 0.8259, their 0- and
+1-prefixed forms and all their shifts. The second genre stays empty.

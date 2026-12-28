@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L196_four_family_farkas
@@ -111,9 +111,9 @@ the first Farkas combination yields only
 alpha(L3 - 1) <= beta_{x+2}, satisfiable with beta_{x+2} free
 positive — the family-tuned-observable failure mode whose correction
 L167's standing records (window-length-tuned forms
-u = c(x + 2^K)). Whether the
-unrestricted-U form is recoverable is the open face of this claim
-(see the door below): re-basing the jump-x1 family at j = 2 restores
+u = c(x + 2^K)). The open question about these four families is
+whether one can re-base them for every finite U. Re-basing the
+jump-x1 family at j = 2 restores
 a constant D_{x+2} = -1 read (machine-checked at c = 1/2 on four
 members, t = 162..174), and the door's conjecture is that every
 j >= 2 does so and any finite U excludes only finitely many j, but no
@@ -126,8 +126,7 @@ c > 1 (L200's vacuity).
 its scope carried honestly: the growing-window candidate class dies by
 the kill's own four-family geometry, symbolically across the whole
 parameter range — the U_PRIMARY scope is load-bearing rather than
-cautious, the counter-instantiation is committed surface, and the
-unrestricted form stays an open door]].
+cautious, and the counter-instantiation limits that argument]].
 
 **Standing.** Proved as stated (see [_proof.md](_proof.md)); the
 evidence re-derives all four responses on grids reaching 2^196-2^216,
@@ -157,18 +156,20 @@ filed: promotion waits on the L195 dependency leg recorded below.
 - [x] Survived the batch independent fresh-context adversarial
   verification (responses and closure re-derived by hand); tier 0 as
   filed — authored here.
+- [x] [[theory/wall/wallb/d2_d3/L16075_returns_with_leading_digits/_index|L16075(c)]]
+  excludes certificates for every fixed finite U and real `0 < c < 1`.
+  Take the residue modulo `2^m` and the 2-adic valuations of the
+  forms in U as labels and ignore the leading bit. A uniform positive
+  payment would imply the strict decrease excluded there.
 - [ ]
-  [[research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing/_index|unrestricted_u_rebasing]]
-  — extend the kill to arbitrary finite templates U by re-basing the jump
-  families (machine-probed, unproved).
+  [[research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing/_index|Re-basing the jump families]]
+  to obtain the same four rows for each finite U remains unproved.
 - [ ] Regrade against the batch report of record once the L195
   dependency leg regrades; tier stands 0 as filed until then.
 
-**Next:**
-
-1. Prove the re-basing lemma the door names: j >= 2 restores a
-   constant D_{x+2} read and any finite U spoils only finitely many
-   j — the route from the scoped kill to the unrestricted-U form.
+The remaining family question asks whether j >= 2 restores a constant
+D_{x+2} read and any finite U spoils only finitely many j. L16075(c)
+uses returns to equal labels and does not require that lemma.
 
 ## Verification record (grade of record)
 

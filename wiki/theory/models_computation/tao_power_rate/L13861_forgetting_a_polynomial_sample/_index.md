@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13778, L13782, L13794]
 created: 2026-12-14T08:49:05Z
-updated: 2026-12-14T08:49:05Z
+updated: 2026-12-26T09:56:41Z
 ---
 
 # theory/models_computation/tao_power_rate/L13861_forgetting_a_polynomial_sample
@@ -156,12 +156,22 @@ lower range. The
 separates frequencies at infinity, two and three
 with fixed forms and dimension. The library checked
 the statement against the page image and imports the
-classical theorem. Both limits in (1) are ineffective.
+classical theorem. This proof gives no effective cutoff for
+either limit in (1).
 [[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778 (b)]]
 gives existence of the density of an invariant set.
 [[theory/models_computation/tao_power_rate/L13782_first_visits_in_ternary_classes/_index|L13782]]
 at ternary precision zero gives positivity at each
 odd target prime to three.
+
+For computable data with fixed positive margins,
+[[theory/models_computation/tao_power_rate/L15386_effective_polynomial_comparison/_index|L15386 gives computable cutoffs for both comparisons in (1)]].
+In the early range the endpoint distance alone is at least
+$1-O(W^{-\kappa})$ for a computable $\kappa>0$. In the late
+range one may also retain the first entrance at or below
+$W^\tau$ with its site, date and odd count, or a permanent
+miss. The cutoff controls the comparison error. It gives
+no rate for convergence to an assumed ordinary mean.
 
 ## How to verify
 

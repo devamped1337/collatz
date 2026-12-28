@@ -4,7 +4,7 @@ desc: "Clock-free and clocked source suppliers, exact bit-exhaustion thresholds,
 tags: []
 sources: []
 created: 2026-10-28T07:13:00Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/paid_excursion/primitive_rank/supplier_forms
@@ -44,7 +44,9 @@ under the clock-free supplier, lambda_t(n)<=C C_1^A(n+1)^A for every n
 and every t, with a fixed C_1<10^68 from L3924. So the supplier is
 equivalent to the linear even-step floor at the constant 1-log_3 2, and
 to a uniform bound T^t(n)+1<=C'(n+1)^gamma for some gamma. For gamma>=2
-the exponents match as A=gamma-1.
+the exponents match as A=gamma-1. For A<8,
+[[theory/spine_potential/paid_excursion/L15210_live_price_gives_excursion_under_carry_exponent/_index|L15210 (tier 0) derives such a bound from the supplier without L6000 or L3924]],
+with the larger exponent gamma=9(A+1)/(8-A).
 
 [[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0) derives this supplier from four other open prices]]:
 L8989, L8995, L8996 and the rank price L9005 each imply the clock-free

@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L3, L328, L13628]
 created: 2026-12-24T11:34:59Z
-updated: 2026-12-24T11:34:59Z
+updated: 2026-12-26T08:37:50Z
 ---
 
 # theory/g0_cycles/L15015_periods_in_short_intervals
@@ -103,4 +103,13 @@ selected points cannot all lie on a line.
 ## Roadmap
 
 - [x] Count pairs and ratios using summability.
-- [ ] Bound the multiplicity at a fixed pair of counts.
+- [ ] Bound the multiplicity uniformly over all pairs of counts.
+  [[theory/g0_cycles/L14641_weighted_count_of_cycles_by_odd_count/_index|L14641 (a)]] gives fewer than
+  $0.99254/(\ell-k\log_23)$ cycles at each pair.
+  [[theory/g0_cycles/L15486_collective_margin_from_return_durations/_index|L15486]]
+  lowers the numerator to $1/5$ using descent below $2^{40}$.
+  For the natural logarithmic gap
+  $d=\ell\ln 2-k\ln 3$ with $0<d\le1$,
+  [[theory/g0_cycles/L15441_cycle_counts_by_logarithmic_gap/_index|L15441]] (a)
+  at denominator one bounds the multiplicity by $O(d^{-s})$
+  for some $s<0.905947$. This still grows as the gap shrinks.

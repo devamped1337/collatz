@@ -34,12 +34,11 @@ statement: |
   count/charge bounds — (i) O(j) charge and an eventual O(2^j/j^3)
   count; (ii) charge at most (2L*(j)-1)c(W)=O(j^2) and an eventual
   O(2^j/j^4) count; (iii) the same per-run factor 2L*(j)-1=O(j)
-  and weighted count sum_W c(W)=O(2^j/j^3). Clause (iii)'s
-  weighted count is a named hypothesis, not a filed theorem — and
-  no filed row carries clause (ii)'s j^-4 count either (the
-  graved-leg section on the financing route records that the
-  L341(iii) census cannot supply either count shape on this
-  class); (3)
+  and weighted count sum_W c(W)=O(2^j/j^3). The counts are
+  hypotheses for the pinned convention. For down-windows on one
+  orbit, counting segments after the exit through the first return,
+  L14637 supplies both counts. This says nothing about the census
+  across all possible exits. (3)
   the up-exit class satisfies such a bound at ALL sufficiently
   large levels, not merely through 10^5; (4) the exact threshold
   functions and the pinned convention route every relevant window
@@ -58,7 +57,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -127,7 +126,20 @@ record of its own), and L330 reads tier 1 on
 the refutation review filed under its `evidence/verify/refutation_review_3/`,
 with L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
-no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
+no DIV closure survives from the superseded statement. For excursions
+on a fixed orbit, use
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0): on an orbit with distinct values every class of level-j windows, of
+either exit type and read as excursions out of the block, has at most 2^j/j^3
+members for every j >= 642 and at most
+2^j/j^4 for every j >= 862. This covers the counts in hypotheses (2)(i) and
+(2)(ii) and the count of up-exits in (3). For down-windows the
+post-exit convention of the financing route counts one or more odd
+points per chained segment, up to and including the return. By
+L14637(e) the sum of those point counts is at most 2^j/j^3 from
+j = 642, so (2)(iii) follows too. This leaves the charges, the
+identification of the conventions, and hypotheses (1), (4), and (5).
+The exact-arithmetic author leg (`evidence/main.py`,
 the caps as named hypotheses) and the independent verification leg both support
 the surviving arithmetic; that leg additionally supplies logical
 countermodels proving that finite certification plus quoted slopes does not
@@ -153,8 +165,8 @@ explicit weighted-count hypothesis
 `2^-j` again gives O(j^-2). The ST side is the original O(j) by j^-3
 calculation. Summing `sum_j O(j^-2)` proves the conditional cashing
 conclusion once hypotheses (1), (3)--(5) route and dominate the same windows.
-The high-chain hypothesis is the unfinanced residue, not a result smuggled
-from the census.
+The count in L14637(e) concerns a single orbit. The census over all
+possible starts cannot invoke it.
 
 The exact finite census that forced this split is deliberately weaker than
 an asymptotic theorem. Under proxy A, its low/high counts at j=10,12,14 are
@@ -176,10 +188,10 @@ first possible exclusion is projected near j ~ 44-46, a display, and no
 theorem shows that no feasible census could reach it) — the census decides
 the display question on the operational class only.
 
-This high-chain residue is distinct from the narrow **threshold sliver**
-`Theta_eps(j)<gap<g*(j)` recorded on the route: that threshold sliver has a
-definitional `runs<=gap` financing once its exact thresholds are pinned. The
-new residue is classified by actual chain count after the ST-priority split.
+The HIGH class differs from the narrow **threshold sliver**
+`Theta_eps(j)<gap<g*(j)` recorded on the route. That sliver has the
+bound `runs<=gap` once its exact thresholds are pinned. The HIGH
+class uses actual chain count after the ST-priority split.
 The source-level statement and scope of Lemma ST (cross-horn entry 6) remain
 an explicit dependency debt.
 

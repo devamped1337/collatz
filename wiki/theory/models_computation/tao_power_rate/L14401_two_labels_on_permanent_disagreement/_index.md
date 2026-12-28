@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L14130, L14131, L14135, L14311]
 created: 2026-12-23T03:05:54Z
-updated: 2026-12-23T03:11:45Z
+updated: 2026-12-27T04:55:18Z
 ---
 
 # theory/models_computation/tao_power_rate/L14401_two_labels_on_permanent_disagreement
@@ -98,6 +98,15 @@ root of the log height for its time. The lemma
 The manuscript's separated scales lemma uses the finite-place
 rational Subspace Theorem for the conditional label assertion.
 
+Under the same hypothesis,
+[[theory/models_computation/tao_power_rate/L15799_split_paths_from_integer_and_inverse_samples/_index|L15799(a)]]
+conditions on exactly one of $x,x+1$ visiting five by
+$\lfloor5\log_2 X\rfloor$ for $x$ uniform through $X$.
+Inserted probes use the same absolute deadline. On
+initial intervals of growing length $o(\log X)$ the
+centered counts and neighbor tests have a joint path
+limit. The power tests have finite-dimensional limits.
+
 ## How to verify
 
 Read `pair_absolute_gap` through `neighbours_constants` and
@@ -110,5 +119,19 @@ of each round separately. For the product law compare
 ## Roadmap
 
 For $d/\sqrt B\to a>0$ the limiting probability of permanent
-disagreement is $\operatorname{erf}(a\sqrt\gamma)$. Translations
-of polynomial size still require a different analysis.
+disagreement is $\operatorname{erf}(a\sqrt\gamma)$. For
+translations $y=x+k$ with $1\le k\le X$, including polynomial
+shifts, [[theory/models_computation/tao_power_rate/L15409_permanent_disagreement_at_all_shifts/_index|L15409]]
+gives a uniform relative asymptotic and conditional label law
+under the finite-place rational Subspace Theorem. This extension
+samples the full interval or an octave. The option of prescribing
+a ternary class here applies to the smaller intercept range.
+
+Under the same Subspace Theorem hypothesis,
+[[theory/models_computation/tao_power_rate/L15784_smooth_multipliers_at_first_visits/_index|L15784(b)]]
+uses $x,3x$ to match first-visit corrections for fixed
+odd $y,z$ prime to three with disjoint visitor sets.
+For starts through $2^N$ and deadlines $5N,6N$, the
+best multiplier $(y/z)2^K$ with integral $K$ matches
+a fraction of order $1/N$ of the strict first list,
+up to powers of $4/3$.

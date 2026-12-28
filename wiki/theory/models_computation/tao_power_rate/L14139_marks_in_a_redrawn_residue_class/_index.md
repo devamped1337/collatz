@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L14137]
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-26T09:39:16Z
 ---
 
 # theory/models_computation/tao_power_rate/L14139_marks_in_a_redrawn_residue_class
@@ -87,6 +87,13 @@ include the range where class sizes differ by one.
 The experiment weights a class by its size. There is no
 guarantee for a prescribed residue, and the error in the
 mean square is additive even when $Q/X$ tends to zero.
+
+An average over all classes can miss a sparse list.
+[[theory/models_computation/tao_power_rate/L15369_prescribed_sparse_moduli/_index|L15369 controls the mean square on such a list]]
+for prescribed moduli $2^D b-1$ under the same Subspace
+Theorem assumption. For a fixed finite set, the joint law
+approaches the product of the ordinary first-visit label law
+and the sample law of the reflected count and endpoint.
 
 ## What was on file and what is new
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-24T08:49:58Z
-updated: 2026-12-24T08:49:58Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/spine_potential/L15000_depth_count_threshold_one_half/_proof
@@ -24,7 +24,7 @@ proof of
 [[theory/spine_potential/L13529_core_above_floor_slope/_proof|L13529]]
 with a general predecessor input, and are written out in full, so
 nothing is taken from that page as a premise. Section 6 proves clause
-(b). It uses the first sentence of
+(b). It uses the count for a general target in the statement of
 [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]]
 at $e=0$, and clause (a) of
 [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523]].
@@ -345,11 +345,11 @@ $d_\tau\ge\alpha-\beta\tau$, which is clause (a). $\blacksquare$
 
 ## 6. The input of L13795
 
-Put $H_0=3750000000$. The first sentence of L13795 at $e=0$ says: for a
-positive odd $z$ prime to 3 and a real $X$ with
-$\log_2(X/z)\ge H_0+2^{27}$, at least $X/(2^{H_0}z)$ odd integers $x$
-in $(X/4,X)$ first reach $z$ within $\ln(x/z)/\ln(4/3)$ Syracuse steps.
-At $e=0$ there is one residue class and the condition
+Put $H_0=3750000000$. The count in the statement of L13795 for a general
+target, at $e=0$, says: for a positive odd $z$ prime to 3 and a real $X$
+with $\log_2(X/z)\ge H_0+2^{27}$, at least $X/(2^{H_0}z)$ odd integers
+$x$ in $(X/4,X)$ first reach $z$ within $\ln(x/z)/\ln(4/3)$ Syracuse
+steps. At $e=0$ there is one residue class and the condition
 $0\le e\le(\log_2(X/z)-H_0)/2048$ holds. A Syracuse step on odd
 integers is the map $S$.
 

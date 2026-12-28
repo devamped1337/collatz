@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-26T09:00:30Z
 ---
 
 # theory/models_computation/tao_power_rate/L14134_first_visits_in_growing_residue_classes
@@ -129,3 +129,12 @@ of the counts when $y$ lies on a cycle.
 ## Roadmap
 
 The lower bound is proved throughout the stated range of classes.
+For arbitrary odd $q$ the paper's `landing_small_moduli`
+still gives it for $m\le R^{\delta_0}$ with some absolute
+$\delta_0>0$. The full range fails by
+[[theory/models_computation/tao_power_rate/L15360_timed_arrivals_at_sparse_moduli/_index|L15360(c), the counterexample to the timed bound]].
+Even with $y=1$, $\alpha=1/2$, and $j=0$, there are reduced
+classes modulo $2^p-1$ for every sufficiently large odd
+prime $p$ with a positive fraction of eventual visitors but
+only $o(X/q)$ arrivals in the window. Determining the sharp
+exponent for arbitrary odd $q$ remains open.

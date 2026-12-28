@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-24T11:13:02Z
+updated: 2026-12-27T10:35:45Z
 ---
 
 # theory/g1_tower
@@ -1110,6 +1110,12 @@ reverse a proposed merging cost on actual integer chains at every depth.
 [[theory/g1_tower/L1460_interleaved_grouping_counterexamples/_index|L1460_interleaved_grouping_counterexamples/]]: Actual integer chains at every constant depth admit an interleaved partition
 strictly better than every two-group restart split in budget and height.
 
+[[theory/g1_tower/L14617_moving_deficit_without_a_clock_hypothesis/_index|L14617_moving_deficit_without_a_clock_hypothesis/]]: Under Evertse's Theorem 2, a tending toll-one chain has
+infinitely many indices where the next three clocks are
+small against the elapsed clock. The moving deficit of
+L12064 therefore holds on an infinite set with no clock
+hypothesis. It holds only on some infinite set.
+
 [[theory/g1_tower/L1461_odd_carry_root_lattice/_index|L1461_odd_carry_root_lattice/]]: Primitive carry gcds determine an exact odd congruence lattice. Large gains
 can force its shortest direction to vanish at the retained integer bank.
 
@@ -1130,6 +1136,21 @@ estimate, including all window shifts a/n at least -1/4.
 
 [[theory/g1_tower/L1467_three_phase_primitive_margin/_index|L1467_three_phase_primitive_margin/]]: Open primitive-margin supplier for the three-phase all-reset determinant;
 a sufficient special-schedule exclusion, with no claimed converse.
+
+[[theory/g1_tower/L14704_two_drop_cycles_from_depth_eighteen/_index|L14704_two_drop_cycles_from_depth_eighteen/]]: The bounded-drop inequalities of L10772 with quadratic
+approximation constants for d t <= 2^8192 and exponent 25/6 for
+all d t, at both tolls. At floor one, two drops are impossible
+from depth 18 for toll +1 and toll -1 alike.
+
+[[theory/g1_tower/L14705_return_price_with_quadratic_measure/_index|L14705_return_price_with_quadratic_measure/]]: The return price of L3803 with quadratic approximation
+constants for S <= 2^8192 and exponent 25/6 for all S. The
+least clock then obeys theta kappa < 2 log2 N - log2 h + 13.88,
+in place of 14.3 log2 N.
+
+[[theory/g1_tower/L14706_unit_toll_spread_from_depth_twenty_two/_index|L14706_unit_toll_spread_from_depth_twenty_two/]]: The spread bound of L14465 for unit toll cycles with exponent
+25/6 in place of 133/10. Its coefficient of log2 t is positive
+from depth 22, and the growth rates of the period and the
+spread rise by the factor 3.192.
 
 [[theory/g1_tower/L15003_linear_loss_implies_linear_floor/_index|L15003_linear_loss_implies_linear_floor/]]: The linear-loss hypothesis of L1453, a route to L527, contains a uniform
 linear floor for the even steps, with an explicit constant in its slope
@@ -1152,6 +1173,40 @@ g(a); below the ratio mu* = 1.2141918675... it is below 1/2. No
 Subspace input and no height hypothesis. The ratio is the weight of
 L13495's remark: the hop forces H1_mu. H1 itself gives only the ratio
 3/2, so the quadratic statement stays open.
+
+[[theory/g1_tower/L15339_rank_in_arbitrary_plateau_windows/_index|L15339_rank_in_arbitrary_plateau_windows/]]: The cumulative powers on a fixed-depth plateau have
+almost full Hankel rank on a square set by the entry height.
+A determinant test then forces failures of local linear
+approximation at many depths of the doubling schedule.
+
+[[theory/g1_tower/L15355_ordered_blocks_with_gaps/_index|L15355_ordered_blocks_with_gaps/]]: Disjoint binary blocks with gaps give a transcendental series
+with dyadic value minus 32. At every large order some cheap
+polynomial image is nonzero, but all cheap images vanish at 32.
+The blocks do not form a complete shortcut tape.
+
+[[theory/g1_tower/L15911_smooth_endpoints_at_fixed_lag/_index|L15911_smooth_endpoints_at_fixed_lag/]]: A fixed prime set at two odd-run starts a fixed number
+of runs apart gives an explicit finite search for the
+first start. On a divergent orbit such starts have
+upper Banach density zero in run order. There is no
+bound here on the date of the last such pair.
+
+[[theory/g1_tower/L15937_sparse_relations_on_finite_plateaus/_index|L15937_sparse_relations_on_finite_plateaus/]]: One positive start reaching one can avoid sparse ternary
+relations between block ends on any finite run of plateaus.
+A single counting bound covers several coefficient sizes
+and window lengths on the same orbit.
+
+[[theory/g1_tower/L15944_sparse_counts_at_a_change_of_depth/_index|L15944_sparse_counts_at_a_change_of_depth/]]: After three blocks at the preceding depth, approximate
+counts at widely spaced boundaries force a large entry
+even with exceptions and arbitrary interiors.
+
+[[theory/g1_tower/L15945_plateau_bands_and_repeated_contexts/_index|L15945_plateau_bands_and_repeated_contexts/]]: Separated bands of cumulative bit counts restrict the length
+of a plateau after a depth change. Even without that change,
+few long windows can lie close to the same binary word.
+
+[[theory/g1_tower/L16063_periodic_pieces_at_odd_density_one/_index|L16063_periodic_pieces_at_odd_density_one/]]: On a fixed rational orbit of either sign with odd density one,
+unless it reaches the all-odd fixed point, a late window needs
+logarithmically many periodic pieces in terms of its even count.
+The periods and fractions of ones may vary between pieces.
 
 [[theory/g1_tower/L217_ostrowski_battery_negative/_index|L217_ostrowski_battery_negative/]]: L217 (the area's dead end): the pre-registered Ostrowski
 digit-lattice battery executed exactly as frozen -- 98 target + 404

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/doors
@@ -36,12 +36,11 @@ functions are unpinned; the composed write-up must pin one variant,
 the exact functions and one convention and carry them consistently
 through every leg. The live copy of this door is L565's.
 
-[[research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2) of the refuted L416: beyond j = 100000 the
-beyond-threshold UP-exit windows ride only analytic ~2^{0.9502 j}
-derivations -- the one segment of the financing not on an
-exact-integer certificate. No finite extension of the certificate
-closes it; an all-levels bound or the analytic law as a theorem
-does. The live copy of this door is L565's.
+[[research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2) of the refuted L416: the charged mass of the
+beyond-threshold UP-exit windows past j = 100000. No finite
+extension of the exact-integer certificate closes it. L14637
+bounds the number of these windows at every level; the charge of
+one window remains. The live copy of this door is L565's.
 
 ***
 
@@ -56,8 +55,10 @@ defect record of
 found each gap a missing warrant instead: G1 a missing entailment
 (no exhaustive allocation of runs to the charged window classes), G2
 an infinite-family gap that no finite extension of the exact range
-closes, G3 a scope gap whose j^4 fallback stays conditional (no filed
-row carries the needed j^-4 count), and G4 a definition gap with an
+closes, G3 a scope gap whose j^4 fallback stays conditional
+([[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+at tier 0 supplies the needed j^-4 count, and no filed row the weighted
+count of the windows with many chained runs), and G4 a definition gap with an
 exact countermodel at j = 40. The doors' live copies, re-scoped as
 discharges of L565's hypotheses, are under
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/_index|L565's doors]].

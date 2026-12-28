@@ -9,7 +9,7 @@ desc: |
   input to Theorem 1.1 and the claimed resolution of the smooth-predecessor
   conjecture, unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T18:19:54Z
+updated: 2026-12-26T08:16:35Z
 ---
 
 ***
@@ -147,3 +147,8 @@ the theorem holds with effectively computable constants is not determined.
   and $15/(32\sqrt e)$, with the count $x^{1-o(1)}$ in place of their
   $x/(\log x)^C$ at a fixed exponent; a claimed extension of the exponent
   range, not of the count, unverified here.
+- [[../wiki/theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421]]
+  uses the indicated prime count only conditionally. For each fixed
+  $\beta>0$ and $a>1$, the choice $0<\gamma<\min(1/4,z/a)$ would
+  give both exceptional estimates. Theorem 1.2 remains unverified
+  here.

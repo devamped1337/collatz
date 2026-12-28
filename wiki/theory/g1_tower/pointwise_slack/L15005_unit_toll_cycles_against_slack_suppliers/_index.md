@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L8489, L8833, L8843, L10771]
 created: 2026-12-24T08:49:58Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers
@@ -251,6 +251,10 @@ open statements: a construction for L10771 would close the
 supplier routes L3789, L8833 and L8843 to L3797, and a proof of
 either supplier would refute L10771. A proof of L10771 would leave
 L3797, and the route through it to
-[[theory/spine_potential/L527_g1_tower_kill/_index|L527]], open. A
-floor cycle through any bank with minimum depth and minimum clock at
-least 100 would raise the cutoff of L8843 further.
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]], open. The
+sixteen-edge floor cycle of
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(proved, tier 0, unreviewed), of minimum depth 116 and minimum clock
+131, raises the cutoff of L8843 to at least 117. A floor cycle through
+any bank with minimum depth and minimum clock at least 117 would raise
+it further.

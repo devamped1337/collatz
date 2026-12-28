@@ -113,7 +113,7 @@ depends_on:
   - L118
   - L13707
 created: 2026-12-10T01:22:00Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-24T11:25:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp
@@ -279,6 +279,10 @@ of its proof), verifying density $1$ of $1$-hitting (even under the finite odd
 clock $\lfloor c\log_2 X \rfloor$ for any $c > \kappa = 2.40942083...$) in any
 single eligible odd residue class modulo $2^a 3^b$ (such as $3 \bmod 6$,
 $1 \bmod 162$, or $21 \bmod 864$) is equivalent to full Collatz.
+The lower bound for invariant sets in
+[[theory/models_computation/tao_power_rate/L14613_convergence_share_in_binary_ternary_classes/_index|L14613 (b)]]
+(tier 0) gives the equivalence without a clock for every class modulo
+$2^a 3^b$ from the predecessor count of `L14132`, without `L13707`.
 
 Clause (b) constructs a zero-float, exact-integer finite-level KL LP suite
 covering both 1-step operators $F_{k, s}$ and coherent multi-step operators

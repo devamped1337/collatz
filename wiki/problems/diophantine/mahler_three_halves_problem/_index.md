@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-23T06:31:56Z
+updated: 2026-12-26T19:28:31Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
@@ -114,7 +114,28 @@ mahler_sparse_decoupling lead, a project lead that uses Mahler's recurrence
 [[theory/models_computation/L14479_mahler_three_halves_count/_index|L14479]]
 bounds the count in translated intervals of length $X$ by
 $O(X^{0.498914})$ under the finite-place Subspace Theorem.
-This leaves existence open.
+At a longer finite deadline for large $X$,
+[[theory/models_computation/L14499_coupled_mahler_count/_index|L14499]]
+gives exponent $0.485938$ under the same hypothesis.
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(a)]]
+gives $0.483463$ at that longer deadline for $X\ge2$, using the
+early estimate of L14499 and a direct separation proof.
+[[theory/models_computation/L15574_joint_norm_bound_for_mahler_floors/_index|L15574]]
+gives $0.473610$ using the same separation proof at a shorter
+deadline $\lfloor847h/625\rfloor$ for $h=\lceil\log_2 X\rceil$. The finite
+bounds count distinct floors. For the infinite test each floor
+determines at most one real, so the bounds count Z-numbers.
+Existence remains open.
+
+For the finite test through date $N$, set
+$W=N\exp(-100000\sqrt{\ln N})$.
+[[theory/models_computation/L15364_local_counts_for_confined_powers/_index|L15364(a)]]
+counts the possible floors in every progression of $H$ positive
+integers with odd step and $2^N e^{-W}\le H\le2^N$. Their density
+equals the full-period density up to relative error
+$O(\exp(-c(\ln N)^2))$ for some $c>0$. This gives no lower
+bound on the number of Z-numbers.
+
 [[research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|L527's
 mahler_sparse_decoupling lead reads the tower horn's size recursion as
 Mahler's decoupled Z-number integer-part map and quarries the published

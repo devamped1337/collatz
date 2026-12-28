@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T02:37:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-27T05:04:27Z
 ---
 
 # theory/g0_cycles/L13505_cycle_spread_five_halves/_proof
@@ -694,11 +694,29 @@ same tolls and have different endpoints. Lemma 8.3 and Lemma 12.1 fail
 for it at the passage from a congruence to an equality.
 
 **Other maps.** For `3x - 1` the odd points 5 and 7 form a cycle of
-spread `7/5`; there Lambda is negative, and Lemma 2.1 (iii) fails.
+spread `7/5`; there Lambda is negative, and Lemma 2.1 (iii) fails as
+stated.
+[[theory/g0_cycles/L14721_three_x_minus_one_cycle_spread_five_halves/_index|L14721]]
+(tier 0) proves clause (a) for `3x - 1` with that cycle and the fixed
+point 1 excepted. It carries sections 7 to 12 to that map and closes
+the range of section 9 with the floors of L14702; a second proof there
+uses a tree of its own. For `3x + q` with `|q| >= 3` the order of the
+odd points used in section 7 can fail; the cycle 73, 101, 143, 103 of
+`3x - 17` shows it.
+[[theory/g0_cycles/L14722_three_x_plus_q_cycle_spread_five_halves/_index|L14722]]
+(tier 0) treats cycles of spread at most `5/2` with `z > |q|`. The
+strict order through the closing comparison with twice the first
+value holds exactly when the cycle has no tight pair. L14722 counts
+without that order above `2^8192` odd points and lists the narrow
+primitive cycles for `|q| <= 2000`.
 
-**One side only.** Clause (b) bounds `n ln 2 - K ln 3` from below when
-it is positive. The proof gives nothing when it is negative: the sign
-of `a J_1 - b J_2` is used.
+**The other sign.** Clause (b) bounds `n ln 2 - K ln 3` from below when
+it is positive. The proof of Proposition 5.1 still works with
+`19/12 < n/K < 2` in place of `alpha < n/K < 2`, and with `|r|` and
+`|Lambda|` in place of r and Lambda when `I = 0`, so the same
+integrals bound it when it is negative:
+[[theory/g0_cycles/L14700_two_sided_log_bound/_index|L14700]] proves
+`|n ln 2 - K ln 3| > 2^(-53) K^(-79/19)` for all integers n and `K >= 1`.
 
 **No exclusion of cycles.** Clause (a) forces one odd point above
 `5z/2`. It does not bound the largest odd point from above, and it does

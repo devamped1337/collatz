@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:27:44Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -140,7 +140,10 @@ at least `2.51 h` odd terms among their first `5h`.
 **At the horizon 3.** A bound at a short horizon already moves a
 filed count. `N(H)` is the number of odd starts of H bits whose first
 16H odd terms are at least `2^(floor(H/2))`, as in L13531. The best
-bound proved is `N(H) <= C H^3 2^(0.96446 H)`,
+bound proved is `N(H) <= C H^3 2^((2407/2500) H)`, with `2407/2500 = 0.9628`,
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|by L14646 (tier 0)]],
+with clause (2) of L14538 as the local count.
+The bound `N(H) <= C H^3 2^(0.96446 H)` is proved
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|by L13537 (tier 0)]],
 from the estimate of
 [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]]

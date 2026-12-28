@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -215,11 +215,11 @@ whose bounded-depth subface carries DICT (Phi/Z in one lever).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/occupancy_capacity_squeeze/_index|occupancy_capacity_squeeze/]]: Open route (lead): the DIV-face kill as a block-occupancy capacity
 question. Filed rows force a divergent cofinally tame orbit to
-nearly fill dyadic blocks infinitely often; the missing object is a
-capacity shave for H2-and-CT orbits. Cheap shave routes dead by
-named bricks; the local coset sub-lead killed by an exact
-positive-density family at conductor 5; the surviving bar is global
-— equivalently a backward-word complexity ceiling.
+nearly fill dyadic blocks infinitely often; L14637 proves the
+capacity shave that forbids this, on every divergent orbit. Cheap
+shave routes dead by named bricks; the local coset sub-lead killed by an exact
+positive-density family at conductor 5; a backward-word complexity
+ceiling stays a separate question.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/omega_core_reformulation/_index|omega_core_reformulation/]]: Open reformulation route: G2'-omega — no divergent orbit's 2-adic
 omega-limit set contains a pd point of checkpoint depth <= V —

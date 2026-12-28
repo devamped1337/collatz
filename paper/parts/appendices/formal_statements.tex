@@ -55,7 +55,7 @@ respectively.
 
 \begin{remark}[Scope of the computations]\label{machine_checked_scope}
 The programs use Python~3.9 or later with assertions enabled.
-Three also require a C++ compiler with $128$-bit integers.
+Six also require a C++ compiler with $128$-bit integers.
 \end{remark}
 
 \smallskip
@@ -182,16 +182,31 @@ modulo $R$.
 and intervals in \cref{ik_separate}. It also verifies the two
 minima, $32$ and $24$, in the proof of \cref{ik_return}.
 
+\smallskip
+\noindent\texttt{entry.py} verifies the crossing bound and the
+covering estimate for \cref{real_entry}. It compiles
+\texttt{entry.cpp} (C++17) on a little-endian machine.
+
+\smallskip
+\noindent\texttt{meetings.py} compiles \texttt{meetings.cpp}
+(C++20) to enumerate the visitors in \cref{cor_rate_rises}.
+The eleven progressions in \cref{cor_rate_ten_rises} are
+checked by \texttt{rises.py}. The program \texttt{heights.py}
+uses \texttt{heights.cpp} (C++17) for the minima and counts
+in \eqref{ratio_heights} and tests the ranks in
+\cref{sec:ratio_rank} through total length $86$.
+
+\smallskip
+\noindent\texttt{signed.py} enumerates the short signed cycles
+used in \cref{cycles_mixed_tiles}. The program \texttt{pairs.py}
+counts the possible histories in \cref{cyc_pairs}.
+
 \subsection{Formal statements}
 
-For each result listed below, the tables identify the claim in the
-mathematical ledger and the proposition defined in Lean. Type checking
-these definitions neither proves the propositions nor verifies that
-they agree with the printed assertions.
-
-The shared definitions are in \texttt{Common.lean}. We omit the
-prefix \texttt{Collatz.Paper} throughout the tables. For example,
-\texttt{Orbit.TheoremA1} is defined in \texttt{Orbit.lean}.
+Each table pairs claim numbers with Lean propositions.
+Type checking alone establishes neither their truth nor their
+agreement with the text. Shared definitions are in
+\texttt{Common.lean}. We omit the prefix \texttt{Collatz.Paper}.
 
 \begin{center}
 \small
@@ -234,18 +249,15 @@ I(2) & L14156 & \texttt{Comparisons.SynchronousComparisons}\\
 \end{tabular}
 \end{center}
 
-For A(2)--(3), the definitions cover the limiting laws and the bounds
-on limiting head masses. The proofs also give the finite counts, tail
-estimate and error bound following A. For B(1)--(2),
-\texttt{Starts.TheoremB} uses one constant for all the lower bounds.
-In the tree corollary, the uniform lower and upper bounds imply the
-rates of both maxima. The maxima exist because at each fixed depth
-$H$ the counts take values in $\{0,\ldots,2^H\}$. For G(2), the
-formal statement asserts the existence of $c''$ and omits the profile
-in \cref{factor_complexity_profile}. For G(3),
-\texttt{Segments.FewRisingBlocks} records the consequence
-$N\ll L^2(\ln L)^{30}$. For H, \texttt{Comparisons.Cycles}
-also appears as a conjunct in \texttt{Comparisons.ChristoffelPairs}.
+A(2)--(3) cover the limiting laws and bounds on head masses.
+The proofs also give finite counts, a tail estimate, and an error bound.
+B(1)--(2) use one constant for all lower bounds. In the tree corollary
+the uniform bounds give the rates of both maxima, which exist since
+counts at depth $H$ lie in $\{0,\ldots,2^H\}$. The statement of G(2)
+asserts the existence of $c''$ and omits the profile in
+\cref{factor_complexity_profile}. G(3) records the consequence
+$N\ll L^2(\ln L)^{30}$. For H, \texttt{Comparisons.Cycles} is also
+a conjunct in \texttt{Comparisons.ChristoffelPairs}.
 
 \clearpage
 \noindent\textbf{First visits and Theorems J--O.}

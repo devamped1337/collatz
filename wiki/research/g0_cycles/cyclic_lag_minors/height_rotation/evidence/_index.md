@@ -4,7 +4,7 @@ desc: "Exact finite reductions, retained cyclic words and native controls for cl
 tags: []
 sources: []
 created: 2026-10-28T15:00:00Z
-updated: 2026-10-28T15:39:12Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/height_rotation/evidence
@@ -82,7 +82,8 @@ interval-coding, local consistency and lattice implications. A
 finite passing test never supplies a uniform source selector.
 The global minimum bound in L2978 and L2979 remains an explicit
 hypothesis, with any invocation of L2921 inheriting its standing
-and source qualification. No source paper or external preprint
+and source qualification. [[theory/g0_cycles/L14603_unconditional_profile_exclusions/_index|L14603]] supplies it for L2979 from the
+cycle consequence of L2921. No source paper or external preprint
 is made a premise by this evidence run.
 
 All cycle quantities come from the same actual closed word. Native

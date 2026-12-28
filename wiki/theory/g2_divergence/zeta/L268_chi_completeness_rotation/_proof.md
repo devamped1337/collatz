@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T19:27:41Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # theory/g2_divergence/zeta/L268_chi_completeness_rotation/_proof
@@ -149,11 +149,13 @@ named external input, states in its own frame (pointed words w at
 cycle-or-void, and on the void side |rhat_w| overshoots the cycle
 window (B, say) by the certified relative factor 2^K - 1: the
 interval (B, (2^K - 1) B) contains no |rhat_w| for any word. The
-frame dictionary (K, N) = (r, E), S_w = R(W), Delta = d(W)
-transports the statement verbatim to this page's frame: misses are
-never near-misses -- atom membership carries certified relative
-slack 2^r - 1 against any bounded-precision re-evaluation, both
-twins. Dependency honesty: this part inherits P1's standing
-(author-recorded external input, not yet filed in this corpus);
-part (i) and part (a) stand alone, and no sibling claim of the
-theme builds on (b)(ii). QED (b) as stated.
+odd positions $s_i=A_i$ for $0\le i<r$ give $(K,N)=(r,E)$,
+$S_w=R(W)$ and $\Delta=d(W)$. A positive $c=-1$ cycle corresponds
+by negation to a negative cycle of the signed shortcut with $c=+1$.
+For either twin restrict first to the sector with
+$\operatorname{sign}d(W)=\operatorname{sign}c$. In this sector
+a divisibility failure rules out signed closure, so P1 gives
+$|\widehat r_w|>(2^r-1)B$. A sign failure alone does not imply
+this estimate. This part is conditional on P1 (L218 of this corpus).
+Part (i) and part (a) stand alone. No sibling claim of the theme
+uses (b)(ii). QED (b) as stated.

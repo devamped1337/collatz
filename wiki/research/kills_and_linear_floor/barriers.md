@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-26T20:17:45Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -775,8 +775,13 @@ pin exact architectural limits across all five pillars:
   [[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722 (tier 0)]]
   proves zero-import that no disjoint tapered-terminal
   folded-majorant/Hölder scheme (any finite `L`, arbitrary weights and
-  chunks) can cross `2775/10000` (with `0.277809` achieved directly
-  above it).
+  chunks) can cross `2775/10000`. The bound $0.277809$ in that
+  claim uses Schlickewei (1977).
+  [[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+  gives $0.277801$ with a direct separation argument.
+  [[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+  uses joint weights outside the class in the barrier and gives
+  $0.262768$ for infinite followers.
 - **Single-congruence `{1, 2}`-valuation floor and correlated-pair
   cycle-kernel floor.**
   [[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716 (tier 0)]]

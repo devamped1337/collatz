@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -479,8 +479,9 @@ the corpus's route at `21/32` would all remain.
   [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]],
   [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]],
   [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 the exponent `0.9654`]],
+  [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 the exponent `0.96446`]],
   and
-  [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 the exponent `0.96446`]].
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 the exponent `0.9628`]].
   The predecessors that copy one core, as in section 3 of the proof
   here, do not stay above such a floor in number: one target receives
   at most about `2^(H/2)` starts that are still above it.

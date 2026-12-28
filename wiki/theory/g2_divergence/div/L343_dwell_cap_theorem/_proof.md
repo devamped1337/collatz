@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:39:02Z
-updated: 2026-10-07T20:20:47Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem/_proof
@@ -211,9 +211,11 @@ reciprocal-sum floor holds on every distinct-values orbit with sum_j j R_j
 2^{-j} < infinity: a DIV-face realization must carry log-weighted entry-count
 divergence. The hover hypothesis of the floor program is discharged; the spray
 residual (S) -- entry counts, dwell-1 runs invisible to word pinning -- is the
-sole remaining residual of the DIV face, carried live as the
+one residual of the DIV face that this reduction leaves, carried as the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-door.
+door. The count holds by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0): R_j <= 2^j/j^3 for every j >= 642.
 
 ## The mechanism kill (sign-blindness)
 

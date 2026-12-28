@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-25T03:28:22Z
+updated: 2026-12-28T02:50:29Z
 ---
 
 # library
@@ -301,6 +301,11 @@ the subterms of its right side headed by defined symbols, so that a term
 rewriting system terminates if and only if no infinite chain of them
 exists (Theorem 6) and standard orderings prove termination where a
 direct proof fails; the same for innermost termination. Refereed; unread.
+
+[[astra_2026_relaxed_collatz_conjecture/_index|astra_2026_relaxed_collatz_conjecture/]]: Allowing an upward step on an even input permits access
+to every positive target prime to three. The sufficient
+condition on the two step counts also controls the heights
+of all upward departures.
 
 [[atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/_index|atherfold_2025_almost_sure_bounds_weighted_sums_rademacher/]]: For a Rademacher random multiplicative function f, almost surely the sum of
 f(n)/sqrt(n) over n <= x is O((log log x)^(3/4+eps)) and, for arbitrarily
@@ -767,6 +772,11 @@ rational r other than the -q^n, extending the 1991 paper to negative q.
 Context beside the library's Tschakaloff and q-series irrationality sources
 and the G1 q-difference lead.
 
+[[bourgain_2017_decoupling_exponential_sums_riemann_zeta/_index|bourgain_2017_decoupling_exponential_sums_riemann_zeta/]]: Theorem 4 estimates a complete exponential sum with a smooth
+phase on a dyadic interval. The exponent of the phase
+parameter T is 13/84 plus epsilon when log M / log T
+lies between 17/42 and 1/2.
+
 [[bourgain_2018_paper_erdos_szekeres/_index|bourgain_2018_paper_erdos_szekeres/]]: Bounds the maximum on the unit circle of a product of factors |1 - z^a|:
 dense exponent sets with a small maximum, an exponential lower bound for
 almost full sets, and a lower bound through a dissociated subset. A
@@ -850,6 +860,10 @@ with s n! = P(x) for some integer x, for fixed integer P of degree at least
 2 and fixed s != 0, covering the Brocard-Ramanujan equation, by Pade
 approximation with Siegel's lemma and a nonvanishing determinant: the
 toolkit of G1's Rhin measure (L328) and Mahler pinches (L697, L699).
+
+[[burda_2026_collatz_error_spectrum/_index|burda_2026_collatz_error_spectrum/]]: Burda proves that the errors on segments without repeats
+form a null set even after closure. With repetitions allowed,
+density in the positive half-line detects infinitely many cycles.
 
 [[burr_1985_ramsey_type_property_additive_number_theory/_index|burr_1985_ramsey_type_property_additive_number_theory/]]: Bounds how fast a sequence of integers can grow and still be Ramsey-complete,
 every large integer a sum of distinct terms of one class of any two-class
@@ -2361,6 +2375,11 @@ primitive-divisor arithmetic of 2^n - 3^k.
 has reciprocal modulus sum bounded away from one. A possible technique for
 the cover-density trade-off of the non-lift congruence cover on L568.
 
+[[fitzgerald_tribe_zaboronski_2023_fredholm_pfaffians/_index|fitzgerald_tribe_zaboronski_2023_fredholm_pfaffians/]]: A Gaussian kernel gives the exponential rate and constant
+term of a long gap. Starting the particles on a half-line
+changes the constant. The extraction separates the finite
+Poisson kernel from the analytic asymptotics.
+
 [[flajolet_sedgewick_2009_analytic_combinatorics/_index|flajolet_sedgewick_2009_analytic_combinatorics/]]: Flajolet and Sedgewick: exact symbolic counting, transfer matrices, and asymptotic coefficient methods.
 
 [[flatto_1992_z_numbers_beta_transformations/_index|flatto_1992_z_numbers_beta_transformations/]]: Leopold Flatto (1992), Contemp. Math. 135, 181–201: Mahler's Z-numbers
@@ -2403,6 +2422,10 @@ H(p) <= (log p)^0.9503 unconditionally, a branching-random-walk model
 predicts e log_2 p, and iterates of Euler's phi reach small prime factors.
 A technique analogue for branching models of the 3x+1 backward tree.
 
+[[ford_green_koukoulopoulos_2023_equal_sums_in_random_sets/_index|ford_green_koukoulopoulos_2023_equal_sums_in_random_sets/]]: Models the logarithmic intervals occupied by prime factors
+of a random integer by independent indicators. Lemma 2.2
+controls the error uniformly over events.
+
 [[fornal_2026_large_gcd_disjoint_residue_classes/_index|fornal_2026_large_gcd_disjoint_residue_classes/]]: Any k pairwise disjoint residue classes have two moduli with gcd at least
 k exp(-(2 + o(1)) sqrt(log k / log log k)), and a nearly largest family of
 distinct moduli has two with a large common divisor and small coprime
@@ -2424,6 +2447,10 @@ rotation number and every starting point, the Birkhoff sums of the rotation
 satisfy no temporal distributional limit theorem under any centering and
 scaling. Context for the discrepancy pages on the rotation by log2(3) in
 L526 and L527; a metric result, silent on log2(3) itself.
+
+[[gafni_tao_2026_exceptional_intervals/_index|gafni_tao_2026_exceptional_intervals/]]: Theorem 1.1(ii) gives the prime number theorem for almost
+all intervals of length x^theta when theta > 2/15.
+The exceptional set is measured in the real starting variable.
 
 [[gao_geroldinger_2006_zero_sum_problems_finite_abelian_groups/_index|gao_geroldinger_2006_zero_sum_problems_finite_abelian_groups/]]: Surveys zero-sum sequence invariants in finite abelian groups: Davenport
 constants, inverse structure, subsequence counts, weighted sums, cross
@@ -4560,6 +4587,10 @@ remainder bounds used to certify explicit survival constants.
 
 [[robert_2000_padic_analysis/_index|robert_2000_padic_analysis/]]: Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
 
+[[robert_sargos_2003_third_derivative_test/_index|robert_sargos_2003_third_derivative_test/]]: Averages the absolute values of exponential sums over a dyadic band
+of frequencies. Theorem 1 saves a factor H^(1/9) in the leading
+term and permits a different summation endpoint at each frequency.
+
 [[robertson_2023_number_walls_pt_adic_littlewood/_index|robertson_2023_number_walls_pt_adic_littlewood/]]: Robertson (2023; Mathematika 72, 2026): a counterexample to the t-adic
 Littlewood conjecture yields one for every irreducible P(t), over any
 field (Theorem 1.1.1), and a combinatorial theory of number walls proves
@@ -5030,6 +5061,11 @@ recurrence for the powers of 3/2.
 arbitrary positive reals. Context for the integer-part recurrences of
 Mahler's 3/2 problem: digit-generating integer-part dynamics in an integer
 base, saying nothing about base 3/2.
+
+[[subbarao_2026_collatz_companion/_index|subbarao_2026_collatz_companion/]]: Muralidhara Subbarao studies signed cycles, paths made of
+two expanding blocks, inverse mass, and first meetings.
+The companion gives a return time obstruction and explicit
+finite tests of four meetings after several rises.
 
 [[subbarao_2026_prediction_at_nine_eighths/_index|subbarao_2026_prediction_at_nine_eighths/]]: Two residue tests recognize equal or complementary
 words on a positive 9/8 path. A rule using a fixed

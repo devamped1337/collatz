@@ -16,7 +16,7 @@ license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-12-04T02:09:50Z
+updated: 2026-12-26T08:45:17Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -164,8 +164,12 @@ P > e^{165 ln^{2/3} τ}).
 N_P(δ_1 ⋯ δ_n; a/p^α) = P/q^n + O(r P^{1−γ/r²} ln P). The bibliography
 has three items.
 
-The corpus consumes the paper on research pages only; two claim cards credit
-it without consuming it, and it carries no standing here.
+[[../wiki/theory/models_computation/tao_power_rate/L15493_descent_in_geometric_progressions/_index|L15493]]
+assumes Theorem 4 for the longer ranges of its local parity law
+on geometric progressions. Here the prime is two and the base is
+3 or 5 modulo eight. Its shorter range and descent estimate are
+elementary. Two other claim cards credit this paper without relying
+on its results.
 [[../wiki/theory/models_computation/guarded_mod8/L1235_large_order_finite_reader_normality/_index|L1235's
 card]] credits identity (4), Lemma 2 and Theorem 3 as the source of its
 dyadic-window reading of the digits, its complete-sum bound and its composite

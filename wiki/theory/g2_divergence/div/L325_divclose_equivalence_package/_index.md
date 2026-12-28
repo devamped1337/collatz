@@ -50,7 +50,7 @@ tier: 1
 lean: Collatz.L325.claim
 depends_on: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package
@@ -138,8 +138,11 @@ L*(j) - 1, which fires the hover-kill criterion of
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]] (any cap
 sequence with sum_j L*(j) D_j 2^{-j} finite). The SPRAY residual -- capping the
 number R_j of block-j runs at a summable log-weighted shape, R_j = O(2^j/(j^2
-(log j)^{1+eps})) suffices -- remains an open mechanism in this
-decomposition, with the chain-pinning contraction question posed on the
+(log j)^{1+eps})) suffices -- is met by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0), which gives R_j <= 2^j/j^3 for every j >= 642. Chain pinning
+remains an open mechanism in this
+decomposition, with its contraction question posed on the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 door. These method questions are not unresolved requirements for FLOOR
 or the tame-face exclusion. The dormant face-internal route is the
@@ -311,8 +314,8 @@ refinements; they are not needed to establish the floor or tame-face result.
 
 - [ ]
   [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
-  (open): cap the block-run entry counts R_j at the summable log-weighted shape
-  via chain pinning; the contraction question is the open core.
+  (open): the contraction question for chained runs. The cap on the block-run
+  entry counts R_j at the summable log-weighted shape holds by L14637.
 - [ ]
   [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|chain_pin_entrance_band]]
   (dormant): the executed chain-pin pass, residual = the middle-band wedge.

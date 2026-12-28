@@ -4,7 +4,7 @@ desc: "Portable exact replay for antiperiod cancellation, quotient admission, na
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T19:34:04Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/antiperiod_admission/evidence
@@ -69,6 +69,8 @@ proves Rhin's theorem nor replays that separate finite ordinary floor.
 [[theory/g0_cycles/L11670_single_phase_conductor_invariant/_index|The conductor invariant]]
 is proved for unbounded coefficients by a gcd argument, not by the
 finite bank. All three claims are author-recorded only.
+[[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] supplies the two imported inputs of the conditional exclusion
+from claims on file.
 
 The [[research/g0_cycles/nonaffine_words/antiperiod_admission/_index|source-coverage sketch]]
 retains both ordinary gaps. No successful native return, cap, source

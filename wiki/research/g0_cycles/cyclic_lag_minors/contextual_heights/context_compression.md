@@ -4,7 +4,7 @@ desc: "Exact cyclic core parsings, sharper paid run inequalities and the still-o
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/contextual_heights/context_compression
@@ -12,6 +12,7 @@ updated: 2026-10-28T00:00:00Z
 ***
 
 [[theory/g0_cycles/L2982_three_run_contracting_core_exclusion/_index|L2982 supplies the closed macro recurrence and conditional three-run theorem]].
+[[theory/g0_cycles/L14604_unconditional_three_run_core_exclusion/_index|L14604]] holds the three-run theorem with no minimum premise.
 
 The fixed-context real-shadow bridge is a useful source test of the new
 inequality. Directly, its actual rows have three one-runs of lengths

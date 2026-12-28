@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T11:58:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
@@ -71,6 +71,10 @@ explicit thresholds (eps = 1: j >= ~2.8e5 past T3a's certified
 end, ~7.8e6 past the true crossing), the deep tail closes by
 occupancy, and the sole corridor residual is the MIDDLE-BAND WEDGE
 {(gamma, w): gamma*(j,w) < gamma < 1 + j^{3+eps}/2, w <= W_F(j)}.
+As a lifetime count on one orbit with distinct values, the wedge is
+bounded by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) at 2^j/j^{3+eps}, 0 < eps <= 1, for every j >= 862.
 
 **Filing route.** The chain-pin weld and the entrance-band package are
 filed, respectively, as the open rows

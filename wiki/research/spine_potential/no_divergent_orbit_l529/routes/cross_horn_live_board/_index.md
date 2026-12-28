@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-21T23:42:02Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board
@@ -290,7 +290,9 @@ exclude every positive integer cycle or every divergent schedule.
    the batch fresh-context verification recorded at L565's
    `evidence/verify/` (report with its rerunnable countermodel harness), and
    the row carries the re-scoped conditional cashing lemma at tier 0;
-   the far-band exact certificate stops at \(j=100000\), and the Lemma-ST
+   the far-band exact certificate stops at \(j=100000\), while
+   [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+   (tier 0) bounds the counts of L537 and L538 at every later level, and the Lemma-ST
    and window conventions have the page's stated scope debts.  The refuted
    predecessors L416--L419 are not used; this link uses only their live
    successors L565--L568.
@@ -316,12 +318,11 @@ exclude every positive integer cycle or every divergent schedule.
    [[research/g2_divergence/ks_mass_closing_composite_l565/doors/threshold_pinning/_index|threshold_pinning]])
    and the two-band cash-out through
    [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
-   two_band_residual]] keep whatever independent value they have -- L565 is
-   a conditional cashing lemma at tier 0, and their sharpest increment
-   remains the all-\(j\) up-window tail (extend the exact far-band cap past
-   \(10^5\), or prove the claimed \(2^{0.9502j}\)-type analytic tail with
-   uniform constants) -- but they are not progress toward this face; the
-   kill(FD) cell rides the same floor through
+   two_band_residual]] have independent value. L565 is conditional at tier 0.
+   L14637 counts up-windows at all levels. Clause (e) bounds the weighted
+   count in L565(2)(iii) for the post-exit convention on actual
+   down-windows. It leaves the up-window charges open. These estimates
+   do not resolve this case. The kill(FD) cell uses the same floor through
    [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a) (row
    tier 0; clauses (a)+(b) survived two ungraded fresh-context cycles,
    which warrant no tier) and inherits L393(a)'s standing.  Instrument fence retained

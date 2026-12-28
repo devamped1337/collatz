@@ -71,7 +71,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-23T23:30:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger
@@ -116,8 +116,10 @@ dwell-cap theorem
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]
 (dwell_j <= 2 L*(j) - 1 off eventual periodicity), CLOSING the
 hover channel on distinct-values orbits. The spray channel -- entry counts,
-clause (b)-(d) terrain -- is the program's sole remaining residual,
-carried as the spray_chain_pinning program door on L325.
+clause (b)-(d) terrain -- is the one residual this ledger leaves,
+carried as the spray_chain_pinning program door on L325. Its count is bounded by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0): R_j <= 2^j/j^3 for every j >= 642.
 
 **What this claim does NOT assert.** No dwell cap is proved here:
 (e) is a conditional, and its antecedent is supplied by nothing in
@@ -373,16 +375,16 @@ that declaration are retained, and the tier stays as recorded (tier 1).
   `evidence/_index.md` rerun line running from the repository root through
   `uv run --no-sync python`. None affects the verdict. Its wording Findings 1 to 4
   were applied to the statement field (Standing).
-- [ ] Mint both bands' entry caps: the walled LP door's positive
-  residue is a harness that closes the moment BOTH are minted
-  (either band alone leaves the LP unbounded).
+- [ ] Run the walled LP door's harness, which closes the moment BOTH
+  bands' entry caps are in hand (either band alone leaves the LP
+  unbounded). L14637 bounds all entries of level j, hence both bands.
 
 **Next:**
-1. Attack the spray residual through
+1. Take up the contraction question for chained runs at
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    on L325 -- the ledger's entry/crossing/parity clauses are that door's working
    currency.
-2. Mint the two band entry caps as claims and fire the LP harness left as
+2. With the bound of L14637 on both bands, fire the LP harness left as
    [[research/g2_divergence/div/entry_crossing_run_ledger_l330/doors/capacity_composition_lp/_index|capacity_composition_lp]]'s
    positive residue.
 3. Reopen a walled door only by its stated condition (genuinely

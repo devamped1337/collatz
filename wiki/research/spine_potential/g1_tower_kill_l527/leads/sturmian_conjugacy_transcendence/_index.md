@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-13T12:22:52Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence
@@ -139,10 +139,17 @@ are three unrefereed 2026 notes, unread here, that claim irrationality
 of Φ at every slope and intercept: Pham's of 22 July, Cassidy's of
 September, posted first, and the same author's earlier note
 (10.5281/zenodo.23108370); if they hold, they settle the open half on
-the Sturmian family. This note credits Cassidy with first proposing
-transcendence, and its new content is transcendence on the shift
-orbits of c_γ, 0c_γ and 1c_γ for γ < γ*, a stronger conclusion on that
-sub-family. The
+the Sturmian family. On file,
+[[theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index|L15202(c)]]
+proves that irrationality at every slope and intercept by an elementary
+argument, at tier 0 and unreviewed, and
+[[theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(3)]]
+gives it at the same tier for every word with finite `liminf p(m)/m`
+that is not eventually periodic, `p(m)` being its number of length-m
+factors, assuming the Subspace Theorem. This note credits Cassidy with
+first proposing transcendence, and its new content is transcendence on
+the shift orbits of c_γ, 0c_γ and 1c_γ for γ < γ*, a stronger conclusion
+on that sub-family. The
 dictionary's first nearest-miss item, a statement reading the binary
 digits of Φ against word structure, stays empty, as does the same
 entry among the

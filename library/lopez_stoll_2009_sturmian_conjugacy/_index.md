@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T22:28:32Z
+updated: 2026-12-24T23:40:11Z
 ---
 
 # López–Stoll (2009): the conjugacy map over a Sturmian word
@@ -71,6 +71,16 @@ eventually periodic image, so Φ(Q_odd) ⊂ Q_odd, and that the
 Bernstein–Lagarias periodicity conjecture Φ(Q_odd) = Q_odd would force
 every aperiodic parity vector to an aperiodic image; the abstract states
 as unknown whether any aperiodic v has an eventually periodic Φ(v).
+For words of low complexity the corpus answers this. Let p(m) count the
+length-m factors of a v that is not eventually periodic.
+[[../wiki/theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index|L15202(c)]]
+(tier 0, unreviewed, no outside theorem) proves that Φ(v) is not
+eventually periodic when liminf p(m)/m < 1/(log_2 3 − 1) = 1.7095...,
+which includes every Sturmian v, and
+[[../wiki/theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(3)]]
+(tier 0, unreviewed) proves it whenever that liminf is finite, assuming
+the finite-place Subspace Theorem. For the other words the question stays
+open.
 
 The words treated are the mechanical words of irrational slope α and
 intercept 0 (page 143): the characteristic word c_α with letters

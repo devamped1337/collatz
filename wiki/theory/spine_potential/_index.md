@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # theory/spine_potential
@@ -299,7 +299,7 @@ odd terms with 16 G <= 7 j all above half the bit length of y.
 Nonexistence would give slope 16/7 and L527 by L13529. By L15000
 an exponent below 1/2 in the count by bit length suffices for
 L527 and every slope strictly above 16/7. The proved upper
-exponent is 0.96446, below the 0.96664 limit of separate
+exponent is 0.9628 (L14646), below the 0.96664 limit of separate
 fourth moments. One free block gives a limit near 0.95.
 Independent parities predict no large y. None occurs below 2^40.
 
@@ -539,13 +539,36 @@ full future comparison through 0.906 times the band index
 for indices at least 2^32. This crosses the typical tilted
 destination height. Longer futures remain open.
 
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646_half_floor_count_by_high_residues/]]: Under the finite-place rational Subspace Theorem, the odd starts
+of H bits whose first 16H odd terms stay above half their bit
+length number at most C H^3 2^(0.9628 H). The local count is the
+high residue estimate of L14538 at a horizon chosen for each
+height. The constant is not effective, and this join cannot
+reach the exponent 0.9624556.
+
 [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000_depth_count_threshold_one_half/]]: If a slope above 16/7 fails, the odd starts of h bits with a long
 core above the floor tau have upper exponent at least 1 - tau. So an
 exponent below 1 - tau at one tau, below 1/2 at the half floor, gives
 L527. L13529 asks for 21/64 there. The gain comes from the explicit
 first-visit count of L13795. No uniform predecessor count with a
 logarithmic clock gives more by this argument. The exponent proved at
-the half floor is 0.96446, so L527 stays open.
+the half floor is 0.9628 (L14646), so L527 stays open.
+
+[[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|L15213_axiomatic_count_to_orbit_transfer/]]: The transfer behind L15000 for any map with three properties: bounded
+growth, two bounded parents, few parents below a bound. A failing
+slope gives a core count of upper exponent at least the predecessor
+profile. For 3x + 1 an exponent below 1 - tau gives L527 for every
+core slope and margin with A/(1 - eps) < 7/3 and every horizon L; the
+hypothesis fails for L <= tau. The threshold 1 - tau is not raised,
+no count is bounded, and L527 stays open.
+
+[[theory/spine_potential/L15214_transfer_threshold_is_sharp_from_the_axioms/_index|L15214_transfer_threshold_is_sharp_from_the_axioms/]]: A funnel system with one chain that grows by a factor near 3/2 and
+floor(x/3) elsewhere has the profile 1 - lambda of 3x + 1, one-bit
+growth, zero-charge runs shorter than the bit length and no
+admissible slope. Its core count has exponent exactly 1 - tau when
+A/(1 - eps) > 1 or L > (1 - tau)/log2 3, so there no argument from
+these hypotheses gives a threshold above 1 - tau. Nothing for 3x + 1
+itself; L527 stays open.
 
 [[theory/spine_potential/L1540_strict_pole_green_classification/_index|L1540_strict_pole_green_classification/]]: An explicit strict pole potential has finite physical mass exactly when Collatz holds and its value at one is finite.
 

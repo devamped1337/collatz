@@ -561,170 +561,187 @@ effect of rotating only one block, see \cref{rem_cycles_sharpness}.
 
 \subsection{Christoffel words with slopes on one side of the critical value}\label{cycles_same_side}
 
-The Farey condition gives a bound in terms of the two parent
-denominators. For exclusion alone we can dispense with that
-condition and allow two or more distinct slopes. Subbarao
-\cite[Theorem~1.1 and Lemma~3.1]{subbarao2026cycles} observed that
-in a factor crossing several lower words only the initial suffix
-can round the count up, and only the final prefix can round it
-down. Upper words reverse the roles.
+Reversing a block interchanges the two ends at which its
+count can round up. A change of orientation can therefore
+defeat the count in \cite[Lemma~3.1]{subbarao2026cycles}.
+For example, $01011$ followed by its reversal and the block
+$0$ contains $1111$.
+Subbarao's classification nevertheless allows every block to
+choose its orientation independently.
 
-\begin{theorem}[Subbarao]\label{cycles_mixed_tiles}
-Let $w$ be a concatenation of lower Christoffel words or a
-concatenation of upper Christoffel words. Suppose that at least two
-distinct slopes occur and that all slopes are strictly on the same
-side of $\lambda=\log_3 2$. Then $q(w)\ge5$. No rotation of $w$
-is an integer cycle word for $T$ or $T_{-1}$, even if the word
-covers several laps.
+\begin{theorem}[Subbarao {\cite[Theorem~5.5]{subbarao2026companion}}]
+\label{cycles_mixed_tiles}
+Let $w$ be a product of Christoffel words, lower or upper,
+with slopes all below $\lambda=\log_3 2$ or all above it.
+At a block boundary the words giving integer returns are
+precisely the positive powers of
+\[
+                     0,\quad1,\quad01,\quad10,\quad011,\quad110.
+\]
+If two slopes occur, $q(w)\ge5$. No rotation then gives an
+integer return for $T$ or $T_{-1}$, even over several laps.
 \end{theorem}
 
-\begin{proof}
-Consider any factor of length $r$ in the periodic repetition of
-$w$. Write $j$ for its number of ones. We claim that
-\begin{equation}\label{cycles_tile_score}
- \begin{array}{ll}
- j\le\lceil r\lambda\rceil &\text{if all slopes are below }\lambda,\\
- j\ge\lfloor r\lambda\rfloor &\text{if all slopes are above }\lambda.
- \end{array}
-\end{equation}
-Inside a block of slope $p$ the count differs from $rp$ by less
-than one, by taking differences of floors or ceilings. Across a
-join, a suffix of length $u$ of a lower word has $\lceil up\rceil$
-ones and a prefix of length $v$ of the last word has
-$\lfloor vp'\rfloor$ ones, where $p'$ is its slope. All intervening
-blocks contribute exactly length times slope. Only the suffix can
-round up and only the prefix can round down. Upper words interchange
-these roles. This proves \eqref{cycles_tile_score}.
-
-The numerator is positive. Below $\lambda$ the return is positive
-and no rising block occurs. Above $\lambda$ it is negative and no
-fall occurs. By \cref{lem_rising_cycles} an integer return would
-therefore have to lie on the cycle through $1$, $-1$ or $-5$.
-Its slope lies strictly between the extreme block slopes, excluding
-a constant word. An alternating word would require a block of slope
-in $(1/2,\lambda)$. Such a lower word starts with zero and has more
-ones than zeros, so it contains $11$. For the cycle through $-5$ a
-block would have slope in $(\lambda,2/3)$. Its first three floor
-counts are $0,1,1$, forcing $010$, absent from the repetition of
-$110$. Reversing the blocks gives the same forbidden factors for
-upper words. By \cref{lem_cycles_cycle_equation}, the denominator
-is prime to six and unchanged by rotation, and negation transfers
-the exclusion to $T_{-1}$.
-\end{proof}
-
-For example, $001$ and $01011$ have slopes $1/3$ and $3/5$.
-Since $|3\cdot3-5\cdot1|=4$, the slopes are not Farey neighbors.
-Their numerators are $4$ and $58$, respectively. The product
-$00101011$ gives the return
-\[
-                \frac{3^3\cdot4+2^3\cdot58}{2^8-3^4}
-                =\frac{572}{175}.
-\]
-The theorem excludes integral returns for every ordering and
-all positive multiplicities of these two blocks.
+We give an elementary proof. Three consecutive weak contractions
+must repeat a block. For a common orientation two suffice.
+Subbarao \cite[Theorem~5.3]{subbarao2026companion} obtains the
+first bound below with $C=1/\sqrt7$ for a common orientation.
 
 \begin{proposition}[Length of the longest block]\label{cycles_longest_tile}
-Under the hypotheses of \cref{cycles_mixed_tiles}, let $L$ be the
-largest block length and $r=\lfloor(L-1)/2\rfloor$. Then
+Suppose at least two slopes occur in \cref{cycles_mixed_tiles}.
+Let $L$ be the largest block length and $r=\lfloor(L-1)/2\rfloor$.
+Then
 \[
-                       q(w)\gg 2^r L^{-5.12}.
+              q(w)\ge C\,\frac{2^{r/2}}{L},\qquad
+              q(w)\gg 2^r L^{-5.12}.
 \]
-There is also an elementary bound, with an explicit constant,
-\[
-                       q(w)\ge \frac{2^{r/2}}{\sqrt{14}\,L}.
-\]
+One can take $C=1$ in general, $2$ for lower blocks, and
+$\sqrt2$ for upper blocks.
 \end{proposition}
 
-\begin{proof}
-We use Subbarao's comparison of heights
-\cite[Theorem~6.1]{subbarao2026cycles}. For the first bound we
-estimate every contraction directly by \cref{lem_irrationality_log3_2}.
-Subbarao gives the elementary estimate for lower words by
-isolating a possible weak contraction. We include upper words.
-
-Write $q=q(w)$ and let $Z$ be the largest absolute value at a
-boundary between blocks. On a positive cycle follow the steps
-forward. On a negative cycle follow them backward, retaining the
-prescribed bits. On magnitudes a block $v$ with length $l$ and
-weight $k$ acts in the chosen direction by
+\begin{proof}[Proof of \cref{cycles_longest_tile} and \cref{cycles_mixed_tiles}]
+First suppose there are at least two slopes.
+Write $q=q(w)$. Follow positive cycles forward and negative
+ones backward, using magnitudes. A block $v$ of length $l$ and
+weight $k$ contracts in this direction by the rule
 \[
- z\longmapsto(1-\eta)z+c,\qquad
- Q=\max(2^l,3^k),\quad
- \eta=|2^l-3^k|/Q,\quad c=N(v)/Q.
+ z\longmapsto Rz+c,\qquad Q=\max(2^l,3^k),\quad
+ R=\min(2^l,3^k)/Q,\quad c=N(v)/Q,\quad \eta=1-R .
 \]
-Every partial multiplier is less than three by \eqref{cycles_tile_score},
-applied in the forward or reverse direction as appropriate. An
-additive term at a single step is at most $1/2$ forward or $1/3$
-backward. Hence $0\le c\le2L$, and every site has magnitude at most
-$3Z+2L$. For lower words the latter bound improves to $Z+2L$.
-Indeed, a forward prefix uses a floor at a slope below $\lambda$,
-and a reverse prefix uses the inverse of a suffix with a ceiling
-at a slope above $\lambda$. Both multipliers are at most one.
+Every factor within the block has multiplier below three, since
+its count differs from length times slope by less than one.
+Each odd step inserts $1/2$ forward or $1/3$ backward. The total
+added on any part of a block is at most $L$, since $3k/2<l$
+forward and $k\le l$ backward. In a lower block every prefix
+in the chosen direction has multiplier at most one, by the
+floor prefix or the ceiling suffix. In an upper block the
+multiplier from each insertion to the end is at most one by
+the same reasoning. Thus $c\le L/3$ for upper blocks.
 
-A block entering a maximizing boundary gives
-$Z\le2L/\min\eta$. Since
+In a lower block with $k>0$, set $a=l/k$. The ones occur at
+positions $\lceil ia\rceil$, $1\le i\le k$, numbered from one.
+In forward order,
 \[
- \eta=1-3^{-|k-\lambda l|}\gg L^{-4.12},
+ c=\tfrac12\sum_{s=0}^{k-1}(3/2^a)^s 2^{\{sa\}}
+ \le(3k-1)/4<l/2.
 \]
-all site magnitudes are $O(L^{5.12})$. A longest block has no
-proper nonempty prefix equal to a suffix. Their counts at every
-proper length differ by one because the length and weight are
-coprime. Hence its first $L$ sites are distinct, since a repetition
-would give a shorter period on the entire rational cycle. For
-$L\ge3$ there are $L-r+1>r+1$ factors of length $r$ in this block
-and at most $r+1$ distinct ones, by the rounding argument in
-\cref{lem_rising_cycles}. At the starts of two equal factors the
-sites differ by at least $2^r/q$. Indeed their difference times
-$q$ is an integer divisible by $2^r$, by subtracting the affine
-formulas. All sites have one sign, giving the first bound.
-
-For the elementary bound we refine the intercept estimate. Put
-$B=2L$ for lower words and $B=L/2$ for upper words. Then
-$c\le B$. Indeed, in a complete upper word, the multiplier after
-each additive term is at most one. In forward order it comes from
-a suffix with a floor count below the critical slope. In reverse
-order it is the inverse of the multiplier of a prefix with a
-ceiling count above that slope. Thus $Z\le B/\min\eta$.
-
-Call a block exceptional if $\eta<1/(3qL)$. For such a block
+Indeed $\{sa\}$ permutes the grid $s/k$, and $2^u\le1+u$ on
+$[0,1]$. Backward, $u_i=ia-\lceil ia\rceil+1$ permutes $i/k$.
+By $2^{-u}\le1-u/2$ on $[0,1]$ and $2^a\le2a$ on $[1,2]$,
 \[
- |l\ln2-k\ln3|=-\ln(1-\eta)\le\frac{\eta}{1-\eta}<\frac1{2L}.
+ c=\sum_{i=1}^k(2^a/3)^i 2^{-u_i}
+ \le(2^a/3)(3k-1)/4\le l/2.
 \]
-Two exceptional slopes would have
-$|l_1 k_2-l_2 k_1|\ln3<1$, so there is at most one exceptional
-word. Its slope is extremal, since its distance from $\lambda$ is
-less than $1/(2lL)$ and every other slope differs from it by at
-least $1/(lL)$.
 
-Two exceptional copies cannot be consecutive. Their entry
-magnitudes in the chosen direction differ by at most
-$\max(c,\eta Z)\le B$, since their $\eta$ is minimal. Equal entries
-would give a period of that block length and hence its extreme
-slope for the entire word. Unequal entries differ by at least
-$Q/q$. For forward entries we use divisibility by $2^l$ and for
-backward entries by $3^k$, after clearing $q$. Indeed,
-multiplying the difference of the starting sites by $3^k$ gives
-$2^l$ times the difference of the final sites. But $Q/q>3L$
-since $1/Q\le\eta$.
-
-Of the last two blocks entering a maximizing boundary, at least one
-is therefore nonexceptional. Their composite gives
+Let $Z$ be the largest boundary magnitude and $M$ the largest
+site magnitude. The incoming block gives $(\min\eta) Z\le L/2$.
+If $L\ge3$, a longest block has $L$ distinct sites. Otherwise
+a shorter period would give a proper nonempty prefix equal to
+a suffix, whereas their counts differ by one by coprimality.
+Among its $L-r+1>r+1$ factors of length $r$, two agree. Indeed
+the initial fractional part in the floor or ceiling formula
+has at most $r+1$ ranges of constancy for the resulting word.
+The corresponding sites differ by at least $2^r/q$ by subtraction
+of the forward formulas. All sites have one nonzero sign, so
 \[
- Z\le(1-1/(3qL))Z+2B,\qquad Z\le6qLB.
+                       2^r<qM,\qquad M\le3Z+L.
 \]
-For lower words the site magnitudes are at most $Z+2L\le12qL^2+2L$.
-For upper words the bound is $3Z+2L\le9qL^2+2L$. Thus the repeated
-factors give $2^r\le14q^2 L^2$.
-For $L\le2$ both conclusions follow from $q\ge1$.
+The asymptotic bound follows at once from
+\cref{lem_irrationality_log3_2}, which gives
+$\eta=1-3^{-|k-l\lambda|}\gg L^{-4.12}$.
+
+For the elementary estimates put $A=\max(1,q/5)$. It suffices
+to treat $q=1$ or $L\ge8$, since otherwise $q\ge5$ suffices by
+\cref{lem_cycles_cycle_equation}. Call a block weak if
+$\eta<1/(AL+1)$. It has $R^L>(1+1/L)^{-L}>1/3$. Its slope
+is the closest to $\lambda$. Indeed, a closer slope on that
+side would give $1/3<R_1^{l_2}<R_2^{l_1}<1$ with quotient
+$3^{|l_1k_2-l_2k_1|}\ge3$. Thus all weak blocks have one
+extreme slope.
+
+For a weak block $Q/q=|D(v)|/(q\eta)>L$. This follows directly
+when $q=1$. Otherwise $L\ge8$ and $\eta<1/9$ exclude
+$|D(v)|=1$ by the consecutive powers calculation in
+\cref{cor_single_christoffel} below. Thus $|D(v)|\ge5$.
+Each weak block changes the magnitude by at most
+$\max(c,\eta Z)\le L/2$. Three successive weak blocks would
+include two equal words. Distinct entries to that word differ
+by at least $Q/q$, since multiplying the difference at the
+forward entry by $3^k$ gives $2^l$ times that at the exit.
+Yet the entries are at most $L$ apart. Equal entries would
+give a period with mean equal to an extreme slope.
+
+Look back from $Z$ through the first block that is not weak.
+There are at most three blocks, and in the case of three one
+of the two weak blocks must be upper. Hence
+\[
+ Z\le(1-1/(AL+1))Z+(1/2+1/2+1/3)L,\qquad M\le4AL^2+5L.
+\]
+For $q>1$, $qL\ge40$ gives $M<qL^2$. With a common
+orientation two blocks suffice. For lower blocks
+$M\le Z+L\le L(AL+1)+L\le qL^2/4$. For upper blocks
+$M\le3Z+L\le2L(AL+1)+L\le qL^2/2$. This proves the
+denominator estimates.
+
+For $q=1$ the inequality $2^r<4L^2+5L$ fails at $25$ and
+$26$, and the ratio increases in steps of two. Thus $L\le24$
+and $M\le2424$. Subbarao
+\cite[Proposition~5.4]{subbarao2026companion} gives a finite
+check. For $|x|\le9464$, except at $0,-1,1,-5,-17$, one of
+the next $59$ iterates has magnitude below $|x|$ or above
+$9464$. We check this directly in \texttt{checks/signed.py}.
+A least magnitude on the cycle therefore gives one of the
+five listed sites.
+
+The fixed points have constant words. On the alternating
+cycle through $1$, a block of slope above $1/2$ would contain
+$11$, since a lower block begins with zero and an upper block
+ends in zero. The mean forces all slopes to equal $1/2$.
+On the cycle through $-5$, a slope between $\lambda$ and $2/3$
+would give a prefix or suffix $010$, absent from the repetition
+of $110$. Thus all slopes are $2/3$. The cycle through $-17$
+has word $11110111000$ of slope $7/11>\lambda$. No block
+on this side contains $00$, so the middle zero of $000$
+would have to stand alone. This excludes integer returns
+with two slopes. Rotation preserves $q$, and negation
+transfers the exclusion to $T_{-1}$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cycles_mixed_tiles} for one slope]
+Suppose the $m$ blocks all have slope $k/l>0$ and the return
+is integral. On a positive cycle each odd step multiplies the
+site by at most two. Hence $1\le 2^{m(2k-l)}$. On a negative
+cycle $k/l>\lambda$. In either case $1\le a=l/k\le2$.
+The offsets from zero of the $j$th one are
+$\lceil ja\rceil-1$ and $\lfloor(j-1)a\rfloor$ in the two
+orientations. Their difference lies between zero and two.
+
+Write $2^{e_i}y_{i+1}=3y_i+\sigma$ at the $mk$ odd magnitudes,
+with common sign $\sigma$. The difference of offsets for
+corresponding ones in successive blocks is
+$h_i=l-\sum_{j=0}^{k-1}e_{i+j}$. Thus $|h_i|\le2$ and
+$\sum_i h_i=0$. Put $B_i=y_{i+k}-2^{h_i}y_i$. If none
+vanishes, the ratios $y_{i+k}/(2^{h_i}y_i)$ have product one,
+so choose $\sigma B_i>0>\sigma B_{i+1}$. Then
+\[
+  2^{e_{i+k}}B_{i+1}=3B_i+\sigma(1-2^{h_i}),\qquad
+  0<3\sigma B_i<2^{h_i}-1 .
+\]
+Now $h_i>0$, so $B_i$ is integral and $h_i\ge3$, a contradiction.
+Thus some $B_i=0$. Oddness forces $h_i=0$, and the same site
+recurs after $l$ steps. The product repeats a single block.
+Apply \cref{cor_single_christoffel}, whose proof uses only
+the Farey split. The zero word gives the remaining case.
 \end{proof}
 
 For fixed positive odd $d$, only finitely many blocks can occur
-in such a product giving an integer return for $T_d$. Indeed,
+in a product with two distinct slopes on the same side giving
+an integer return for $T_d$. Indeed,
 $q(w)\mid d$ by \cref{lem_cycles_cycle_equation}. Since
 $2r\ge L-2$, the elementary bound in \cref{cycles_longest_tile}
 gives
 \[
-             L\le 4\log_2 d+4\log_2 L+2\log_2 14+2.
+             L\le 4\log_2 d+4\log_2 L+2.
 \]
 In particular $L\ll\log(2d)$. Substituting this estimate in the
 stronger bound from the same proposition gives
@@ -1299,7 +1316,7 @@ $|w|_1=\lfloor n\lambda\rfloor$. Then
 \]
 If $w$ is primitive, meaning that it is not a proper power, then
 \[
- \log_2 q(w)\gg\sqrt n\,\ln n.
+ \log_2 q(w)\gg\sqrt n\,\frac{(\ln n)^3}{(\ln\ln n)^2}.
 \]
 For either choice of lower or upper words there are arbitrarily
 long examples with $\log_2 q(w)\ll\sqrt n$. There are also
@@ -1310,95 +1327,318 @@ arbitrarily long primitive examples of each kind with
 The primitive examples can be chosen with $D(w)\asymp 2^n$.
 \end{theorem}
 
-\begin{proof}[Proof of the lower bounds in \cref{thm_cycles_critical_products}]
-Let $u,v$ count the copies of $a,b$, respectively. Relabel the
-blocks if necessary so that $u\le v$. Both slopes lie on the same
-side of $\lambda$, and their mean weighted by length is below
-$\lambda$. Thus
+\begin{proof}[First lower bound in \cref{thm_cycles_critical_products}]
+Let $J,K$ count $a,b$ and relabel so that $J\le K$. Put
 \[
- x=l_a\lambda-k_a>0,\qquad y=l_b\lambda-k_b>0,\qquad
- \delta=ux+vy=n\lambda-k\in(0,1).
+ x=l_a\lambda-k_a,\qquad y=l_b\lambda-k_b,\qquad
+ \delta=Jx+Ky=n\lambda-k.
 \]
-Here $k=|w|_1$. The Farey determinant gives
+Both slopes are below $\lambda$ by their common side and
+their weighted mean. Thus $0<\delta<1$ and
 \[
- n\delta=(ul_a+vl_b)(ux+vy)>uv|l_a y-l_b x|=uv.
+ n\delta>JK|l_a y-l_b x|=JK.
 \]
-In particular $u<\sqrt n$. Write $G=\gcd(N(w),D(w))$.
-By \cref{thm_christoffel_pairs}\textup{(a)}, the determinant has
-no prime divisors other than two and three. We may therefore apply
-\cref{prop_cycles_positive_weights}. Since $G$ is invariant under
-rotation by \cref{lem_cycles_cycle_equation}, at every cut between
-blocks we have
+Write $G=\gcd(N(w),D(w))$. By
+\cref{thm_christoffel_pairs,prop_cycles_positive_weights,lem_cycles_cycle_equation},
+at every block boundary $G$ divides the sum $\Xi_a$ of the
+weights of the copies of $a$. Each summand is at most
+$2^{n-l_a}$ since the suffix of complete blocks has slope
+below $\lambda$. Two successive starts of $a$ are at distance
+$d\ge n/J$ somewhere on the circle. Cut just after the first.
+Then $2^{d-l_a}$ divides every term. Since $G$ is odd,
 \[
- G\mid\Xi_a,\qquad 0<\Xi_a\le u2^{n-l_a}.
+ G2^{d-l_a}\le J2^{n-l_a},\qquad
+ q(w)\ge (1-3^{-\delta})2^d/J>\frac{2K}{3n}2^{n/J}.
 \]
-In each summand of $\Xi_a$ the exponent of three counts the ones
-in a suffix of complete blocks. By the slope inequalities above,
-the power of three is at most two raised to the length of the
-suffix.
+Here $1-3^{-\delta}\ge2\delta/3$ by concavity. Now $J<\sqrt n$.
+\end{proof}
 
-Averaging over the cyclic gaps between copies of $a$, we find a
-gap containing $j\ge v/u$ copies of $b$. Rotate the word to start
-at the beginning of this gap. Every term of $\Xi_a$ is then
-divisible by $2^{jl_b}$. Since $G$ is odd,
-\[
- G2^{jl_b}\le u2^{n-l_a}.
-\]
-Concavity gives $1-3^{-\delta}\ge2\delta/3$, so
-\[
- q(w)=\frac{2^n(1-3^{-\delta})}{G}
- \ge\frac{2\delta}{3u}2^{l_a+jl_b}
- >\frac{2v}{3n}2^{n/u}.
-\]
-This gives the first lower bound for all words in the theorem
-and the second when $u<n^{1/4}$.
+\emph{The role of the order of the blocks.}
+A single long gap gives the first lower bound. To use
+primitivity we must also detect differences among the gaps.
+We follow rbajaj5 \cite{rbajaj2026products} in taking signed
+combinations of the sums at different cuts. We allow several
+shifts at each cut and compare the two possible ways of
+counting the gaps. The two lists of gap counts
+lead to the same fraction of active Fourier frequencies.
 
-Now suppose that $w$ is primitive and $u\ge n^{1/4}$. Consider
-two distinct rotations starting at block boundaries and sharing
-an initial sequence of blocks of total length $L$. Their sums
-$\Xi_a$ agree modulo $2^L$. The terms from the common prefix
-coincide, since the total weight is fixed, and the remaining terms
-are divisible by $2^L$. The sums are distinct. Since $D(b)\ne0$,
-equality would force the two values of $\Xi_b$ to agree as well,
-by the formula for $D(w)$. The rotations would then have the same
-numerator and hence the same returning point, contrary to
-primitivity. Since the common divisor is odd, taking the difference
-gives
+Call a binary word \emph{balanced} if any two of its factors
+of the same length differ in weight by at most one. Lower
+and upper Christoffel words are balanced by subtraction of
+prefix counts. In the next theorem the blocks may vary with
+$n$, but every copy of a given block is identical.
+
+\begin{theorem}[Two blocks near the critical slope]\label{cyc_two_spectra}
+Let $w$ be a primitive binary word of length $n$, formed
+from $J$ copies of $a$ and $K$ copies of $b$, with $J,K>0$.
+Assume the blocks have distinct slopes. Suppose either
+both are balanced or a block of maximal length occurs at
+least twice in the decomposition. With $x=l_a\lambda-k_a$
+and $y=l_b\lambda-k_b$, put
 \[
- G2^L\le u2^{n-l_a}.
+            R=\max(1,J|x|+K|y|),\qquad
+            F(n)=\frac{(\ln n)^3}{(\ln\ln n)^2}.
+\]
+If $R\le n^{1/3}$, then, uniformly as $n\to\infty$,
+\[
+                 \log_2 q(w)\gg\sqrt{n/R}\,F(n).
+\]
+\end{theorem}
+
+This proves the primitive lower bound in
+\cref{thm_cycles_critical_products} by taking $R=1$.
+The slopes in \cref{cyc_two_spectra} may straddle $\lambda$,
+and either sign of $D(w)$ is allowed. The absolute values in
+the definition of $R$ prevent cancellation between the two
+contributions.
+
+\begin{proof}
+Write $Q=\log_2 q(w)$, $G=\gcd(N(w),D(w))$, and $L=\max(l_a,l_b)$.
+It suffices to consider $Q\le\sqrt{n/R}\,F(n)$. We first bound
+the spacings between copies of the same block. Next we show
+that a small denominator forces the sequence of gaps to have
+few Fourier frequencies. The least period supplies the reverse
+inequality.
+
+\emph{Spacings.}
+For $\mu=4.12$, \cref{lem_irrationality_log3_2} gives
+\[
+ |D(w)|=2^n|1-3^{k-n\lambda}|\gg 2^n n^{-\mu},
+ \qquad k=|w|_1.
+\]
+Distinct rotations have distinct numerators by primitivity
+and \cref{lem_cycles_cycle_equation}. If two rotations agree
+in their first $r$ bits, their numerators agree modulo $2^r$
+by \cref{lem_cycles_concatenation}. The absolute difference
+is therefore at least $2^rG$.
+
+We claim $L\ll Q+R+\ln n$. If the blocks are balanced,
+an internal factor of a block differs in weight by at most
+two from its length times the block slope. Indeed, compare
+it with all cyclic factors of that length and average. For a
+factor crossing the join, split the internal factor at the
+same position and use balance on each piece. Every suffix of
+a rotation therefore differs in weight from $\lambda$ times
+its length by at most $R+4$, allowing two partial blocks.
+Hence every rotated numerator is at most $n3^{R+4}2^n$.
+
+A balanced word has at most $r+1$ factors of length $r$.
+At most one factor of each length can have both right
+extensions. Otherwise the longest common suffix $v$ of
+two such factors would give both $0v0$ and $1v1$.
+Thus the count increases by at most one per letter.
+For $r=\lfloor(L-1)/2\rfloor$ a longest block has
+$L-r+1>r+1$ positions for these factors. Compare two
+equal ones to obtain $2^rG\le n3^{R+4}2^n$, as required.
+
+Alternatively, cut at two copies of a longest block.
+At a block boundary, the coefficient of a block $c$
+in the concatenation formula is at most $3^R2^{n-l_c}$
+per occurrence. Moving its ones to the end maximizes
+$N(c)$, so
+\[
+ N(c)\le 2^{l_c-k_c}(3^{k_c}-2^{k_c})
+ \le 2^{l_c+(1-\lambda)L}3^R.
+\]
+Indeed $k_c\le\lambda l_c+R$ and
+$\lambda\log_2(3/2)=1-\lambda$. Using $r=L$ gives
+$2^L G\le n3^{2R}2^{n+(1-\lambda)L}$, proving the claim.
+
+The exchange determinant $\Delta=N(ab)-N(ba)$ is nonzero.
+Equal length, weight, and numerator recover identical words
+by successively locating the first one by its power of two.
+Commuting words have the same slope, as is seen by canceling
+the shorter prefix and inducting. Also $\log_2|\Delta|=O(L)$.
+Taking determinants in the concatenation formula shows that
+both weight sums at every boundary are divisible by
+\[
+ G'=\frac G{\gcd(G,|\Delta|)}\ge 2^{n-U},\qquad
+ U=C(Q+R+\ln n),
+\]
+where $C$ is a sufficiently large absolute constant.
+For consecutive starts of $c$ at distance $d$, cut after
+the first as before. Then
+$G'2^{d-l_c}\le n3^R2^{n-l_c}$, so $d\le2U$.
+This includes a single copy, with $d=n$. Since
+$JK\le JK|l_a y-l_b x|\le nR$, we have
+\[
+ n/(2U)\le J,K\le2RU,\qquad
+ U\ll\sqrt{n/R}\,F(n),\qquad R U^2/n\ll F(n)^2.
 \]
 
-To find two rotations with a long common prefix, choose a block
-$c$ whose copies cover at least half the letters. Let $J$ be
-its multiplicity, $K$ that of the other block, and $r=K/J$.
-In each of the $J$ cyclic gaps between successive copies of $c$,
-count the copies of the other block. Let $h$ be the least number
-of consecutive gap counts that distinguish all $J$ starting
-copies. Such an $h$ exists by primitivity. Assign each tuple of
-nonnegative integers $(e_1,\ldots,e_h)$ the mass
+\emph{Signed sums.}
+Relabel so $Jl_a\ge n/2$, and put $\rho=K/J$, so
+$\rho l_b\le l_a$. Number the copies of $a$ from zero.
+Let $C_i$ count the copies of $b$ before $a_i$, starting
+at $a_0$, and extend by $C_{i+J}=C_i+K$. Write
+$b_{i,t}=C_{i+t}-C_i$. At the cut before $a_i$ the sum
+of the weights of the copies of $a$ is
 \[
- (1+r)^{-h}\left(\frac r{1+r}\right)^{e_1+\dots+e_h}.
+ A_i=\sum_{t=0}^{J-1}
+       2^{tl_a+b_{i,t}l_b}3^{k-(t+1)k_a-b_{i,t}k_b}.
 \]
-The masses sum to one over all tuples, so the $J$ distinct tuples
-of gap counts have total mass at most one. On these tuples the
-mean exponent is $hr$, since each gap occurs $h$ times. Applying
-the arithmetic--geometric mean inequality to their masses gives
+Set
 \[
- \ln J\le h\bigl(\ln(1+r)+r\ln(1+1/r)\bigr)\le 2h\sqrt r,
+ h=\lceil4U/l_a\rceil,\qquad m=80h,\qquad B=\lfloor h\rho/4\rfloor .
 \]
-where $\ln(1+t)\le\sqrt t$ for $t>0$. By minimality, two starting
-copies have the same $h-1$ successive gap counts. The two rotations
-therefore agree through $h$ copies of $c$, so their common prefix
-has length
+Thus $m\ll UJ/n\ll F(n)^2$, $ml_a\ll U$, and $m<J$
+eventually, since $U=o(n)$. The mean of $b_{i,t}$ over $i$ is $t\rho$.
+At least half the cuts satisfy $b_{i,t}\le4t\rho$ at
+both $t=h$ and $t=m$. Some interval of $m$ successive
+cuts contains at least $m/2$ of these. Number from the
+first such cut in that interval, so that $C_m\le4m\rho$.
+
+Use variables $v_{ij}$ on the selected cuts in the
+interval, $0\le j\le B$, setting other rows to zero.
+Form the integer sum
 \[
- L\ge h|c|\ge\frac{n\ln J}{4\sqrt{JK}}
- >\frac{\sqrt n\,\ln n}{16},
+ Z=\sum_{i,j}v_{ij}2^{jl_b}3^{(B-j)k_b} A_i .
 \]
-since $JK=uv<n$ and $J\ge n^{1/4}$. As before,
+Group terms by $(t,r)$ with $r=b_{i,t}+j$. Require the
+sum of the coefficients in each group with $t<h$ to
+vanish. These are at most
+$h(B+1+4h\rho)\le17h(B+1)$ equations on at least
+$40h(B+1)$ variables. Each sums at most $m$ variables,
+one per cut. On inputs from $0$ to $m$ the number of
+images per equation is at most $m^2+1$. Since there are more
+than twice as many variables as equations and
+$(m+1)^2>m^2+1$, two arrays have the same image. Their difference
+gives a nonzero solution with $|v_{ij}|\le m$.
+
+The first $h$ dates cancel, so $G'2^{hl_a}\mid Z$.
+On the other hand
 \[
- q(w)\ge 2^{L+l_a}(1-3^{-\delta})/u>2^L\frac{2v}{3n}.
+ |Z|\le n^{O(1)}3^R2^{n+B l_b/\lambda}<G'2^{hl_a}.
 \]
-This proves the second bound.
+Indeed $B l_b\le hl_a/4$, $hl_a\ge4U$, and $C$ is
+large. Thus $Z=0$.
+
+We show that every group cancels separately. In group
+$(t,r)$ the exponent of two is $E=tl_a+rl_b$ and that
+of three is $k+Bk_b-k_a-W$, with $W=tk_a+rk_b$.
+Suppose two groups have $|\Delta E|\le V=2+\lceil
+2\log_2 m\rceil$. Order them by $t'\ge t$. When
+$t'-t\ge m$, monotonicity of $C_i$ gives
+$r'-r\ge-C_m-B$. Thus $(t'-t)l_a\le V+(C_m+B)l_b=O(U)$.
+When $t'-t<m$ this follows from $ml_a\ll U$.
+Consequently $|\Delta r|l_b\ll U$ in either case.
+
+Since $|y|\le R/K$, the logarithm bound gives
+$l_b\gg(n/(RU))^{1/\mu}$. It follows that
+\[
+ |\lambda\Delta E-\Delta W|
+ \le |x|\,|\Delta t|+|y|\,|\Delta r|
+ \ll\frac{RU}{n}+\frac{RU^2}{nl_b}
+ =o(V^{-\mu}).
+\]
+Indeed $RU/n\ll n^{-1/3}F(n)$ and $V=O(\ln\ln n)$.
+By \cref{lem_irrationality_log3_2} this forces
+$\Delta E=0$, then $\Delta W=0$ by integrality.
+The slopes differ, so the two groups coincide. If any
+group survived, divide by the least surviving power
+of two and reduce modulo $2^V$. Its coefficient has
+magnitude at most $m^2<2^V$ and multiplies an odd number,
+contradicting $Z=0$.
+
+\emph{Two Fourier supports.}
+On $\Z/J\Z$ put $f_i=C_i-\rho i$. Let $s_a$ count the
+frequencies at which at least one indicator of a level
+set of $f$ has nonzero Fourier coefficient. Since all
+groups vanish, with $v_i(z)=\sum_jv_{ij}z^j$ we have
+\[
+            \sum_{i<m}v_i(z)z^{-C_i}z^{C_{t+i}}=0
+\]
+as a Laurent polynomial for each $0\le t<J$, hence for
+every $t$ by periodicity up to $z^K$. Write $z=u^J$.
+In $u^{JC_t}=u^{Kt}u^{Jf_t}$ the periodic factor has
+exactly $s_a$ frequencies, since distinct levels give
+distinct powers of the indeterminate $u$. Fourier
+inversion shows that for each such frequency $\xi$
+written as a $J$th root of unity, $u^K\xi$ is a root of
+\[
+              \sum_{i<m} v_i(u^J)u^{-JC_i} X^i .
+\]
+The polynomial is nonzero, so $s_a<m$.
+
+Define $s_b$ by interchanging the blocks. We claim
+$s_a/J=s_b/K$. Draw the block list as a path of right
+and up steps. Let $U_a,U_b$ sum $u^iv^j$ over the
+starting vertices $(i,j)$ of the two types of steps.
+Then
+\[
+ (u-1)U_a+(v-1)U_b=u^Jv^K-1 .
+\]
+Put $g=\gcd(J,K)$, $A=J/g$, $B'=K/g$, and choose integers
+$p,q_0$ with $Ap+B'q_0=1$. For any $g$th root of unity
+$\zeta$ substitute $u=\zeta^p t^{B'}$, $v=\zeta^{q_0}t^{-A}$.
+The two sums vanish together as Laurent polynomials,
+since $u^Jv^K=1$ and neither multiplier vanishes identically.
+On the right steps the powers of $t$ distinguish exactly
+the levels $B'i-AC_i$. Within a level, positions differ
+by $(Ad,B'd)$, so their coefficients differ by a factor
+$\zeta^d$. Thus the sum is nonzero precisely when a
+level indicator has a nonzero Fourier sum at a $J$th
+root $\xi$ with $\xi^A=\zeta$. All $A$ choices give the
+same answer. On the up steps the roles reverse, giving
+$B'$ choices over the same $\zeta$. This proves the claim.
+
+\emph{The least period.}
+The sequence of levels has least period $J$ since a
+shorter period would repeat its successive gaps and
+therefore the binary word. The other sequence likewise
+has least period $K$. Put $P=\min(J,K)$, and let $s$
+be the corresponding support size. Thus
+\[
+                \frac sP=\frac{s_a}J\ll\frac Un .
+\]
+We give the coloring argument of rbajaj5
+\cite{rbajaj2026products} for the reverse bound.
+For any coloring of least period $P$, the union of
+the Fourier supports of its color indicators has size
+\[
+                    s\gg(\ln P)^3/(\ln\ln P)^2 .
+\]
+Indeed the supported character orders have least common
+multiple $P$. Each order occurs with all its conjugates
+since the indicators are rational. Put $X=\ln P$ and
+let $r$ count the distinct prime factors of $P$. If
+$r<X/(4\ln X)$, some exact prime power exceeds $X^4$,
+and an order containing it contributes at least $X^4/2$
+frequencies. Otherwise select the largest $\lceil r/2\rceil$
+primes. Each satisfies $p-1\ge V_0=c r\ln r$ for an
+absolute $c>0$ by the prime number theorem. An order
+involving $j\ge2$ selected primes contributes at least
+$V_0^j\ge jV_0^2/2$ frequencies. If such orders cover
+$r/4$ selected primes we are done.
+
+Otherwise at least $r/4$ selected primes never occur
+in a supported order with another selected prime.
+Separate their prime-power coordinates by the Chinese
+remainder theorem, calling the other coordinates $y$.
+For fixed $y$ the vector of color indicators is a
+constant plus a sum of functions of individual separated
+coordinates by Fourier inversion. At most one can vary.
+Otherwise changing two gives four coordinate unit vectors
+with $v_{00}+v_{11}=v_{10}+v_{01}$ and $v_{00}$ different
+from both vectors on the right, which is impossible.
+
+Let $\delta_p$ be the fraction of $y$ at which coordinate
+$p$ varies. It is positive by the least period, and
+$\sum_p\delta_p\le1$. Some indicator has a nonzero
+partial Fourier coefficient at a nontrivial frequency
+of this coordinate. As a function of $y$ it is supported
+on at most a fraction $\delta_p$. By Cauchy--Schwarz
+each squared Fourier coefficient is at most $\delta_p$
+times its mean square, so Parseval requires at least
+$1/\delta_p$ frequencies. Conjugation in the $p$
+coordinate gives at least $p-1$ copies of each,
+disjoint across the separated primes. Hence
+$s\ge V_0\sum_p1/\delta_p\gg r^3\ln r$, as required.
+
+Finally $n/(2U)\le P\le\sqrt{nR}$, so $\ln P\asymp\ln n$.
+Combining the estimates gives $U\gg\sqrt{n/R}\,F(n)$.
+Since $R+\ln n=o(\sqrt{n/R}\,F(n))$, the same bound
+holds for $Q$.
 \end{proof}
 
 For the upper bounds we exchange blocks periodically, preserving
@@ -1459,8 +1699,7 @@ $p/\ell<k'/d$, their Farey determinant is
 \[
  l_a k_b-k_a l_b=pd-\ell k'=-1.
 \]
-With $x,y$ as in the
-proof of the lower bounds, we have
+With $x=l_a\lambda-k_a$ and $y=l_b\lambda-k_b$ we have
 \[
  0<x<1/\ell,\qquad \ell y-l_b x=1,\qquad
  1/\ell<y<2/\ell.
@@ -1508,6 +1747,25 @@ gives
  \ll\sqrt n\,\frac{(\ln n)^3}{(\ln\ln n)^2}.\qedhere
 \]
 \end{proof}
+
+The absolute values in \cref{cyc_two_spectra} are essential.
+For the one-letter blocks $0$ and $1$, a bound on the net
+error $|n\lambda-k|$ alone would cover every word of critical
+weight. In fact there are primitive words of this weight with
+\[
+           \log_2 q(w)\ll\sqrt n\,\frac{(\ln n)^2}{\ln\ln n}.
+\]
+To see this, take the same lower convergents $p/\ell$ and
+choose $m$ maximal with $2P_m\le\ell$. Use the first $m-1$
+odd primes and the largest power of two for which their
+product $R$ with that power is at most $\ell$. As above,
+$R>\ell/2$ and $\sum_i t_i\ll m^2\ln m$. In a word of
+length $\ell$ and weight $p$, prescribe $m$ disjoint
+pairs $01$. This is possible since
+$m\ll\ln\ell/\ln\ln\ell$ and $\min(p,\ell-p)\gg\ell$.
+Exchange each pair with $10$ on its prescribed period.
+Now $n=R\ell$, $0<n\lambda-Rp<1$, and
+\cref{lem_cycles_periodic_exchanges} gives the bound.
 
 \subsection{Cancellation in primitive words}
 
@@ -2224,6 +2482,256 @@ $g$-periodic one since $r<1$. Adding the two solutions gives
 Consequently $C=F_g/B$ divides $N(w)$ for every word, also
 after rotation since the reduced denominator is unchanged.
 Now $F_g\ge L^{g-1}$ and $\log_2 B\le4A(t+u)=O(n/\ln n)$.
+\end{proof}
+
+\subsection{Pairs of integer sites}\label{sec:cyc_pairs}
+
+For integers the sign change in \cref{cyc_width} leaves
+very few possible pairs when $M<10m$. Subbarao
+\cite[Lemma~12.3 and Theorem~12.4]{subbarao2026companion}
+counts two preceding histories together. For $m\ge100000$
+and $g\ge3$ he obtains
+\[
+ M-9m-2\ge12\min\{(g-1)^2,(3^{62}(g-1))^{200/149}\}.
+\]
+We count all pairs, sharpen the forward residue condition,
+and extend the joint count to the first failure of its
+square-root estimate.
+
+\begin{proposition}[Paired sites]\label{cyc_pairs}
+On a positive integer cycle with $M<10m$ let $J$ count
+the odd sites $x$ for which $8x+1$ is also on the cycle.
+Then $J\ge g-1$. Every such $x$ is $71$ modulo $96$, and
+$9x+2\le M$. If $J\ge2$, then
+\[
+          M-9m-2\ge96\min\{J^2,(3^{141}J)^{200/149}\}.
+\]
+In particular $M\ge9m+2+96J^2$ for $2\le J\le3^{287}$.
+\end{proposition}
+
+\begin{proof}
+At a change $z_i>0>z_{i+1}$ in the proof of \cref{cyc_width},
+set $x=y_i$ and $y=y_{i+jP}$. The recurrence gives
+\[
+                      0<3(y-2^{h_i}x)<2^{h_i}-1 .
+\]
+It forces $h_i>0$, then $h_i\ge3$ by integrality. Since
+$M<10m$, only $h_i=3$ and $y=8x+1$ remain. Distinct
+shifts give distinct $x$ because $x$ fixes its partner.
+This proves the first bound.
+
+Each partner has next odd sites $6x+1,9x+2$. Thus
+$x<10m/9$. Both $x$ and $8x+1$ are prime to three as odd
+successors, so $x\equiv2\bmod3$. Direct iteration takes
+every positive odd start below $100000$ to one within
+$221$ shortcut steps. The cycle through one has no pair,
+so we may assume $m\ge100000$.
+
+If $x\equiv1\bmod4$, the next odd site from $9x+2$ is
+$(27x+7)/2>10m$. For $x\equiv3\bmod4$ the following
+tests leave only $7\bmod32$. Entries in the right column
+are shortcut sites, the first four below $m$ and the last
+odd and above $10m$.
+\[
+ \begin{array}{c|l}
+   x&\text{site}\\ \hline
+   3\bmod16  &T^4x=(9x+5)/16\\
+   11\bmod32 &T^5x=(27x+23)/32\\
+   23\bmod32 &T^5x=(27x+19)/32\\
+   27\bmod32 &T^5(9x+2)=(27x+7)/32\\
+   15\bmod16 &T^3(9x+2)=(81x+25)/8
+ \end{array}
+\]
+This proves the residue assertion.
+
+\smallskip
+\noindent\emph{The two histories.}
+Put $D=M-9m-2$ and take the least $r\ge0$ with
+$3^r>D/288$. The preceding $r$ gaps fix $x\bmod3^r$
+by the odd step equations. Combined with $x\bmod32$
+this fixes $x$ in $[m,m+D/9]$. Thus $J\ge2$ implies
+$r>0$ and $3^r\le D/96$.
+
+Follow the odd sites backwards from $x,8x+1$ to $u_i,v_i$
+at depth $i$. Let $a,b$ be the cumulative gaps, adding three
+to the second sum. All gaps are at most four, since
+$32m>3M+1$. Through depth $r$ both $2^a/3^i,2^b/3^i$ lie
+in $[0.9,10.01]$. Indeed the first ratio is
+\[
+                \frac{u_i}{x}\prod_{j=1}^i(1+1/(3u_j))
+\]
+and the second uses $v_i$ and denominator $x+1/8<10m/9$.
+Both products are below $1.001$ since $r\le1+\log_3 m\le m/1000$.
+
+Put $A=(a-b)_+$, $B=(b-a)_+$, and $z=2^A v_i-2^B u_i$.
+From $(a,b,z)=(0,3,1)$ extend by gaps $1\le e,f\le4$
+to $(a+e,b+f,z')$. Keep the scale bounds above and require
+\[
+                z'=\frac{2^{e+f}z+2^{B+f}-2^{A+e}}
+                             {3\cdot2^{\min(A+e,B+f)}}\in\Z .
+\]
+This follows by substituting $3u_{i+1}=2^eu_i-1$ and the
+corresponding identity for $v_{i+1}$. Count paths with
+multiplicity, writing $F_i$ for the total. The checks in
+\texttt{checks/pairs.py} give
+\[
+ F_i^2\le3^i\quad(0\le i\le590).
+\]
+At $591$ this inequality fails for these paths, which
+can include histories absent from any cycle.
+
+\smallskip
+\noindent\emph{The remaining gaps.}
+If $r\le590$ use $J\le F_r$. Otherwise count continuations
+of the first history alone, as in Subbarao's block estimate.
+Choose once an interval $[\tau,\tau+0.005]$ containing $x/m$,
+where $\tau=1+j/200$, $0\le j\le22$. The first sum $a_i$
+now satisfies $0.995\le\tau2^{a_i}/3^i\le10.01$.
+At a block beginning at $s$ choose $d$ with
+$\tau2^d/3^s\in[1,2)$ and enclose this number in
+$[l/400,(l+1)/400]$, $400\le l<800$. At offset $i$
+the integer $h=a_{s+i}-d$ must satisfy
+\[
+               (l+1)2^h\ge398\cdot3^i,\qquad
+                   l2^h\le4004\cdot3^i.
+\]
+Start at the least allowed level, which permits all
+continuations from any higher one. At each new level
+sum the counts at strictly lower levels of the previous
+step. For the maximum total $V_i$ over the cells,
+the same check gives
+\[
+        V_{512}^{200}<3^{149\cdot512},\qquad
+        (23 F_{590}V_i3^{141})^{200}<3^{149(590+i)}\quad(0\le i<512).
+\]
+Once $\tau$ is fixed each block has a determined cell.
+Thus for $r-590=512q+t$, $0\le t<512$,
+\[
+ J\le23 F_{590}V_{512}^qV_t<3^{-141}(3^r)^{149/200}.
+\]
+Use $3^r\le D/96$ in the two cases and $49\cdot287<14100$.
+\end{proof}
+
+\subsection{How close can the odd sites stay to the minimum?}
+\label{sec:cyc_reciprocal}
+
+A count of preceding gaps also bounds the mean reciprocal
+of the sites. Subbarao \cite[Proposition~12.2]{subbarao2026companion}
+counts paths between two sites of small height. For a
+positive integer cycle with $n$ odd sites in the least lap, write
+$l$ for the shortcut period and $l/n=P/K$ in lowest terms.
+Put $X=(2^{l/n}-3)^{-1}$, so $m\le X$ by multiplication
+around the lap. He obtains $\limsup m/X<0.69651$ when
+$K\to\infty$, $P-K\log_2 3\to0$, and $X\le K^{2+o(1)}$.
+We allow a large final site, charging its size to the count.
+
+\begin{proposition}[Mean reciprocal]\label{cyc_reciprocal}
+Let $x_1,\ldots,x_n$ be successive, distinct, positive odd
+integer sites, all at least $m$. If $m\to\infty$ and
+$m\le n^{2+o(1)}$, then
+\[
+ \limsup\frac1n\sum_{i=1}^n\frac{m}{x_i}
+       \le\frac{1}{2\ln2}-\frac1{10}=0.62134752\ldots .
+\]
+For positive integer cycles with $n\to\infty$ and least odd site
+$m\le n^{2+o(1)}$ the same bound holds for $\limsup m/X$.
+\end{proposition}
+
+\begin{proof}
+Write $\log_2(x_i/m)=h_i+w_i$ with $h_i$ integral and
+$0\le w_i<1$. Put $\theta=\log_2 3$, $\beta=\theta-1$.
+The gap $e_{i-1}$ on arrival at $x_i$ satisfies
+\[
+ w_{i-1}+\theta+\log_2(1+1/(3x_{i-1}))=a_i+w_i,\qquad
+ e_{i-1}=h_{i-1}+a_i-h_i .
+\]
+The logarithmic correction lies in $(0,1/m)$. Thus $a_i$
+is one or two, and $0\le h_i\le h_{i-1}+a_i-1$.
+If $a_i=1$ then $w_i\ge\beta>1/2$, so the next carry
+is two. If $a_i=2$ then $w_i<\beta+1/m$.
+
+On any $r=\lceil\log_3 m\rceil$ steps the phases follow
+rotation by $\theta$ within $r/m$ on the circle. In the
+limit they are uniformly distributed, uniformly in the
+initial phase. Indeed every fixed nonconstant Fourier
+mode has bounded sums on the rotation by the geometric
+series. Approximate continuous functions by trigonometric
+polynomials, then sandwich interval indicators by continuous
+functions. A fixed fine mesh gives uniformity in the interval.
+In particular the fraction of twos tends to $\beta$.
+Partitioning into $r$-blocks with a negligible tail gives
+\[
+ \frac1n\sum_i2^{-w_i}\longrightarrow\frac1{2\ln2}.
+\]
+We bound the mean loss $D_i=2^{-w_i}(1-2^{-h_i})$ from below.
+
+Consider a window of $r$ steps starting at height zero,
+locally indexed from zero. Record the interval of $w_0$
+in a partition into $r$ equal intervals and the carries
+$a_1,\ldots,a_r$. There are $\exp(o(r))$ records. Indeed
+the cumulative carries are floors of
+$w_0+i\theta+O(r/m)$. In a given initial interval there
+are two choices at most, and only at the $o(r)$ times
+when the rotation of its left endpoint is within
+$1/r+r/m$ of zero. Within a record the phases vary by
+$o(1)$ in ordinary distance since the floors agree.
+
+A height path fixes all the gaps. Subtraction of the
+two iterates for equal gaps shows that the endpoints
+are congruent modulo $3^r$. Each terminal height $h$
+has width $2^hm\le2^h3^r$ with open upper end, so the
+path occurs at most $2^h$ times by distinctness.
+
+Put $u=3/4$. For a fixed record take the supremum
+$q_i$ of $u^{6\cdot2^{-w_i}}$ at arrival $i$. Majorize
+$u^{12D_i}$ by the weight $Q_i(h_i)$, taking the values
+$1,q_i,q_i^{3/2}$ at heights $0,1,\ge2$, respectively.
+Set $\Psi_i(0)=1$ and $\Psi_i(h)=t_i2^{h-1}$ for $h\ge1$,
+where $t_i=8/5$ if the next carry is one and $7/5$
+otherwise, including $t_r=7/5$. Then
+\[
+ \sum_{h=0}^{b+a_i-1}Q_i(h)\Psi_i(h)
+ \le\Psi_{i-1}(b)
+ \begin{cases}
+ 1 & (a_i=1),\\
+ 1+8q_i/5 & (a_i=2).
+ \end{cases}
+\]
+For $b=0$ this is immediate. For $b\ge1$ the left side is
+$1+t_iq_i+(2^{b+a_i-1}-2)t_iq_i^{3/2}$. Dividing by
+$\Psi_{i-1}(b)$ gives an affine function of $2^{1-b}$.
+For $a_i=1$ use $q_i\le u^3$ and $t_i=7/5$. The endpoint
+tests are $5+7u^3<8$ and $14u^{9/2}<8$. For $a_i=2$
+use $q_i\le u^4+o(1)$ and $t_i\le8/5$. Since
+$q^{3/2}/(1+8q/5)$ is increasing, it suffices that
+$16u^6<2(1+8u^4/5)$ and $32u^6<7$.
+
+Now $2^h\le10\Psi_r(h)/7$, so the sum of the products of
+arrival weights is at most $(10/7)\prod_{a_i=2}(1+8q_i/5)$.
+On $[0,\beta]$ the function $u^{6\cdot2^{-w}}$ is convex,
+since $4\ln(4/3)>1$. By the chord bound and uniform
+distribution the mean of $q_i$ on the twos is at most
+$(u^4+u^6)/2+o(1)$. Taking suprema within the record
+costs $o(1)$ here. Thus the mean factor is at most
+$1429/1024+o(1)<7/5$. By the arithmetic-geometric mean
+inequality and $\beta<3/5$, the number of windows over
+all records with $\sum_{i=1}^r D_i<r/10$ is at most
+\[
+ \exp(o(r))\big[(4/3)^{6/5}(7/5)^{3/5}\big]^r=o(n/r),
+\]
+since the base is below $\sqrt3$ and
+$r\le(2+o(1))\log_3 n$.
+
+Partition from the left. At a positive height take just
+that site, losing at least $1/4$. At zero take that site
+and the next $r$, stopping if they do not fit. The exceptional
+windows and the tail cover $o(n)$ sites. The rest lose at
+least $r/(10(r+1))$ on average. This proves the first claim.
+
+On least cycles $m\to\infty$ with $n$, since each minimum
+determines a single cycle. Taking logarithms in
+$2^l=\prod_i(3+1/x_i)$ and expanding gives
+$m/X=n^{-1}\sum_i m/x_i+O(1/m)$.
 \end{proof}
 
 \subsection{A prescribed numerator on a rational cycle}

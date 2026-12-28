@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L13744]
 created: 2026-12-12T11:31:45Z
-updated: 2026-12-12T11:31:45Z
+updated: 2026-12-26T10:15:44Z
 ---
 
 # theory/models_computation/tao_power_rate/L13794_progression_forgetting_time
@@ -102,6 +102,17 @@ most starts still have enough independent low bits for the
 whole calculation. Here the time may greatly exceed the
 number of low bits available even in the unrestricted
 sample. The conclusion covers every fixed $\beta<1$.
+
+For the samples without the odd-input restriction,
+[[theory/models_computation/tao_power_rate/L15387_uniformity_in_prime_lists/_index|L15387(a,b) treats moduli with an additional arbitrary odd factor]].
+Keep $q\le X^\beta$ and take the identity as the only affine
+form, with no retained bits. Above the threshold in (1), for
+each fixed $e>0$ the bound $D_p\le 2e$ holds for all sufficiently
+large integer $X$ if the part of $q$ outside the fixed primes
+is at most $X^\delta$ for some $\delta>0$ depending on the
+tolerance and fixed margins. Below the threshold for integer
+$X$, the endpoint alone gives $D_p\to2$ without a prime
+restriction, since the time inequality forces $q\ge X^{\nu\eta}$.
 
 **The search behind the comparison.** Searches of the ledger,
 theory, research and library covered forgetting of initial

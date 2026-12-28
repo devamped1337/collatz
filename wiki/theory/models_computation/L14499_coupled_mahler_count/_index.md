@@ -24,7 +24,7 @@ tier: 0
 depends_on:
   - L13533
 created: 2026-12-23T07:14:28Z
-updated: 2026-12-23T07:14:50Z
+updated: 2026-12-26T19:28:31Z
 ---
 
 # theory/models_computation/L14499_coupled_mahler_count
@@ -72,6 +72,14 @@ therefore count coincidences on this segment directly modulo
 $2^{N-h}$. The earlier digits use a different estimate,
 a norm of order $7/2$ of the count of word quadruples with a
 given difference of pair sums.
+
+For the final segment the proof enlarges the language to $W_{11}$.
+On the strict words themselves,
+[[theory/models_computation/L15362_terminal_collisions_for_mahler_words/_index|L15362(d)]]
+places the growth rate of the modular count between
+$2.57222225720195$ and $2.57222225722566$. This is also the
+rate for equality over the integers. The estimate applies before
+enlargement and leaves the bound for $W_{11}$ in (1) unchanged.
 
 ## What it does not give
 
@@ -121,6 +129,15 @@ separation at the stated deadline.
 
 ## Roadmap
 
-An improvement can come from reducing either growth factor
-in (1), or from using the compatibility of adjacent blocks
-that the counting argument discards.
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(a)]]
+keeps the early estimate in (1) and counts the final segment
+in the strict language. For $X\ge2$ this gives exponent
+$0.483463$ at the same deadline and upper box dimension at
+most $483463/1483463$ for the reciprocals with zero adjoined.
+The proof derives the needed separation directly. Compatibility
+between adjacent blocks could give a further saving.
+
+[[theory/models_computation/L15574_joint_norm_bound_for_mahler_floors/_index|L15574]]
+uses one norm for six box sums on the earlier blocks and
+keeps the terminal bound of L15363(a). For $X\ge2$ this gives
+$0.473610$ at a deadline no later than the one here.

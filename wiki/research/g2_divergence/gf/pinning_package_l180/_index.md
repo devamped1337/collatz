@@ -1,28 +1,25 @@
 ---
 name: research/g2_divergence/gf/pinning_package_l180
 desc: |
-  Research on L180's radius-pinning walls for orbit generating functions:
-  whether any rationality criterion below radius 1 holds (MT1 target,
-  fenced by package constraints, with odd-prime valuation-growth crossing
-  shape and 5x+1 kill test), and whether Remark-I's arithmetic-progression
-  dichotomy for value-set indicator series resolves. AP branch is narrowed
-  3-adically (3 | d, offset prime to 3) but unclosed, and gives no D2
-  leverage.
+  The ratio-set counterexample and the obstruction to a
+  centered-disc argument for orbit series below radius one.
+  Remark I asks about arithmetic progressions in the value set.
+  Any surviving progression must have common difference divisible
+  by three and offset prime to three.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180
 
 [[research/g2_divergence/gf/_index|..]]
 
-[[research/g2_divergence/gf/pinning_package_l180/doors/_index|doors/]]: Doors of L180. Two open doors: the MT1 below-radius-1 criterion
-(the named theorem target, its proven constraints, and the
-sharpened odd-prime valuation-growth crossing shape with the 5x+1
-kill test) and the Remark-I AP-dichotomy resolution for the
-value-set indicator series.
+[[research/g2_divergence/gf/pinning_package_l180/doors/_index|doors/]]: The below-radius-one ratio test fails. Fixed windows of states
+on actual nonrepeating orbits cannot raise the product of
+centered meromorphic radii above one. A separate question
+concerns the indicator series of the value set.
 
 [[research/g2_divergence/gf/pinning_package_l180/leads/_index|leads/]]: Leads of L180: one open observation -- the div-corridor narrowing
 of the Remark-I AP branch: L325's mod-3 lemma plus forward

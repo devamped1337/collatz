@@ -23,7 +23,7 @@ tier: 0
 depends_on:
   - L13533
 created: 2026-12-23T04:47:07Z
-updated: 2026-12-23T04:56:43Z
+updated: 2026-12-26T19:28:31Z
 ---
 
 # theory/models_computation/L14479_mahler_three_halves_count
@@ -125,6 +125,25 @@ strict exponent comparison.
 
 ## Roadmap
 
-A further saving requires controlling which block values
-can occur together. The projection bound sums over all
-possibilities in each selected third.
+The projection bound sums over all possibilities in each
+selected third. At a longer deadline for large $h$,
+[[theory/models_computation/L14499_coupled_mahler_count/_index|L14499]]
+gives exponent $0.485938$ under the same hypothesis and
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(a)]]
+gives $0.483463$ with its own separation argument. Both improve
+the infinite count.
+
+The latter bound also improves the finite count here by
+subdivision. Set $a=\log_2 3$ and $r=1/((1-a/6)(1+5a/21))$.
+Cover the interval by $O(X^{1-r})$ intervals of length
+$2^{\lfloor rh\rfloor}$. For large $h$ the test of L15363(a)
+on each ends by $(1+5a/21)rh=h/(1-a/6)$. Adding its bounds
+gives exponent $1-(1-0.483463)r<0.49036$ at the deadline here.
+Indeed $3^{53}>2^{84}$, and the denominator of $r$ decreases
+for $a\ge84/53$.
+
+[[theory/models_computation/L15574_joint_norm_bound_for_mahler_floors/_index|L15574]]
+also applies directly at the deadline here for $X\ge2$.
+Its own deadline $\lfloor847h/625\rfloor$ is no later
+since $a>19/12$. It gives exponent $0.473610$ without
+subdivision.

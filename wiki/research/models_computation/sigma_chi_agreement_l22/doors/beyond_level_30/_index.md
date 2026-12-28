@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:00:00Z
-updated: 2026-12-04T02:53:16Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # research/models_computation/sigma_chi_agreement_l22/doors/beyond_level_30
@@ -150,7 +150,10 @@ The reported bound is that the least `a >= 1` with (2) is
 above `2^71` has at least 72,057,431,991 odd steps among its first
 `chi(n)` steps. The bound says nothing of a near-return at or below
 `2^71`: that every start below `2^71` reaches 1 does not make those
-starts satisfy (CST).
+starts satisfy (CST). For every near-return,
+[[theory/models_computation/L14643_polynomial_ceiling_for_near_returns/_index|L14643]]
+gives `n < (2^53/3) a^(31/6)`, a ceiling by a power of its odd count,
+from a slightly stronger form of (1) and the bound of L13505 (b).
 
 Where the bound comes from: an earlier computation tested (2) on the
 denominators of the upper convergents and intermediate fractions of

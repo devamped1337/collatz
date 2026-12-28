@@ -730,3 +730,229 @@ Indeed, every longer path gives a shorter prefix, so the minima
 are nondecreasing. An infinite path bounds them by its start.
 Conversely, bounded minima give one start with arbitrarily long
 prefixes, and all its digits are forced.
+
+For each $n$ let $P_n$ count starts $3\le h\le4^n$ admitting
+$n$ steps. Subbarao \cite[\S7.3]{subbarao2026companion}
+reports $27$ zeros among $P_1,\ldots,P_{73}$ and a maximum
+of five, attained only at $16$ and $64$. We reproduce
+these statistics and find
+\begin{equation}\label{ratio_heights}
+ \begin{aligned}
+  (P_{74},\ldots,P_{86})&=(0,0,0,1,0,0,0,0,0,2,1,1,1),\\
+  m_{85}&=390969783458548687577724344541100016875774565447800,\\
+  m_{86}&=3612231423092690366171444289046368049025785586798648.
+ \end{aligned}
+\end{equation}
+The last start fails at the next step, so $m_{87}>4^{86}$.
+
+Here is how to check the search in \texttt{checks/heights.py}.
+As in Subbarao's four-list search, split the first $k$ digits
+into four groups. We group by position modulo four. To find
+starts below $2^b<8^k$, divide each partial sum of the
+nonnegative residue weights by $2^b$ and keep the integer
+quotient. The four quotients must sum to one of $0,-1,-2,-3$
+modulo $2^{3k-b}$, since the remainders carry at most three.
+Pair the lists and test all such sums, recovering the full
+residue before continuing each path. For $(k,b)=(72,172)$
+there are $268446094$ positive starts below the cutoff,
+of which four last $85$ steps and one lasts $86$. The
+endpoint $2^{172}$ fails after $57$ steps. These finite
+counts leave the growth of $m_n$ open.
+
+\subsection{The longest chain of starts}\label{sec:ratio_chain}
+
+One path supplies a whole sequence of shorter paths.
+Subbarao \cite[Propositions 7.1 and 9.3]{subbarao2026companion}
+uses this observation to bound $m_n$ by counting starts in
+an interval. He also tests the maximum excess lifetime over
+roots \cite[p.~59]{subbarao2026companion}. The maximum number
+of visits from one root has a precise alternative.
+
+Fix $r=p/q$ as in \cref{def_rational_paths}. The positive
+integers joined by the steps of \eqref{two_block_words_path}
+form disjoint increasing chains. Indeed the next digit is
+forced modulo $q$, and the preceding one modulo $p$. Call the
+least member of a chain its root. In row $m$ count the starts
+below $B^m$ that admit at least $n_m$ steps, where $B\ge2$ is
+an integer and the depths $n_m\ge0$ are arbitrary integers.
+Let $L_m$ be the largest count
+on one chain, or zero if the row is empty. We can omit whole
+chains from the row, provided each fixed root is retained
+for all sufficiently large $m$.
+
+\begin{proposition}[Longest chain]\label{ratio_chain}
+Put $\beta=\log_r B$. If there is no infinite positive path,
+then $\beta m-L_m\to\infty$. Otherwise let $a$ be the least
+start of such a path, and let $\vartheta$ correspond to $a$
+under \cref{prop_rational_path_dictionary}. For all sufficiently
+large $m$,
+\[
+              L_m=\big\lceil\beta m-\log_r(q\vartheta)\big\rceil .
+\]
+Thus there is no infinite positive path if and only if for
+arbitrarily large $m$ some integer $k\ge1$ satisfies
+\[
+                 |L_{m+k}-L_m-k\beta|\ge1 .
+\]
+\end{proposition}
+
+\begin{proof}
+Write $M_n$ for the least positive start admitting $n$ steps.
+The all-zero word from $q^n$ shows that it exists.
+When $L_m>0$, the first $L_m$ sites of a maximizing chain
+are counted, since both conditions persist on moving back.
+In particular
+\[
+                r^{L_m-1}M_{n_m+L_m-1}\le h_{L_m-1}<B^m .
+\]
+If the deficit stays bounded above along a subsequence,
+then $L_m\to\infty$ there and the corresponding minima stay
+bounded. This forces an infinite path as at $9/8$.
+
+Suppose such a path exists. The least infinite start $a$ is
+a root and is retained eventually. The finitely many smaller
+roots have bounded counts, whereas the count from $a$ tends
+to infinity. No larger root does better, since every step
+preserves strict order by $rh+(r-1)<r(h+1)$. The $i$th site
+from $a$ is
+$\lfloor q\vartheta r^i\rfloor$. Thus it contributes once for
+each $i\ge0$ with $q\vartheta r^i<B^m$, giving the formula.
+The last assertion follows by taking differences in the two
+alternatives.
+\end{proof}
+
+Subbarao's rows have $r=9/8$, $B=64$, and $n_m=3m-2$.
+Here $\beta=35.309\ldots$. An infinite path would force
+successive differences of $35$ or $36$ eventually, with any
+two intervals of the same length then giving increases
+differing by at most one. Even an unbounded deficit from
+$\beta m$ in the \emph{total} count along a subsequence
+would suffice for exclusion. In particular, the proposed
+ordinary-row bound $6m$ in \cite[\S23.3]{subbarao2026companion}
+would suffice on arbitrarily large rows, regardless of the others. Their sizes
+matter for a cumulative upper bound.
+
+\subsection{The first rows of full rank}\label{sec:ratio_rank}
+
+Put $x=h+1$ and $f(x)=x+\lfloor x/8\rfloor$. A step is
+legal if $x\bmod8$ is zero or one. Then
+$8f(x)=9x-(x\bmod8)$ and the digit of the path from $h$
+is $1-(x\bmod8)$. Thus the least $x\ge2$ surviving $N$
+steps is $E(N)=m_N+1$ for $N\ge1$.
+
+For $x\ge2$, let $v_x(j)$ be one if $x$ survives $j$ steps
+and $f^j(x)\bmod8$ is one or seven. Otherwise put $v_x(j)=0$.
+A seven contributes once, on exit. For $n\ge0$ and $m\ge1$
+let $g_m(n)$ be the first $y$ for which the rows
+\[
+                 (v_x(n),\ldots,v_x(n+m-1)),\qquad 2\le x\le y,
+\]
+span $\mathbb F_2^m$. We can prescribe any finite digit word:
+adding $b8^j$ to $x$ preserves the first $j$ digits and
+adds $b9^j$ to $f^j(x)$. A terminal seven at each possible
+date gives a triangular minor. Equivalently $a_m(n)=g_m(n)-2$
+is the largest order at zero of a nonzero linear combination
+of the $m$ series $\sum_{s\ge0}v_{s+2}(n+i)X^s$, $0\le i<m$,
+by taking the kernel before the last row.
+
+The proposed inequality $a_{m+5}(n)\ge2a_m(n)$ compares two
+such orders. The diagonal comparison of r0c0y
+\cite{r0c0y2026columns} puts $g_m(n)$ between $g_1(L-1)$
+and $g_L(0)$ for $L=n+m$, by projection. A second comparison
+uses the shifts of a single orbit.
+
+\begin{theorem}[Doubling at width one]\label{ratio_rank}
+If $a_6(n)\ge2a_1(n)$ for all sufficiently large $n$, then
+\[
+ \log_2 E(N)\ge\frac{15}{16}
+       \left(\frac15-\log_2\frac98\right)N-O(1).
+\]
+If there is an infinite positive $(9/8)$-path, then
+\[
+ \frac{\#\{0\le n<N:a_6(n)<2a_1(n)\}}{\ln N}\longrightarrow\infty .
+\]
+\end{theorem}
+
+\begin{proof}
+For a binary word $v$ write $D_r(j)$ for the determinant
+of $(v(j+i+l))_{0\le i,l<r}$ over $\mathbb F_2$, with
+$D_0(j)=1$. Suppose all squares of order $d+1$ are singular
+on a string of length at least $2d+1$. After deleting at
+most $d$ letters at each end the string satisfies a linear
+recurrence of order at most $d$.
+
+Indeed $d=0$ gives a string of zeros. Otherwise use the
+identity of Desnanot and Jacobi
+\[
+ D_d(j)D_d(j+2)-D_d(j+1)^2=D_{d+1}(j)D_{d-1}(j+2),
+\]
+obtained by taking the Schur complement of the central
+minor and extending by polynomial identity. If an interior
+$D_d(j)$ is nonzero, the two neighbors are nonzero, hence
+all are. Solve for the recurrence coefficients on the first
+$d$ rows. The zero determinant of order $d+1$ extends the
+fit one row farther. Uniqueness on each overlapping square
+continues the recurrence. If no interior $D_d(j)$ is
+nonzero, remove the two end letters and apply induction.
+
+One rule using the preceding $2d$ bits predicts all such
+recurrences after those bits. Two possible continuations
+agree because their difference satisfies the product
+recurrence of order at most $2d$. Predict arbitrarily
+when none fits. For an infinite survivor $x$ the digits
+cannot be eventually periodic. Equal tails would force
+equal starts modulo every power of eight, whereas the
+orbit increases strictly. The rule must therefore err
+infinitely often. In particular $D_{d+1}(j)$ for $v_x$
+is nonzero arbitrarily late.
+
+Let $B(s)=\min_{n\ge s}g_1(n)$. We have
+\[
+ B(s+d)\le\min_{n\ge s}g_{d+1}(n)\le f^d(B(s+d)).
+\]
+The first inequality follows by projection. Take $x=B(s+d)$.
+If its row has a last one at $t$, then $t\ge s+d$.
+At $n=t-d$ the square of order $d+1$ has ones on its
+antidiagonal and zeros beyond. Otherwise take a nonsingular
+square at some $n\ge s$ as above. Its rows occur at
+$x,f(x),\ldots,f^d(x)$, giving the upper bound.
+
+Put $\alpha=\log_2(9/8)$, $\beta=1/5-\alpha$, $R=2^{5\beta}>1$.
+Under eventual doubling $2B(s)-2\le(9/8)^5B(s+5)$ for large
+$s$. Thus $B(s+5)-C\ge R(B(s)-C)$ with $C=R/(R-1)<11$.
+As $B(s)\ge E(3)=57$ for $s\ge3$, we get
+$\log_2 B(s)\ge\beta s-O(1)$. Suppose $x$ survives $N$
+steps with a last one at $k<N$ among those digits. Then
+$x\ge B(k)$ and $8^{N-k-1}\mid f^{k+1}(x)\le(9/8)^{k+1}x$.
+Eliminating $k$ gives
+$\log_2 x\ge3\beta N/(3+\alpha+\beta)-O(1)$ as claimed.
+With no one, $8^N\mid x$.
+
+Finally take the least infinite survivor $x$ and $d=5$.
+If $J$ of the first $N$ squares are nonsingular, the rule
+above makes at most $(2d+1)(J+1)$ errors. Each run of
+singular squares costs at most $2d$ errors on the interval
+of their centers. By \eqref{ratio_prediction_errors} applied
+to the complementary digits, $J/\ln N\to\infty$. Eventually
+$g_1(n)\ge x$ since each smaller start stops. At every such
+nonsingular date $g_6(n)\le f^5(x)<2x-2$, since $x\ge57$.
+\end{proof}
+
+For $n+m\le86$ even four added columns give doubling.
+With three added columns the only failures are the two
+diagonals $n+m=11,15$ identified in \cite{r0c0y2026columns},
+and every pair there fails. In \texttt{checks/heights.py}
+the calculation through $L=16$ retains the starts
+$x<2^{2j+7}$ surviving $j$ steps for each $0\le j<20$.
+Every list has a terminal seven. A missing row with last
+one at $j$ is therefore spanned by earlier terminal rows
+through $j$. Elimination gives the exact ranks.
+
+For $17\le L\le86$ the shifts $f^i(E(j))$, $0\le i\le j\le86$,
+$j\ge1$, and thirteen further rows in the check give upper
+bounds $U_L$ on $g_L(0)$. A failure with three more columns
+requires a one at date $t=L+2$ from a start at most $2U_L-3$.
+The minima in the search for \eqref{ratio_heights} exclude
+this except for $L=25,27,57,59,66$. In each exception
+$2U_L-3\le4^t+1$ and the sole survivor through $4^t+1$
+has a zero in column $t$.

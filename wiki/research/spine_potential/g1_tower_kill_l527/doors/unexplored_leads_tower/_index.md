@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-10-07T20:55:23Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower
@@ -156,7 +156,12 @@ graduates to its own claim.
   decided by one sign comparison. Checked sound, wall OK, with
   wording/artifact repairs -- chief among them that the deep-shell
   verifier artifact was never persisted and must be regenerated
-  from its frozen recipe. First test: regenerate the depth-63
+  from its frozen recipe. The machine cannot be completed to a P1
+  certificate: none exists with any number of states, by
+  [[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+  and by part 2 of
+  [[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+  (both tier 0). First test: regenerate the depth-63
   set, then the ordering comparison.
 
 **What would change this door.** A pushed entry either dies with its kill

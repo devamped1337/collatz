@@ -1,18 +1,15 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
 desc: |
-  Open route: finance the ST-free charge honestly. "Chain factor ~0.66j"
-  has no carrying clause in any filed row; repair is the ST-priority /
-  low-chain / high-chain three-way split forced by gap-weighted census,
-  failing 0.66j at j = 10 and every level 16-30; corridor dip-filter
-  excludes nothing at enumerable levels (census-undecidable); leg (i) is
-  graved by exact horizon/saturation checks at tested levels; (DECAY) is
-  the recorded sufficient target.
+  The proposed linear bound on chained runs fails in the finite
+  census at j = 10 and j = 16–30. On one distinct orbit L14637(e)
+  controls the sum of run counts in all down-windows. The census
+  over all exits and the charges of up-windows remain separate.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
@@ -43,16 +40,18 @@ no filed row states a per-window run-multiplicity bound of any shape. Its
 two candidate sources both fail at scope level: L535's sharing constant
 S_j = g\*(j)+G_eps(j)+1 is an unexpanded source object (an open row, g\*-laden —
 not ST-free in any scope-relevant sense), and the definitional bound
-runs-per-window <= gap yields 0.66j exactly and only where gap < g\*(j),
-while on long-gap windows the wedge's own ceiling (gamma < 1 + j^{3+eps}/2,
-[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]](v)/[[theory/g2_divergence/div/L341_spray_window_census/_index|L341]])
-admits up to ~j^{3+eps}/2 runs per window, so charging (2L\*-1) x gap gives
-divergent level mass against the j^4-shaped count caps. Consequence, stated
-plainly: on long-gap and up-exit beyond-threshold windows NEITHER charge
-route is financed — the ST charge is unstated there (see
-[[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|lemma_st_statement_absence]])
-and the ST-free factor is missing mathematics, so "the fallback is already
-financed" overdraws the record.
+runs per window ≤ gap gives a linear bound on windows of bounded
+gap relative to $j$. For the longer gaps the ceiling in
+[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]](v)
+and [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]
+allows order $j^{3+\epsilon}$ runs per window. Multiplying this
+ceiling by a count bound of order $2^j/j^4$ and a per-run price of
+order $j$ would not prove summability. For down-windows on one orbit,
+Section 4 of the [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_proof|proof of L14637]]
+instead sums the lengths before pricing the runs. The charge of
+an unrestricted up-exit window and the
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence/_index|scope of Lemma ST]]
+still require separate arguments.
 
 **The sliver.** Three distinct threshold functions ride one 0.66j-shaped
 display: the far-band gap threshold r(j)+1 ~ j/log2(3) = 0.6309j
@@ -67,28 +66,29 @@ j = 2311 and grows without bound. On that sliver the chain factor IS
 definitionally financed (runs <= gap <= g\*(j)), so the per-window charge
 (2L\*(j)-1)(g\*(j)+1) ~ 0.88j^2 rides L343(a) plus definitions.
 
-**The posed sub-problem after the census.** Give the pinned Lemma-ST class
-priority. On its complement let `c(W)` be the registered chained-run count
-and `C_j=floor((66j+100)/100)`. The low class `c(W)<=C_j` is conditionally
-financed by the L343(a) per-run cap and a j^-4 count. The live missing object
-is the high class `c(W)>C_j`: mint
-`sum_W c(W)=O(2^j/j^3)` on that class, or prove a structural theorem that
-empties/confines it. Both candidates are settled
-below: L341(iii)'s gap-resolved census (leg (i)) is GRAVED by the
-horizon/saturation bricks, and L535's D3 weld does not empty the class (it
-constrains the excess, never the gap); the live replacement is the
-(DECAY)/exit-side pose in the graved-leg section. Any future instrument
-must use the exact pinned Theta_eps convention, not either proxy from this
-finite probe. Separately,
-the Lemma-ST source statement and window quantifier remain the entry-6
-scope debt.
+**One orbit and the census over all starts.** Give the pinned Lemma-ST
+class priority. On its complement let $c(W)$ count the maximal
+constant-block segments strictly after the exit through the first
+return, and put $C_j=\lfloor(66j+100)/100\rfloor$. On a single
+distinct orbit the number of down-windows with $c(W)\le C_j$ is at
+most $2^j/j^4$ for $j\ge862$. For the others, and even for the union
+of the two classes, L14637(e) gives
+$$
+          \sum_W c(W)\le\sum_W g(W)<17.43\cdot 2^{hj},
+                 \qquad h=0.9499555\ldots.
+$$
+It uses disjoint dates. For the separate census over all possible
+exits, distinct windows can share a tail. L341(iii) does not yield
+the weighted estimate by the proposed summation below. The (DECAY)
+test concerns this stronger census. Neither finite proxy pins the
+exact threshold or the class of Lemma ST.
 
-**What landing establishes.** The weighted cap discharges L565(2)(iii), while the
-j^-4 count discharges (2)(ii); together with the source-scoped ST class they
-form an exhaustive conditional charge leg. With the remaining count/routing
-hypotheses at their recorded standing, each class contributes O(j^-2), and
-the sum cashes through L343(c) + L330(a). No filed row proves the
-high-class cap.
+**What follows.** [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) supplies the counts of L565(2)(ii) and (iii) for these
+down-windows. With the assumed per-run charge, the total cost at
+level $j$ after multiplication by $2^{-j}$ is $O(j2^{-(1-h)j})$.
+The identification of the convention, the charging rules, the
+up-windows, and dominance over the target sum are separate steps.
 
 **First probe (cheap, decisive both ways).** Extend the L341-style
 exhaustive orbit-free census (j = 10/12/14, exact integers, minutes of
@@ -133,13 +133,11 @@ retains a high-chain residue rather than charging every window at O(j^2)
 delivered-form note above records the difference). The normalized gap-weighted
 coefficients are exact and highly nonmonotone (Q_10 = 129375/128,
 Q_12 = 999/16, Q_14 = 489461/2048 under proxy A), so the three small
-levels neither validate nor refute the 2^j/j^3 mint shape — leg (i)'s
-weighted summation stays open on its own merits. Scope, loud: the kill
-is of the rounded-threshold, eps-1, post-exit run-segment INSTANTIATION
-only; the unpinned exact-Theta_eps class, other chained-run
-conventions, and any eventual asymptotic form are untouched, and the
-raw gap-weighted census remains usable for the mint independently of
-the chained-run convention.
+levels alone do not decide an eventual bound of order $2^j/j^3$ for
+the census. They test the rounded thresholds, exponent slack one, and
+post-exit segments. They do not decide other threshold or segment
+conventions. L14637(e) uses the actual dates on one orbit, information
+absent from the census.
 
 **Citable three-way split forced by the probe (tier-0 candidate
 composition).** For each pinned level j, define disjoint classes in priority
@@ -155,10 +153,10 @@ The LOW/HIGH proxy census, before any ST removals, records respectively
 `578,0,217` under both proxies at those levels. Removing a future pinned ST
 class can only
 reallocate some of those windows to the priority class; it cannot justify an
-asymptotic cap. LOW has conditional O(j^2)-per-window financing. HIGH is the
-unfinanced weighted residue and requires
-`sum_{W in HIGH_j} c(W)=O(2^j/j^3)` (or a stronger implication). This
-chain-count residue must not be confused with the already recorded threshold
+asymptotic cap. LOW has conditional quadratic charge per window. HIGH
+requires $\sum_{W\in{\rm HIGH}_j}c(W)=O(2^j/j^3)$, covered by
+L14637(e) for down-windows on one orbit. This bound differs from the
+bound on the threshold
 sliver `Theta_eps<gap<g*`, where `runs<=gap` is definitionally available once
 the exact threshold is pinned.
 
@@ -346,13 +344,11 @@ satisfies `g > C_j`. The condition `c(W) > C_j` therefore carries **no** gap
 information: it is purely a level-oscillation-count condition. A gap-weighted
 census leg must read it as a gap condition, and there is none to read.
 
-**Correction owed to the split text as first written.** The line "LOW
-(`100c<=66j+100`) is conditionally financed by an O(j^2) charge plus a j^-4
-count" should not read as though a filed row carries the `j^-4` count: by (A)'s
-`j^-4` row, L341(iii) cannot supply it on this class, and no other filed row
-does. LOW's count and HIGH's weighted count are **both** uncarried hypotheses;
-only the `O(j^2)` charge on LOW rides a filed row (L343(a) plus the class
-definition).
+**Scope of the split.** L341(iii) alone supplies neither count.
+L14637 supplies the LOW count, and L14637(e) supplies the HIGH
+weighted count for actual down-windows of one orbit with distinct
+values. The argument gives no such bounds for a census across all
+exits of the block.
 
 **(F) Scope of the forcing evidence — what the census can and cannot test.**
 The probe's non-dipping filter (`dip_floor = 2^(j - ceil(4 log2 j))`, `None`
@@ -364,41 +360,31 @@ forward-enumeration core, so not independent of each other; a disjoint reverse
 sample in the verification record reproduces j = 16, 18, 20) measures the per-level global interior minimum at
 703 / 1,819 / 4,255 / 14,495 / 26,623 / 69,535 / 77,671 / 159,487 against
 dip floors 1 / 2 / 4 / 16 / 32 / 128 / 256 / 1,024 — the filter excludes
-nothing, at any level run. The
-mechanism is structural: a window interior must climb back above `2^j`, so
-interiors sit on the classic peak-record floor (~`2^(0.55 j)` measured; the
-observed minima are the familiar record holders 703, 4255, 26623), while the
-dip floor grows like `2^j/j^4`; the min-interior/floor ratio narrows
-832x -> 543x -> 303x -> 156x over j = 24 -> 30 (roughly, not exactly, halving
-every two levels), crossing near `j ~ 44–46`, beyond any feasible enumeration
-(display, not a theorem). Two
-consequences, stated two-sidedly:
+nothing at the levels tested. The interior must return to the block.
+Its measured minima include the peak records 703, 4255, and 26623.
+The ratios of minimum to floor at the last four levels are about
+832, 543, 303, and 156. Extrapolating a halving every two levels
+would place the crossing near levels 44–46. The data do not establish
+such an extrapolation.
 
-1. **The operational corridor class coincides with the unfiltered
-   beyond-threshold class at every enumerated level** — proven per level by
-   enumeration, not assumed. The finite falsification therefore honestly
-   covers the operational non-dipping class: the `0.66j+1` chained-run
-   display fails at j = 10 and at EVERY level 16–30, with violation share
-   25–40% of the qualifying class and maximum chains 29–92 against display
-   bounds 11.6–20.8 (both registered proxies agree on every violation
-   count; the j = 12 zero is the anomaly). The high-chain residue — clause
-   (iii)'s class — is real and populated throughout the enumerable range,
-   and nothing empties it at these levels.
-2. **The corridor RESTRICTION itself is untestable by any feasible
-   census** — no enumeration can reach levels where the filter excludes a
-   window, so no census datum can distinguish corridor-confined from
-   unconfined behavior. Any future claim that the display fails (or holds)
-   "on the corridor class as opposed to the unfiltered class" is
-   census-undecidable; the corridor hypothesis lives on the analytic side
-   (the exit-side confinement estimate above), not the census side.
+1. **At the enumerated levels** both registered proxies give the
+   same violations of the chained-run bound. They occur at level 10
+   and at every even level from 16 through 30. In the latter range
+   25–40% of qualifying exits violate it, with maxima of 29–92
+   segments against bounds of 11.6–20.8. These exits need not belong
+   to an orbit with distinct values.
+2. **The corridor restriction is inactive in this census.**
+   These samples cannot distinguish the filtered counts from the
+   unfiltered counts. The exit-side confinement estimate concerns
+   levels outside that observation.
 
 The shape data at the same levels: LOW's normalized count
 (`|LOW| j^4/2^j`) rises monotonically 78 → 1326 over j = 10…30, and HIGH's
 normalized weighted sum (`(Σ_W c(W)) j^3/2^j`) rises 163 → 404 over
 j = 20…30 (the 26–30 aggregates taken from the same instrument's
-completed run). The clause-(ii)/(iii) count hypotheses are eventual and remain
-uncontradicted, but no onset of the hypothesized decay is visible in the
-enumerable range.
+completed run). These data decide no asymptotic count over all exits.
+For actual down-windows, the corresponding bounds follow from
+L14637(e).
 
 **Scope.** These are obstructions to *instruments*, not orbit claims. They
 consume L341(i)'s pin `2^{E+1} > 3^g` — the `3x+1`-positive datum, which

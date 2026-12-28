@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-23T00:42:34Z
-updated: 2026-12-23T01:03:31Z
+updated: 2026-12-26T09:44:08Z
 ---
 
 # theory/g2_divergence/L14334_binary_followers_on_shorter_intervals
@@ -92,10 +92,15 @@ length between $8^n e^{-W(n)}$ and $8^n$.
 
 ## What it does not give
 
-The sum in (1) starts at frequency one. The result allows spatial
-translations but gives no such sum on an arbitrary translate
-of the frequency range. It gives no relative estimate down to
-$e^{-\delta n}$ for fixed $\delta>0$. Even at the shortest length
+The sum in (1) starts at frequency one. For the same cutoff,
+[[theory/models_computation/L15364_local_counts_for_confined_powers/_index|L15364(c)]]
+allows every translate of the frequency progression after one
+largest term is omitted. Its part (a) at $9/8$ is (2) here.
+For $h\to\infty$ with $h=o(n)$, part (b) bounds the maximum
+over translates of an odd-step progression of $8^{n-h}$ terms
+by $2^n8^{-h}\exp(o(h))$, uniformly in the step. Neither count
+gives a relative estimate down to $e^{-\delta n}$ for fixed
+$\delta>0$. Even at the shortest length
 in (2) the expected count grows exponentially. One exceptional
 integer following binary digits forever would not contradict it.
 

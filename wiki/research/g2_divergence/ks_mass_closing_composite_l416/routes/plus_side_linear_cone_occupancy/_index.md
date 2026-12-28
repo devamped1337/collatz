@@ -7,13 +7,13 @@ desc: |
   4B+2), so plus-side in-strip finiteness follows from
   NO-PERSISTENT-DENSITY or weaker NO-SYNDETIC-DENSITY. Cone derivation is
   author-recorded; evidence certifies witness boxes and checks the cone on
-  every witness prefix. Both occupancy statements remain open. Tier-0
+  every witness prefix. L14636 proves both occupancy statements. Tier-0
   route.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T21:59:57Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy
@@ -105,6 +105,11 @@ is the weaker hypothesis, and `NO-SYNDETIC-DENSITY` implies plus-side in-strip
 finiteness by the same three steps. Where "density-one" appears in this route it
 means positive first-order density, never occupancy fraction tending to one --
 the pigeonhole delivers a constant, and the boxed statements ask for no more.
+[[theory/g2_divergence/L14636_level_counts_below_the_entropy_rate/_index|L14636]]
+(tier 0) proves both boxed statements: a divergent orbit visits
+[2^j, 2^(j+1)) at most 2^j/j^3 times for every j >= 642. With them the
+implication gives plus-side in-strip finiteness at this page's
+author-recorded standing.
 
 **Where the implication sits against the DIV floor.** Registry row L327(c) names
 the realization shapes of the floor -- "non-summability suffices, e.g.
@@ -132,7 +137,8 @@ row L343(b) and the entry/landing caps of registry row L330(b)/(d) -- plus
 at most one new counting lemma. If it composes, a corner of the strip face
 closes at composable tier; if it visibly cannot, the failure isolates which
 entry class (down-entries at density) carries the remaining strip
-difficulty -- informative for the DIV-face program either way.
+difficulty -- informative for the DIV-face program either way. L14636 uses
+neither family of caps, so whether they compose stays open.
 
 **Difficulty note on the posed sub-problem.** The cited inputs are per-block
 constant-fraction statements: L330(b) caps up-entries into B_j at

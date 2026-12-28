@@ -1661,6 +1661,192 @@ lower exponents concern finite deadlines. For infinite stopping
 the argument gives only the upper bound.
 \end{remark}
 
+\subsection{Descent for a corrected logarithm}\label{sec:rate_corrected}
+
+Can a small change of height force an earlier descent?
+For $V(x)=\ln(x+1)+o(\ln x)$, Subbarao
+\cite[Proposition~2.1]{subbarao2026companion} shows that any
+positive return times $\tau(x)$ with $V(T^{\tau(x)}x)<V(x)$
+for all large $x$ satisfy
+\[
+                    \limsup_x\frac{\tau(x)}{\log_2 x}\ge1.
+\]
+We first count the time needed to undo the gain on his
+initial odd run. We then count how many starts must wait.
+
+Take $x=2^k-1$ and $x_i=T^ix$. Through time $k$ we have
+$x_i+1=2^{k-i}3^i$. Let $j$ be the last minimum of $V(x_i)$
+on this segment. Comparing with $i=0$ gives $j=o(k)$.
+A decrease from $x_j$ lands at an index $t>k$ with
+$\ln(x_t+1)\le k\ln2+o(k)$, since for every $\epsilon>0$,
+$V(y)\ge(1-\epsilon)\ln(y+1)-O_\epsilon(1)$. But
+$T(y)+1\ge(y+1)/2$, so $x_t+1\ge3^k2^{k-t}$.
+Hence $t-j\ge\theta k-o(k)$, proving the lower bound
+$\theta=\log_2 3$ for the same upper limit.
+
+\begin{theorem}[Stability of the stopping exponent]\label{rate_corrected}
+Let $V$ be as above, fix $a\ge0$, and count the starts
+$1\le x\le X$ for which
+\[
+                    V(T^i x)>V(x)\quad(1\le i\le a\log_2 X).
+\]
+Write $C_a(X)$ for their number. Then
+\[
+ \liminf_{X\to\infty}\frac{\ln C_a(X)}{\ln X}
+           \ge1-a\eta
+ \qquad\left(a<\frac1{1-d_{\rm bin}}=1.77251467\ldots\right).
+\]
+For $a\le a_*=142/95$ the limit exists and equals $1-a\eta$.
+One may replace $>$ by $\ge$, use $a\log_2 x$ as deadline,
+or make both changes. In particular every such return rule
+has $\limsup_x\tau(x)/\log_2 x\ge1/(1-d_{\rm bin})$.
+\end{theorem}
+
+The count starts at one. On translated intervals the lower
+bound can fail. Add one to $\ln(x+1)$ on the intervals
+$[8^j,4\cdot8^j/3)$, $j\ge1$, and leave it unchanged elsewhere.
+From every start in those intervals the first image is
+outside their union and the logarithm gains at most $\ln(3/2)$.
+
+\begin{lemma}[Successive extensions]\label{rate_successive}
+Use the progression in \cref{prop_rate_barrier}, with $c$
+fixed. Fix $1/2\le\alpha\le\lambda$ and put
+$d=a_2(\alpha)/2$. For fixed $1<a<1/(1-d)$ at least
+\[
+                    2^{m-(1-H_2(\alpha))am-o(m)}
+\]
+indices satisfy $J_i(x)\ge\alpha i$ throughout $1\le i\le am$.
+\end{lemma}
+
+\begin{proof}
+We iterate the two matches in \cref{lem_rate_match}.
+The point is to preserve two independent measures after
+each addition. We record successful pairs by a congruence
+on their sum, without conditioning the measures on success.
+
+Choose $k$ and $0<r<d$ with $a-1=r(1+d+\cdots+d^{k-1})$.
+Put $s_0=0$, $s_j=\lfloor rm(1+d+\cdots+d^{j-1})\rfloor$
+for $1\le j\le k$, and $D_j=2^{s_j}$. After the base of
+length $m$ add $k$ sections of lengths $s_j-s_{j-1}$.
+Force $t_0=\lceil\delta m\rceil$ initial ones, where
+$\delta>0$ is small enough that
+\[
+                       d(m-t_0+s_{j-1})-s_j\gg m
+\]
+at each stage. The margin divided by $m$ tends to
+$d-r-d\delta$.
+
+Use the groups of \cref{stopping_times_rates_groups} in the
+remaining base and in each section before the last. Use
+$L_i$ blocks in section $i$, with $i=0$ for the base.
+For each added section $i$ sample at bias $\alpha$ and
+require every prefix count within $\epsilon_i m$ of its
+mean, with exceptional probability at most $2^{-c_i m}$
+for some $c_i>0$. After fixing the block counts, enlarge
+to a product as there, with total prefix error at most
+$2L_i\epsilon_i m$. No enlargement is needed in the last
+section. Keep the sum of these errors and the base error
+$L_0m^{2/3}$ below $(1-\alpha)t_0/2$ to preserve the barrier.
+
+Before stage $j$, write the two contributions as $F_i+2^m Y_i$,
+$0\le F_i<2^m$, $i=1,2$. Fix the carry $b$ by the two median
+restrictions on the base as in \cref{lem_rate_match}.
+Each group on $Y_i\bmod D_j$ has squared counting norm
+at most $D_j^{-1}2^{e_jm}$ for the small $e_j>0$ chosen below.
+Indeed \eqref{stopping_times_rates_weights} sums over the
+fixed number of preceding sections with main term
+$d(m-t_0+s_{j-1})$. The width test
+\eqref{stopping_times_rates_forward} still uses the current
+and preceding blocks of the same section, since the two
+end blocks are omitted from the estimate. Thus the errors
+in the log norms divided by $m$ are
+\[
+       O\left(\sum_{i<j}(L_i^{-1/2}+L_i\epsilon_i)\right)+o(1)
+\]
+plus arbitrarily small separation losses, with $\epsilon_0=0$.
+Separate restrictions on either group can only decrease its
+unnormalized masses.
+
+Put $D=D_{j-1}$, $R=D_j/D$, $e=e_j$. Suppose the product
+gives mass at least $D^{-1}2^{-em}$ to $Y_1+Y_2+b\equiv0\bmod D$
+and each group atom modulo $D$ has mass at most $D^{-1}2^{em}$.
+This holds initially for $D=1$, conditional on the forced run.
+Discard in each group atoms modulo $D_j$ of mass above
+$D_j^{-1}2^{4em}$. Their total mass is at most $2^{-3em}$,
+and the other group has just one compatible low residue per
+atom. Thus the loss of matching mass per group is at most
+$D^{-1}2^{-2em}$. Discard low fibers of remaining mass below
+$D^{-1}2^{-2em}$ at the same cost. Within each compatible
+pair of fibers the normalized high residues have densities
+at most $2^{6em}$ relative to uniform probability modulo $R$.
+
+The next section contributes $2^m D U$. Given the earlier
+counts, $U\bmod R$ is the word residue times the odd unit
+$3^{-K-J_{m+s_{j-1}}}$. Each digit given its predecessors
+takes each value with probability at least $1/4$. By
+\cref{lem_rate_reverse} the chance of matching the high
+residues is at least $R^{-1}2^{-12c'em}$, with target fixed
+by the low pair. Exceptional words cost at most
+$R^{-1}2^{(6e-c_j)m}$ since one high residue and the word
+determine the other. Take $(12c'+6)e_j<c_j$. We retain
+matching mass at least
+\[
+                          \tfrac14 D_j^{-1}2^{-(1+12c')e_jm}.
+\]
+
+Unless $j=k$, select one list of block counts over all matches
+together, losing only a polynomial factor. Enlarge at that
+list and assign the new blocks to the two groups, keeping
+the earlier restrictions. This includes every retained match
+at those counts. Each marginal modulo $D_j$ is a convolution
+with a measure of mass at most one, so its atoms still have
+mass at most $D_j^{-1}2^{4e_jm}$. Thus the induction continues
+for $e_{j+1}>(12c'+7)e_j$.
+
+Choose the last tolerance first and then take $e_k$ arbitrarily
+small. Working backwards, given $e_{i+1}$ take $L_i$ large
+and $\epsilon_i$ small for all later norms, the widths, and
+the barrier. This fixes $c_i$, so we may choose $e_i$ for both
+strict inequalities. Choose $L_0$ and then the separation
+losses last. Restore the initial run with mass $\alpha^{t_0}$.
+Every retained word has $\alpha\lfloor am\rfloor+O(\delta m)$
+ones. Divide the mass by the maximum word weight
+$2^{-amH_2(\alpha)+O(\delta m)+o(m)}$ and let $e_k$ and
+then $\delta$ decrease to zero. Words in cell zero give
+distinct indices.
+\end{proof}
+
+\begin{proof}[Proof of \cref{rate_corrected}]
+Put $L=\log_2 X$. The error in $V(y)$ is $o(L)$ uniformly
+up to any fixed power of $X$, by setting aside a fixed
+initial interval. Take $a<a'<1/(1-d_{\rm bin})$, set
+$r=\lfloor\delta L\rfloor$ and $m=\lfloor(1-2\delta)L\rfloor$,
+and choose $\delta>0$ small enough that $a'm>aL$.
+For $x=2^rv-1$, $2^m\le v<2^{m+1}$, the first $r$ steps
+give $x_i+1=2^{r-i}3^iv$. All these sites are below $X$
+since $\theta<2$. The sites $x_r$ form a progression
+of step $3^r$ and length $2^m$.
+
+Apply \cref{prop_rate_barrier,rate_successive} as appropriate
+at bias $\lambda$. At least $2^{(1-a'\eta)m-o(m)}$ choices
+of $v$ give $x_{r+i}\ge x_r$ through $i\le a'm$.
+Then $V(x_{r+i})>V(x)$ for $0\le i\le a'm$, since the
+initial gain in the logarithm is $r\ln(3/2)$ and all
+sites are polynomially bounded in $X$. From the last
+minimum on the first $r$ steps we have strict survival
+through the required deadline. At any fixed index of
+that minimum the site determines $v$, so we lose a factor
+of at most $r+1$. Let $\delta$ tend to zero and $a'$ to $a$.
+
+For the upper bound discard $x\le X^{1/2}$. On the weak event
+through $n=\lfloor aL\rfloor$ each site is at least $x2^{-o(L)}$,
+so $\theta J_n(x)\ge n-o(L)$ by \cref{def_state_offset_correction}.
+The upper bound in \cref{prop_rate_barrier} uses only the final
+count. The error now costs a factor $2^{o(L)}$ in the weight
+at bias $\lambda$. For the individual deadline sum over
+octaves as in \cref{rem_rate_individual_deadline}.
+\end{proof}
+
 \subsection{Every continuation on a count slice}
 
 \begin{theorem}[Every continuation for a bounded step]\label{thm_rate_every}
@@ -2360,6 +2546,326 @@ If $\theta B<N-\delta L$, then $H<N-\delta L/2$ for large $X$.
 The lower tail estimate for $H$ therefore applies at half the
 tolerance. There is no lower tail for $D$. Dividing by
 $\#\mathcal C$ proves the assertion.
+\end{proof}
+
+\subsection{All the paths to a shared site}\label{sec:rate_visitor_words}
+
+How many smaller starts reach the first shared site? In
+Subbarao's examples \cite[Chapters 21 and 22]{subbarao2026companion}
+the fastest visitor is unique, yet many can attain the minimum
+peak. We first show how to prescribe all the paths, including
+ties, on a set of positive density.
+
+Write $Sx$ for the odd part of $3x+1$ at a positive odd $x$.
+An arrival $S^j x=z$ has a word $w$ of $j$ exponents
+$\nu_2(3S^i x+1)$, $0\le i<j$. Let $E(w)$ be their sum and
+$b(w)=2^{E(w)}/3^j$. This is the slope of the inverse path.
+Include the empty word.
+
+\begin{theorem}[Copying all arrivals]\label{thm_rate_visitor_words}
+Fix an odd $z>0$, a real $C>0$, and a positive even $d$ prime
+to three. For $K,n\ge1$ put
+\[
+ Z=z+d3^Kn,\qquad
+ \mathcal F=\{(y,w):S^j y=z,\ b(w)\le C\},\qquad
+ W_K=\sum_{S^K y=z} b(w)^{-2}.
+\]
+Here $w$ always denotes the word of the indicated path.
+The list $\mathcal F$ is finite. Except on a set of $n$ of
+natural density $e_K$,
+\[
+ \{(x,w):S^j x=Z,\ x\le CZ\}
+   =\{(y+b(w)(Z-z),w):(y,w)\in\mathcal F\},
+\]
+with corresponding starts equal modulo six. For $K$ greater
+than all lengths in $\mathcal F$ we have $e_K\le C^2W_K$.
+In particular $\sum_K e_K^s<\infty$ for every $s>1/2$.
+The densities exist jointly for finitely many such targets
+with common parameter $n$.
+\end{theorem}
+
+\begin{proof}
+Multiplying the odd steps gives
+\[
+ b(w)z=y\prod_{i<j}\left(1+\frac1{3S^i y}\right).
+\]
+Thus $y\le Cz$ on the list. A second visit forces $z$ to be
+periodic, and each extra lap multiplies $b$ by the same factor
+greater than one. This proves finiteness. For $1/2<s\le1$,
+subadditivity and the same geometric sum give
+\[
+ \sum_K W_K^s\le \sum_{y\ {\rm odd}}\sum_{K\ge1:S^K y=z}
+                  b(w)^{-2s}\ll_{z,s}\sum_{y\ge1}y^{-2s}<\infty.
+\]
+
+An inverse step of exponent $g$ takes $v$ to $(2^gv-1)/3$.
+An integral answer is positive and odd. After $i$ inversions
+of total exponent $E_i$ the two paths differ by
+$d2^{E_i}3^{K-i}n$. Hence integrality agrees through $K$
+inversions and residues modulo six agree through $K-1$.
+For $j<K$ each listed word copies from a start at most $b(w)Z$.
+Any other qualifying word would require
+$C<b(w)\le CZ/(Z-z)$, impossible for large $n$ at fixed $K$
+since the denominators divide $3^{K-1}$.
+
+We bound the proportion of $n\le N$ admitting any arrival with
+$j\ge K$. First discard paths taking at least
+$L=\lfloor\tfrac12\log_2N\rfloor$ shortcut steps. Take an
+interval $I=[1,V]$ of integers with $N\le V\ll_{z,C,d,K}N$
+containing the targets and allowed starts. Put $A=T^L I$.
+Each parity word with $h$ odd steps occurs at most $V/2^L+1$
+times and gives endpoints at most $3^h(V/2^L+1)$. Hence
+\[
+ |A|^{3/2}\ll\sum_{x\in I}\sqrt{T^L x}
+ \le(V/2^L+1)^{3/2}(1+\sqrt3)^L=o((N/L)^{3/2}).
+\]
+For an arrival at time $r\ge L$, take the last visit to $I$
+through time $r-L$. From the site in $A$ reached $L$ steps
+later the target occurs among the first $L$ visits to $I$,
+counting the initial site if applicable. Indeed any intervening
+visit after the chosen one must be after $r-L$. The targets
+are distinct, so we discard at most $L|A|=o(N)$ parameters.
+
+Omit also $n<N^{3/4}$. Since $0\le b(w)Z-x<2^{E(w)}$ by
+expansion, the remaining paths have $b(w)<C+\epsilon$ for
+large $N$ at fixed $\epsilon>0$. Read them backwards, taking
+$g-1$ doublings and then $v\mapsto(2v-1)/3$ for each gap $g$.
+Cut after the $K$th division. The slope $b_0$ so far gives
+one term $b_0^{-2}$ of $W_K$, and the coefficient of $n$ at
+the cut is prime to three.
+
+Stop at the first time at or after the cut when the total
+slope is at most $C+\epsilon$. A continuation of length $l$
+with $h$ divisions requires one congruence on $n$ modulo $3^h$.
+Since $b_0 2^l/3^h\le C+\epsilon$,
+\[
+                  3^{-h}\le(C+\epsilon)^2 b_0^{-2}\,3^h4^{-l}.
+\]
+For each cut the last factors sum to at most one. They are
+the probabilities of disjoint initial strings when a division
+has probability $3/4$ and a doubling $1/4$. Across all cuts
+there are fewer than $2^L$ strings of length below $L$, so
+rounding the counts costs $o(N)$. The upper density of arrivals
+with $j\ge K$ is at most $C^2W_K$ on letting $\epsilon$ decrease
+to zero.
+
+Finally, with $\epsilon=1$, an entire word of $j>K$ letters
+costs a proportion at most $3^{K-j}$ before rounding. Multiply
+by the majorant $((C+1)/b(w))^{3/2}$ and sum over all positive
+exponents. The upper density for $j>J\ge K$ is at most
+\[
+ 3^K(C+1)^{3/2}\sum_{j>J}
+       \left(\frac{\sqrt3}{2^{3/2}-1}\right)^j=o_{J\to\infty}(1).
+\]
+For $j\le J$ the slope bound leaves finitely many words.
+Each integrality and residue test is periodic in $n$, and each
+affine size comparison eventually has constant truth value.
+This gives the asserted densities, also for joint tests by
+adding the tail bounds.
+\end{proof}
+
+Call a step of exponent one a \emph{rise}. Take the four starts
+$a$ of Subbarao \cite[\S\S21.1 and 22.1]{subbarao2026companion}.
+Their exponents begin with $1,1,2$ if $r=3$, or six ones and
+two twos if $r=8$, followed by $n$ rises and a seven. Put
+\[
+ u=S^ra,\quad y=S^nu,\quad p=S^{k-1}u,\quad q=Sp,\quad
+ t=(y-21)/64,\quad h=2u-1.
+\]
+The question is whether the $k$th rise gives the first contact.
+The two additional sites $t,h$ occur in Subbarao's condition
+\cite[(21.1)]{subbarao2026companion}. A visitor is an odd start
+below $a$ reaching the indicated site at any time. A unit visitor
+is coprime to three.
+
+\begin{corollary}[First contact on a rise]\label{cor_rate_rises}
+In the table $A,U$ count all visitors and unit visitors at $q$.
+Among units, $X$ alone attains the least time $j$ in odd steps.
+All units attain the same maximum odd value $P$ through arrival.
+\[
+\begin{array}{c|rcrrrr}
+ &a&(r,n,k)&A&U&X&j\\ \hline
+ \mathrm I &231872130919&(3,9,3)&1&1&213765551263&78\\
+ \mathrm{II}&267781664615&(3,9,3)&26&19&214019855599&51\\
+ \mathrm F&641257172839&(3,9,5)&3&1&584444299775&39\\
+ \mathrm D&14128432524415&(8,8,4)&109&77&11895998569631&62
+\end{array}
+\]
+In order, the four peaks are
+\[
+ 832857766091045,\quad231363358228325,\quad
+ 1662138592001837,\quad292967176826292353.
+\]
+No unit visits $p,t,h$. In D no visitor reaches any of the three.
+Allowing all smaller positive starts, $(H(a),B(a))$ equals
+$(7,6),(0,0),(9,8),(14,12)$ respectively. In D all $109$
+visitors have peak $P$ and only $X$ takes $62$ odd steps.
+
+For $b=21$ if $r=3$ and $b=26$ if $r=8$, replace $a$ by
+$a'=a+2^b3^K m$. Except on sets of $m$ of natural densities
+summable in $K\ge1$, the reference exponents above, all visitor
+words at the four sites, the contact dates, and the peak ties
+persist. The starts and peaks vary affinely with $a'$.
+\end{corollary}
+
+Subbarao gives the witnesses and optima among starts coprime
+to six. In F he proves
+uniqueness among units taking at most $60$ steps or reaching
+a peak below $100P$. In D he gives two peak minimizers and
+leaves open visits to $p,t,h$ taking more than $62$ steps
+\emph{and} reaching at least $10^6a$
+\cite[\S\S22.3--22.4]{subbarao2026companion}.
+
+\begin{proof}
+The calculation is reproduced by \texttt{checks/meetings.py}.
+Here is the completeness argument. All four targets in each
+row reach one and exceed one, so none can recur. Invert $S$
+from each target $z$ keeping every site below $M=2^{20}a$.
+At a multiple of three there are no parents. Otherwise start
+with $(2^g z-1)/3$ for the first legal $g\in\{1,2\}$ and take
+successive parents by $x\mapsto4x+1$. Record every start below
+$a$ on this tree in $A_z$.
+
+A missing path has a last odd site $x<a$ outside $A_z$. Before
+reaching $z$ or the next odd site below $a$, it must reach
+$M$ or more. Otherwise the segment followed by the listed
+path would put $x$ in $A_z$. Until the crossing no shortcut
+step from $x$ can fall below $a$, since an even value below
+$a$ halves down to an odd one below $a$.
+
+Through step $34$ there is no crossing, since
+$T^i x+1\le(3/2)^{34}a<M$. Split the odd starts below $a$
+by successive parities. At step $i$ each class has stride
+$2^i$ and its images have stride $3^s$ for $s$ odd departures.
+Remove the initial segment with images below $a$. After step
+$34$, scan the remaining paths in blocks of $12$ steps.
+For a fixed residue modulo $2^{12}$ all intermediate values
+are affine in the quotient. Skip a block only if all values
+are below $M$, ending the search at a block boundary below $a$.
+From the start of the first block reaching $M$ or more, follow
+every step through the next odd site below $a$. Check that a
+hit of $z$ or $A_z$ implies $x\in A_z$. In D this leaves
+$31\,057\,108\,786$ starts after step $34$ and requires
+$1\,037\,596$ individual scans. The calculation fails on
+any unfinished path or arithmetic overflow.
+
+Reading the complete lists gives the table. The only visitor
+at $p$ in any row is $178521109743$ in II, a multiple of three
+mapping to $a$. At $t$ the sole visitors in I, II, and F are
+$(2t-1)/3$, also multiples of three. Earlier contact continues
+to $p$, any even visitor can be replaced by its odd part, and
+$Tp=q$. This proves the dates.
+
+Write $G_i$ for the sum of the first $i$ exponents of $a$.
+Then $b=G_{r+n+1}+1$, so the prescribed exponents persist.
+With $\Delta=a'-a$ the targets become $z'=z+\lambda_z\Delta$,
+where
+\[
+ \lambda_p=\frac{3^{r+k-1}}{2^{G_{r+k-1}}},\quad
+ \lambda_q=\frac{3^{r+k}}{2^{G_{r+k}}},\quad
+ \lambda_t=\frac{3^{r+n}}{2^{G_{r+n}+6}},\quad
+ \lambda_h=\frac{3^r}{2^{G_r-1}}.
+\]
+Each change has the form $d3^{K+i}m$ with $d$ even and prime
+to three. In each case $a\le z/\lambda_z<a+2$. Apply
+\cref{thm_rate_visitor_words} with $C=1/\lambda_z$. Every
+visitor below $a'$ qualifies and projects to an odd start at
+most $a$. The path from $a$ visits only $p,q$ among the four
+sites, once each, and these visits copy from $a'$ itself.
+For every listed visitor the check gives $\lambda_z b(w)<1$,
+so its copy still starts below $a'$. At any site of this path
+the change is $\lambda_z b(v)\Delta$ for the remaining suffix
+$v$. The coefficient is largest at the peak and there equals
+$2^{34}/3^{14},864,2592,20736$ respectively for the tied paths.
+This proves persistence.
+\end{proof}
+
+One can also prescribe the rise on which the two paths first
+meet. The opening and closing exponents can be the same
+for all ten choices.
+
+\begin{corollary}[Prescribing the first shared site]\label{cor_rate_ten_rises}
+Use the notation of \cref{cor_rate_rises} with $r=3$, $n=10$.
+For each $1\le k\le10$ there is a set of starts $a$ prime to
+six of positive natural density with the prescribed exponents
+for which $p,t,h$ have no visitors and $q$ has a unit visitor.
+Thus $H(a)=k+4$ and $B(a)=k+3$. At $k=4$ either $16p+5$ or
+$64p+21$ may be prescribed as the visitor's last odd parent.
+\end{corollary}
+
+\begin{proof}
+Use the inverse exponents $e$ in the table, reading from $q$.
+The last column bounds the combined exclusions in millionths.
+\[
+\begin{array}{r|r|rrr|rr}
+ k&e&f&C&L&g_0&\text{bound}\\ \hline
+1&7421&9&459&16&9&578845\\
+2&52222&7&129&12&8&311905\\
+3&542214&11&2277&19&9&359400\\
+4&7331223&13&9645&23&10&219176\\
+4&5425114&14&19237&24&10&498108\\
+5&54231121&10&1243&18&10&565175\\
+6&733114112&13&10185&23&10&227590\\
+7&5423323112&15&41289&26&11&408317\\
+8&54212413312&16&83353&28&12&319683\\
+9&542122211214&14&20965&24&10&784090\\
+10&5421222132321&16&84235&28&12&345872
+\end{array}
+\]
+Put $D=L+1$ and require
+\[
+       a\equiv2469735\bmod2^{22},\qquad
+             2^f a+C+1\equiv0\bmod3^D.
+\]
+The first class gives the fourteen exponents by substitution.
+In each row $3\nmid C+1$, so $3\nmid a$. Undoing the word
+at $q$ gives $Z=2^f a+C$, since the $k+3$ powers of three
+cancel. Integrality at the end implies it at each intermediate
+step, as two is invertible modulo three. Now
+$x=2^L(Z+1)/3^L-1$ is an odd unit reaching $Z$ by $L$ rises.
+It is below $a$ for large $a$ since $2^{L+f}<3^L$.
+
+Write each of $p,t,h$ as $Y=(3^i a+b_0)/2^b$. The respective
+triples $(i,b,b_0)$ are
+\[
+ (k+2,k+3,35\cdot3^{k-1}-2^{k+3}),\quad
+ (13,20,1706267),\quad(3,3,11).
+\]
+In particular $b_0>0$. Let $a_0$ be the least positive
+representative and $Y_0$ its target. With $K=D+i$ we have
+$Y=Y_0+2^{22-b}3^K m$. Every visitor below $a$ is below
+$2^bY/3^i$. The long-path bound in the proof of
+\cref{thm_rate_visitor_words} applies at every $K$. It bounds
+the upper density in $m$ of a visitor with at least $K$ odd
+steps by
+\[
+               9^D4^b\sum_{S^K v=Y_0}4^{-E(w)} .
+\]
+
+Here is the finite calculation in \texttt{checks/rises.py}.
+After $j<K$ inverse steps of total exponent $E$ at $Y_0$,
+check that $3^i2^E\ge2^b3^j$, with the resulting start at
+least $a_0$ on equality. This excludes shorter visits for
+large $m$ by the affine slope comparison in the same proof.
+Perform the check before discarding multiples of three.
+Enumerate successive admissible gaps $g$ while
+\[
+ E+g+s\le U=b+\lfloor\log_2(3^D)\rfloor+g_0,\qquad s=K-j-1 .
+\]
+Charge each leaf at depth $K$ its exact weight $4^{-E(w)}$.
+At the first omitted gap charge
+\[
+                4^{-E-g}(16/15)(4/15)^s
+\]
+for the whole omitted subtree. Consecutive admissible gaps
+differ by two and the maximum sum of the weights at one edge
+is $4/15$. At every omitted depth $l$ the cumulative exponent
+exceeds $U-(K-l)\ge b+(l-i)\log_2 3$, giving strict comparison
+there. The table sums the three scaled bounds, each rounded
+up to millionths. The joint density exists by the finite
+approximation in \cref{thm_rate_visitor_words}. More than
+one fifth of each progression remains. Since $Tp=q$, any
+earlier meeting would force a visit to $p$.
 \end{proof}
 
 \subsection{An upper bound beyond the matching range}\label{sec:rate_beyond}

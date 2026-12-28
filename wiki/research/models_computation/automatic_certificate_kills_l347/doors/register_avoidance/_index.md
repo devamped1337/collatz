@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T20:49:53Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance
@@ -55,9 +55,8 @@ domain-blind, with roughly 845 of the expected mass sitting on scale
 pairs that are DETERMINISTICALLY empty; the honest Cramer-style
 prediction is near zero, and where real expected mass exists
 (N0 = 64) the registers MATCH equidistribution. What survives is the
-opposite and better phenomenon: the emptiness that keeps small
-certificates consistent at high thresholds is largely
-sign/range/domain-DETERMINISTIC.
+opposite and better phenomenon: the emptiness of this web at high
+thresholds is largely sign/range/domain-DETERMINISTIC.
 
 **The live target.** Prove the emptiness mechanism unconditionally:
 show that at high thresholds the register residues
@@ -67,8 +66,14 @@ scales — e.g. q = 7551629537 at (K, A) = (38, 24). The analytic
 object: Fourier coefficients of the register cascade mod q factor as
 products of terms of the shape (1 + e_q(3^j 2^i))/2. Success makes
 the per-(p, N0) finiteness/emptiness of the fooling web
-unconditional on the covered scales — a provable mechanism FAVORING
-certificate existence, replacing the dead "prove the avoidance"
-thread. Recorded numeric context: under a survivor-restricted
+unconditional on the covered scales, replacing the dead "prove the
+avoidance" thread. It cannot lead to a certificate:
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0) excludes P1 certificates with any number of states. Its forced
+pairs are of the two kinds built in
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0). They share high digits at two different positions and so lie
+outside this web. The question about the registers stands on its own.
+Recorded numeric context: under a survivor-restricted
 equidistribution heuristic the conditional tail is finite with last
 unit-mass scale K near 485 and negligible mass past 700.

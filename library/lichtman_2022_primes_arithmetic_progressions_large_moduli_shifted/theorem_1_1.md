@@ -6,7 +6,7 @@ desc: |
   x/(log x)^C primes p in (x, 2x] have every prime factor of p - a at most
   x^beta.
 created: 2026-10-08T15:45:54Z
-updated: 2026-10-08T15:45:54Z
+updated: 2026-12-26T09:50:38Z
 ---
 
 ***
@@ -82,4 +82,12 @@ count of all the quadruples, which the paper takes from Baker and Harman
 
 Context for the library's primitive-root sources, as the
 [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|source card]]
-states; no claim or lead consumes it.
+states.
+[[../wiki/theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421]]
+uses the case $a=1$ for the count $P(\gamma)$ of smooth shifted
+primes. The construction of critical mixtures needs a fixed exponent
+$\gamma$ above $15/(32\sqrt e)$ and below $\ln(\log_2 3)/\ln 3$.
+[[../wiki/theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_index|L15507]]
+uses the same shift for $15/(32\sqrt e)<\gamma\le0.2961$.
+This gives the prime input for the lower bound on the
+probability of large logarithmic weights at the half exponent.

@@ -5,7 +5,7 @@ desc: "Exact unary comparisons and dense readout balances isolate the open state
 tags: []
 sources: []
 created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T21:49:15Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Regular invariants and coupled divisibility budgets
@@ -22,7 +22,8 @@ every edge would suffice. A total natural tuple strictly decreasing on
 all ternary-unit edges also suffices: units are forward invariant, and
 a nonunit reaches its first unit after v2(n)+1 steps. Prepend that finite
 exit clock to the unit rank evaluated at the exit. No such global rank
-or comparison is constructed.
+is constructed. No such comparison exists, by
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]].
 
 ## Regular separation and bounded levels
 
@@ -31,7 +32,12 @@ provide two distinct restrictions. For every finite h>=r, an NFA between
 L_r and L_h requires at least 2*3^(r-1) states. Exact forward reachability
 is not synchronous regular, using explicit terminating inputs only.
 The retained 170-prefix clique is a finite LSB-first DFA separator bound;
-it is not an unbounded state lower bound. Reversal makes separator
+it is not an unbounded state lower bound. No finite separator exists at
+any size, by
+[[theory/models_computation/L14156_synchronous_comparisons_along_halted_orbits/_index|L14156]]
+and by part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]].
+Reversal makes separator
 existence equivalent for LSB right padding and MSB left padding; it does
 not preserve deterministic state counts.
 
@@ -55,7 +61,10 @@ For equal-length pair-prefixes (x,y),(x',y') of length L, a shared tail
 The numerators must give integer positive tails and the two actual paths
 must satisfy parity and halt guards. A primitive-root calculation alone
 does not supply those joint conditions. An unbounded family of genuine
-positive/negative conflicts remains unknown. Two diagonal prefixes cannot
+positive/negative conflicts between prefixes of equal length remains
+unknown. For prefixes whose lengths may differ, Section 5 of the
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_proof|proof of L15203]]
+gives such a family. Two diagonal prefixes cannot
 be distinguished by a diagonal negative completion, though a reversed
 orbit completion can still distinguish them.
 

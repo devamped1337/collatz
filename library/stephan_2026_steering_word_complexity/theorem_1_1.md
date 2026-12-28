@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-24T23:40:11Z
 ---
 
 # Theorem 1.1: the steering word has superlinear subword complexity
@@ -71,10 +71,14 @@ for a boundary word via the subspace theorem and not an exclusion, and
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|the band_return_seed_floors route]]
 contrasts it with the p_w(K) = O(K² log K) bound it states for the rigid
 members of its own block-band family, whose remainder dynamics is an
-isometry where the steering word's expands. Cautions: the theorem is
-about the five-letter word T, not the parity word b = (m_n mod 2), for
-which the paper claims no unconditional linear bound (Proposition 2.12
-and page 6); the bound is ineffective; and the manuscript is unrefereed.
+isometry where the steering word's expands.
+[[../wiki/theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(1)]],
+proved at tier 0 and unreviewed, contains the statement of Theorem 1.1 as one
+case and derives it by another route, also from a Subspace Theorem and with no
+rate. Cautions: Theorem 1.1 is about the five-letter word T, not the parity
+word b = (m_n mod 2), for which the paper claims no unconditional linear bound
+(Proposition 2.12 and page 6); the bound is ineffective; and the manuscript is
+unrefereed.
 A quantitative companion,
 [[stephan_2026_exponent_half_complexity/theorem_c|p_T(k) > Ck(log k)^η for
 infinitely many k and every η < 1/2]], is stated only along infinitely many

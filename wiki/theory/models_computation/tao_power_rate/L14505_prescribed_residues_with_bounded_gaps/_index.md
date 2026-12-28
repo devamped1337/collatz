@@ -40,7 +40,7 @@ status: proved
 tier: 0
 depends_on: [L328, L14148]
 created: 2026-12-23T18:51:16Z
-updated: 2026-12-23T18:51:16Z
+updated: 2026-12-27T03:23:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L14505_prescribed_residues_with_bounded_gaps
@@ -110,3 +110,10 @@ $$
  M N_B=2^{H f(p)+o(H)}\quad\Longleftrightarrow\quad B\to\infty .
 $$
 No lower bound on the speed of divergence is required.
+
+Under the finite-place rational Subspace Theorem,
+[[theory/models_computation/tao_power_rate/L15781_restricted_parity_windows/_index|L15781]]
+uses the lower estimate after a binary prefix and one
+odd step. Its count exponent in a random window of size
+$2^h$ holds on subintervals of size at least $2^{h-o(h)}$
+in every class modulo $M=2^{o(h)}$, even if $3\mid M$.

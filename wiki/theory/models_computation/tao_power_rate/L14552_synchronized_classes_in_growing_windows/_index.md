@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L14006, L14125, L14130, L14131, L14135, L14181, L14401]
 created: 2026-12-24T06:22:16Z
-updated: 2026-12-24T06:22:34Z
+updated: 2026-12-27T00:32:56Z
 ---
 
 # theory/models_computation/tao_power_rate/L14552_synchronized_classes_in_growing_windows
@@ -138,6 +138,16 @@ window. A separated selection survives to distinct landing
 sites. The signed bound uses only three specified translates
 at each of a sequence of spacings.
 
+For comparison, choose three distinct integer offsets in
+$[0,2^L)$ before sampling $x$. Since
+$x\bmod 2^t$ is uniform at $t=\lfloor b/2\rfloor$,
+[[theory/models_computation/tao_power_rate/L15390_optimal_meetings_of_translates/_index|L15390 gives the largest probability of failure to synchronize by that date]]
+over all such triples. As $L\to\infty$ with $L=o(b)$, this
+probability is asymptotic to $(3/\pi)\sqrt{L/(\gamma t)}$,
+where $\gamma=1-\tfrac12\log_2 3$. Failure means at least two
+classes among the selected starts at date $t$. The variable
+$N_t$ in (1) counts classes in the entire window.
+
 ## Standing
 
 Author-recorded at tier 0. The statement and arguments come
@@ -175,6 +185,17 @@ both end fragments in doubling the spacing.
 
 ## Roadmap
 
-The orders in (1) leave the leading constants open. An upper
+The orders in (1) leave the leading constants open. For a
+fixed $L$ and $W=N_t$,
+[[theory/models_computation/tao_power_rate/L14676_partition_law_of_a_finite_family_on_fair_digits/_index|L14676]]
+gives the constant: $t^{p/2}\Pr(N_t\ge k)$ tends to the Gaussian
+constant $c_k$ of that claim times the sum of its $\Lambda(Q)$
+over the partitions $Q$ of the window into $k$ blocks. It does
+not treat $L$ growing with $b$, nor $N_\infty$ and $H_R$. For a fixed
+$L$ and starts uniform up to $X$,
+[[theory/models_computation/tao_power_rate/L14720_permanent_classes_of_a_finite_family_on_the_integers/_index|L14720]]
+(a) gives the constant for $N_\infty$, under the Subspace Theorem:
+$(\log_2X)^{p/2}\Pr(N_\infty\ge k)$ tends to $\gamma^{p/2}c_k$ times
+the same sum, with $\gamma=1-(\log_23)/2$. An upper
 bound on unsigned changes of component below the scale of
 L14401 would address a different question.

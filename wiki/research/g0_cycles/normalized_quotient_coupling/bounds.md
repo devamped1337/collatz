@@ -4,7 +4,7 @@ desc: "Exact height bounds, thin finite remainders, zero/base guards and the lim
 tags: []
 sources: []
 created: 2026-10-29T18:17:06Z
-updated: 2026-10-29T18:17:06Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/normalized_quotient_coupling/bounds
@@ -42,7 +42,9 @@ ordinary relation theorem]] derives both formulas. The logarithm hypothesis
 is consumed from the explicit all-height bound in
 [[../library/rhin_1987_pade_effective_measures/proposition|Rhin's published
 Proposition]], whose proof is not reverified here. No asymptotic threshold
-or unconditional period floor is imported.
+or unconditional period floor is imported. Clause (c) of [[theory/g0_cycles/L14600_one_sided_linear_form_floor/_index|L14600]]
+gives Lambda>(2K)^(-14) at every K>=4 with no theorem of Rhin, and
+[[theory/g0_cycles/L14606_unconditional_depth_balanced_relations/_index|L14606]] states the relation theorem in that form.
 
 If H<=C_0+C_1 log K and p_e(L)<=C_2(L+1)^r with fixed constants, choose
 L just above log_3 x_max in (1). Then K is at most a fixed polynomial in

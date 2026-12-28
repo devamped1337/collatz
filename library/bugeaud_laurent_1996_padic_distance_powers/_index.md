@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-28T04:32:48Z
+updated: 2026-12-27T03:31:43Z
 ---
 
 # Bugeaud–Laurent (1996): Minoration effective de la distance p-adique entre puissances de nombres algébriques
@@ -90,8 +90,18 @@ length. This gives an effective restricted bound while leaving arbitrary
 switching open. The published theorem remains an external premise; the
 finite checks verify its application algebra, not its proof.
 
+[[../wiki/theory/models_computation/tao_power_rate/L15794_joint_first_integers_on_ternary_grids/_index|L15794]]
+uses Theorem 3 at three for an algebraic unit of bounded
+degree extracted from an integer matrix. This bounds
+visits to a short residue interval under doubling. The
+dependent case uses lifting separately.
+
 The [[../wiki/research/spine_potential/reachable_pair_potential/source_banks/cofactor_interface|source-bank cofactor interface specializes Theorem 3 to the rational coefficient delta/(d'u) at a guarded change of affine center]].
 It retains the changing coefficient height and treats signed powers of 3
 separately by exact LTE. This published, claims-checked input bounds one
 recharge; it does not pay the cumulative fixed-source bank or constitute
 a reconstruction of the published proof.
+
+[[../wiki/theory/models_computation/tao_power_rate/L15795_joint_predictions_at_ternary_dates/_index|L15795(b)]]
+uses Theorem 3 through the power estimate of L15794
+at three for products of separate exact-date tests.

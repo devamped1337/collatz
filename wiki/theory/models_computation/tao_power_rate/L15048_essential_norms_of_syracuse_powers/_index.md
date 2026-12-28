@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L13779]
 created: 2026-12-24T21:53:40Z
-updated: 2026-12-24T21:53:40Z
+updated: 2026-12-26T10:19:08Z
 ---
 
 # theory/models_computation/tao_power_rate/L15048_essential_norms_of_syracuse_powers
@@ -94,3 +94,12 @@ integer. Take the limit on each branch before summing.
 
 The obstruction concerns this choice of norm. Compare
 [[research/models_computation/tao_power_rate/conditional_entropy|the joint law with the total gap retained]].
+
+On inputs constant in the binary coordinate, the ternary
+marginal of the $3x+1$ skew transfer at zero twist acts on
+Haar densities by this same $T$. Keeping the real coordinate,
+[[theory/models_computation/tao_power_rate/L15381_essential_spectrum_of_the_skew_map/_index|L15381 computes the essential spectrum and sharp rate of convergence to a projection]].
+At real distance $|y-y'|^{1/2}$ the essential disk has radius
+$\sqrt3/(2\sqrt2-1)<1$. The norm there tests zero-mass
+differences against Lipschitz functions, so this contraction
+does not transfer to Haar $L^p$ here.

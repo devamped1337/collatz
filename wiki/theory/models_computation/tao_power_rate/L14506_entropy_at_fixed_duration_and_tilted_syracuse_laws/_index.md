@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L13840]
 created: 2026-12-23T19:32:38Z
-updated: 2026-12-23T19:32:38Z
+updated: 2026-12-26T08:29:50Z
 ---
 
 # theory/models_computation/tao_power_rate/L14506_entropy_at_fixed_duration_and_tilted_syracuse_laws
@@ -117,7 +117,12 @@ $$
 for some $\eta>0$. In particular a moment above one exists at
 every parameter of the strict range. For $q>1$ a necessary condition
 is $3^{q-1}p^q/(1-(1-p)^q)<1$. The proof does not establish
-sufficiency, even for $q=2$.
+sufficiency, even for $q=2$. See
+[[theory/models_computation/tao_power_rate/L15033_integrable_powers_of_geometric_offsets/_index|L15033]]
+for the comparison through two and
+[[theory/models_computation/tao_power_rate/L15435_conditional_moments_of_ternary_offsets/_index|L15435]]
+for the single-bit specialization at all finite real orders
+above one under the indicated assumptions.
 
 The estimate at a fixed total uses the single-window case of
 [[theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint/_index|L13840]],

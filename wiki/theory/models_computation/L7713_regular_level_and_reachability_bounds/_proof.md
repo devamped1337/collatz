@@ -5,7 +5,7 @@ desc: "Exact arguments and the scope of the finite certificates."
 tags: []
 sources: []
 created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:50:00Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Proof of automata bounds for odd-step levels and exact reachability
@@ -90,6 +90,11 @@ the source track ends, producing infinitely many targets for that same
 source. This contradicts the finite fibre of x_k for large k. Hence
 exact R is not synchronous regular, unconditionally. Reversal handles
 the other direction. This still does not exclude an automatic overorder.
+Other arguments do:
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+excludes a transitive one, and
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430]]
+a well-founded one, transitive or not.
 
 
 ## A finite two-track separator bound
@@ -107,8 +112,18 @@ has maximum clique 52; that maximum is a diagnostic, not needed for 170.
 
 The one-track proof does not lift to unbounded two-track conflicts. At
 r=1 its four integers 21,5,9,11 all reach one; paired with target one,
-the cross pairs are positive as well. General separators and automatic
-well-founded overorders remain open. The bounded-level argument is not
-a sign-specific termination argument; control cycles are compatible
-with these restrictions. The reachability proof uses only one known
+the cross pairs are positive as well. No separator has finitely many
+states:
+[[theory/models_computation/L14156_synchronous_comparisons_along_halted_orbits/_index|L14156]]
+gives every synchronous relation that contains the strict forward pairs
+the reverse of one of them, and part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+gives this in base 2 above every threshold. The bound of 170 states
+therefore concerns an empty class. By
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+and
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430]]
+there is no automatic well-founded overorder either. The bounded-level
+argument is not a sign-specific termination argument; control cycles are
+compatible with these restrictions. The reachability proof uses only one known
 terminating positive integer at a time, not finiteness of all fibres.

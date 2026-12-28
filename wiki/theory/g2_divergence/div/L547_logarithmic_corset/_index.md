@@ -55,7 +55,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset
@@ -121,6 +121,8 @@ but does not show the mid-band mass is infinite there. And nothing here bounds
 `R_j`: the spray residual named at
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) is untouched — this
 claim lowers the bar the spray must clear, it does not clear it.
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) clears it, with `R_j <= 2^j/j^3` for every `j >= 642`.
 
 **Relation to L327(c).** No conflict. L327(c) walls off value-multiset packing
 and congruence sieves *at any fixed modulus*, on the ground that a constant

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T20:17:45Z
 ---
 
 # research/frontiers
@@ -41,10 +41,14 @@ is the same for $x$ and its shortcut iterate $T(x)$. By
 [[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778]], every invariant set has a natural density.
 [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]] makes this density positive for any nonempty
 invariant set, by counting visits to an odd iterate prime to three.
-Thus density one for the basin of one would suffice. Also
+Thus density one for the basin of one would suffice. Since the density
+exists, so would a share tending to one on a single sequence of
+intervals $(\alpha X_i,X_i]$ with $X_i\to\infty$ and $0<\alpha<1$ fixed. By
+[[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614]]
+upper density one inside a single residue class would suffice as well. Also
 [[theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index|L13827]] gives an equivalent product test.
 Its limit must equal $4/3$ when the meeting cutoff tends to infinity
-first and the cutoff on starts second. Both tests remain open.
+first and the cutoff on starts second. All these tests remain open.
 
 The [[research/kills_and_linear_floor/common_wall|common wall comparison]]
 asks how fast the least positive start grows for the parity words a
@@ -1196,7 +1200,12 @@ The [[research/g0_cycles/cyclic_lag_minors/height_rotation/_index|closed-product
 gives a minimum bound from complete positive closure and an arbitrary-depth
 paid repetition criterion. L2978 and L2979 exclude two declared classes
 conditional on an explicit global minimum bound; L2979 includes its complete
-finite remainder. Full-norm strictness already fails for three components
+finite remainder. [[theory/g0_cycles/L14603_unconditional_profile_exclusions/_index|L14603]] discharges that bound for L2979, and for
+L2972, from the cycle consequence of L2921.
+[[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640]] excludes the class of L2978 from K>=2^18 without
+that bound, using the least-element bound of L13505 (b), and so at every
+K by the floor K>=10781274 of [[theory/g0_cycles/unit_support/L14485_twenty_odd_primes/_index|L14485]].
+Full-norm strictness already fails for three components
 (L2981). A complete rational source also defeats every unit-rotation test
 and the specified short minimum-residue window (L2980), while a shifted
 phase gives a strict paid certificate on that same source. The live gap is
@@ -2182,8 +2191,14 @@ calculation of that kind cannot go below `0.96663...`.
 below that value, by separating many pieces of the word at once and
 charging them together; its estimate holds on every set of `2^h`
 consecutive integers.
-[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) brings it to `0.96446`, with the same estimate at the horizon `171/100`, longer blocks and a finer clock]];
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) brings it to `0.96446`, with the same estimate at the horizon `171/100`, longer blocks and a finer clock]].
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) brings it to `2407/2500 = 0.9628`, with the high residue estimate of clause (2) of L14538 as the local count]];
 what is asked for is an exponent below `1/2`.
+[[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|L15213 (tier 0)]] uses the input from L13795. The same exponent suffices for
+any fixed `L > 0` odd terms per bit in place of 16 and any slope
+`0 < A < 7/3` in place of `9/4`, with `0 < eps < 1 - 3A/7`.
+For `L <= 1/2` the count is too large to have such an exponent.
+[[theory/spine_potential/L15214_transfer_threshold_is_sharp_from_the_axioms/_index|L15214 (tier 0) shows that for `L > 1/2` this `1/2` cannot be raised by an argument that uses only the axioms of L15213, the predecessor profile of `3x + 1` and a failing slope]].
 [[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 
@@ -3156,6 +3171,13 @@ results from conditional applications of provisional statements:
     Shmerkin critical exponents and `4/3` transition, tapered `L9960`
     `0.277809`, fixed-macro/joint-limit morphic and linear-complexity
     exclusions, and two-state substitution slopes).
+    The tapered exponent uses Schlickewei (1977).
+    [[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+    proves the separation it needs and gives $0.277801$ in
+    translated intervals.
+    [[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+    gives $0.262768$ for infinite followers by counting pairs.
+    This leaves individual starts open.
   - *Tower horn (`L527`), `log_depth_case`, KL, hubs, and `L13587`:*
     `L13725`–`L13736`, including wild-prime `W`-hop finiteness (`L13725`),
     hypertranscendence and explicit first-order ODE exclusion (`L13726`),

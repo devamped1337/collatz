@@ -56,7 +56,7 @@ depends_on:
   - L30
   - L118
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-27T08:48:49Z
 ---
 
 # theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law
@@ -68,7 +68,7 @@ updated: 2026-12-10T20:15:39Z
 [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/evidence/_index|evidence/]]: Exact integer, 60-digit mpmath.iv, and archived zero-float C verification
 suite for L13707 checking Clause (a) F(z) > B counterexamples and s08/rotation
 controls, the complete 4-D Pade cell certificate (1,874 vertices, 873 cells),
-exact depth-12 binary H_3(f), archived Base-3 cubic gap operator
+exact depth-12 binary H_3(f), five-block graph checks, Base-3 comparison
 (48372880 at depth 8), 32-term rational log saving > 0.056032, live
 carry-automaton replays and obstructions for 3x+d and 5x+1, and 4-map
 control counts.
@@ -215,7 +215,9 @@ whose predecessors enter $E_B$.
 
 ## Standing
 
-Proved, tier 0 (author-recorded). Zero Alpöge premises, zero Subspace
+Proved, tier 0 (author-recorded). Plasma AI supplies the proof and finite
+checks. The shell bound in (b) holds on its own. Its density consequence
+uses (a) under the hypotheses below. Zero Alpöge premises, zero Subspace
 Theorem, zero Vandehey imports (`L13548`/`L13549` and `s14.4–14.8` are **not**
 used; only the Vandehey-free author-recorded sections `s02`, `s04`, `s08`, and
 `s14` Sections 14.1–14.3 equations (74)–(76) and (83) under
@@ -238,10 +240,16 @@ invoked in Clause (a)).
 
 ## How to verify
 
-Read [the proof page](_proof.md), then run the verification suite from the
-repository root (runs all pure-Python and archived C certificates live in
-$\approx 6\text{s}$; pass `--quick` for a $< 1.5\text{s}$ depth-6 Base-3
-smoke run):
+For (b), check how the cut in (A) bounds the two degrees in (G1) on
+[the proof page](_proof.md). In (G2) the two differences are from the
+first of three starts with a common final word. The two fixed interior
+words are summed with their product weights after (G3). Both tilt
+inequalities, through $h$ and through $h+t$, enter the count.
+
+Run the verification suite from the repository root with a C compiler.
+The full run recomputes the depth-eight comparison. The `--quick` run
+checks depth six and uses the recorded depth-eight rate for the scalar
+calculation.
 
 ```sh
 uv run --no-sync python -O \

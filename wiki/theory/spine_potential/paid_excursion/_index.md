@@ -4,7 +4,7 @@ desc: "Original-source coefficient prices, positive primitive rank, exact carry 
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/spine_potential/paid_excursion
@@ -234,6 +234,14 @@ the clock implies the clock-free price L9002 when the clock
 exponent is below 20/19 explicitly, or at most 10/9 with
 ineffective constants. So L8989, L8995 and L8996 each imply
 L9002, and so does L9005. None of these prices is proved.
+
+[[theory/spine_potential/paid_excursion/L15210_live_price_gives_excursion_under_carry_exponent/_index|L15210_live_price_gives_excursion_under_carry_exponent/]]: A coefficient price at live times, with exponent A, bounds whole
+orbits by a power of the start when the carry on distinct segments
+is at most K Y^delta, Y the largest value, and (A+1) delta < 1. The
+range is sharp among walks with prescribed 3x+1 steps. For 3x+1,
+delta = 1/9, so L9002 with A < 8 gives an excursion bound without
+the count of distinct states; for 5x+1, A < 23/2. No price is
+proved, and L15001 already covers every A for 3x+1.
 
 [[theory/spine_potential/paid_excursion/L8983_literal_source_carry_calculus/_index|L8983_literal_source_carry_calculus/]]: Exact literal carry admission, one- and four-step source defects, and a nonbranching carry decoder.
 

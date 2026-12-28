@@ -2,7 +2,7 @@
 name: theory/models_computation/relational_induction
 desc: "Guarded unequal-clock co-orbit clauses, exact inverse-word obstructions, and positive refilling families for ordinary size induction."
 created: 2026-10-27T17:33:05Z
-updated: 2026-12-13T02:23:55Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/models_computation/relational_induction
@@ -16,6 +16,15 @@ sufficiently large interval from M to 2^110 M^(log_2 3).
 [[theory/models_computation/relational_induction/L13818_sharp_descent_from_the_odd_count/_index|L13818_sharp_descent_from_the_odd_count/]]: Fewer than five eighths odd departures force the
 endpoint to at most ten elevenths of the starting
 odd integer above one. Both constants are sharp.
+
+[[theory/models_computation/relational_induction/L15211_fixed_point_anchor_barrier/_index|L15211_fixed_point_anchor_barrier/]]: Four checkable hypotheses at the fixed point of an expanding branch
+and an integer coordinate a at the base q make every inverse word
+legal at the anchor non-contracting. Then, if n>=a starts with j
+steps of that branch, no smaller integer reaches T^j(n) within
+s*j+ord_q(n-a) divisions, and every finite catalogue of fixed word
+pairs misses a residue class. For 3x+1 this holds at a=0,1,3. It
+holds as well for 3x-1 and 5x+1 and gives nothing toward L526, L527
+or L528.
 
 [[theory/models_computation/relational_induction/L8230_bounded_word_cover_obstruction/_index|L8230_bounded_word_cover_obstruction/]]: An integer all-odd prefix excludes smaller ancestors with bounded odd inverse work and arbitrarily many doublings; hence no finite fixed-word catalogue covers size induction.
 

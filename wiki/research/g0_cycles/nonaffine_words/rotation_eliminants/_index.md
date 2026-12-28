@@ -4,7 +4,7 @@ desc: "Full-conductor rotation transfers, complementary eliminants and a balance
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/rotation_eliminants
@@ -31,6 +31,7 @@ integer target of lower original rank is supplied.
 without changing its modulus. [[theory/g0_cycles/L11672_christoffel_block_complexity/_index|Its conditional complexity bound]]
 forces a singleton block multiplicity in every eligible presentation.
 It does not produce a useful presentation of the source.
+[[theory/g0_cycles/L14605_unconditional_two_block_singleton/_index|L14605]] holds the bound with no hypothesis.
 
 [[theory/g0_cycles/L11673_complementary_interval_exclusion/_index|Complementary interval elimination]] retains the interval
 position and conditionally excludes one three-block family. The
@@ -43,7 +44,9 @@ retains the wrapper and both actual half factors. Its ordinary Euclidean
 size bound fails, while orientation reversal at each step gives
 [[theory/g0_cycles/L11674_balanced_twisted_family_exclusion/_index|a nonzero balanced numerator and a conditional two-type family exclusion]].
 The logarithmic lower bound remains an explicit input whose proof is
-not reconstructed here. All results remain author-recorded tier 0.
+not reconstructed here. [[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] supplies that bound and the floors
+from claims on file, so the three-block family of L11673 and this
+two-type family are excluded outright. All results remain author-recorded tier 0.
 
 **GAP8.** For arbitrary ordered antiperiod loops, ordinary admission is
 still H|C(U)+C(V) together with the complete E cancellation. No bounded

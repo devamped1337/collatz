@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-12-09T06:13:11Z
+updated: 2026-12-26T08:26:46Z
 ---
 
 # Proposition 4.4: small-parameter cover and printed quantifier
@@ -77,10 +77,14 @@ same space. The norm factors in Lemma 4.3's (4.7) are necessary: display
 This page uses (4.7), not that abbreviated display as a stronger inequality.
 Lemma 4.3's externally cited proof has not been re-derived here.
 
-This interval count does not justify the final numerical simplification
-in the proof of Theorem 2.2. Its
-[[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|separate global union bound and count gap]]
-keep that issue distinct from the conditional interval cover.
+The final simplification in the proof of
+[[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|Theorem 2.2]]
+does not follow from this interval argument. A separate
+[[../wiki/theory/models_computation/L15446_projective_determinant_cover/small|author-recorded partition in L15446]]
+proves a union bound of $(17n)^{nd}$ for the interval here and
+the printed global count for the union in Theorem 2.2. It uses
+no external class lemma. Neither union assertion puts all the
+points at one $Q$ in a single proper space.
 
 ## Rational witness against the printed single-space quantifier
 

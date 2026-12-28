@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-12-23T03:18:23Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # theory/g2_divergence/div
@@ -85,6 +85,24 @@ stay in [x,8x/3), the square of x exceeds 3^n through
 n=136. At any length a failure must still span more than
 a factor of two after any five sites are trimmed from
 the ends. This leaves the general square bound open.
+
+[[theory/g2_divergence/div/L14623_rare_gains_from_small_upward_variation/_index|L14623_rare_gains_from_small_upward_variation/]]: On a fixed positive escape, the dates with a large gain within
+one log height are at most a fixed count plus a multiple of the
+upward clipping loss. Sublinear upward variation therefore gives
+rare gains and the mean-drift condition, so L14341, L14070 and
+L14346 apply in the regime of L14074.
+
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637_lifetime_window_counts_of_both_exit_types/]]: On an orbit with distinct values the excursions out of
+[2^j,2^(j+1)), down and up together, number fewer than
+17.43*2^(hj), h=0.94995.... The count is at most 2^j/j^3 from
+j=642 and 2^j/j^4 from j=862, for any subfamily. Even the sum
+of the gaps of all down-windows obeys these bounds.
+
+[[theory/g2_divergence/div/L15315_polynomial_tests_at_separated_sites/_index|L15315_polynomial_tests_at_separated_sites/]]: Bound divisibility at fixed primes for polynomials in several
+states of one path. A local count also controls exact relations
+at separated dates. On nearly flat blocks the coefficient
+threshold matches a counting construction in a specified range.
+Neither bound excludes escape.
 
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169_index_fixed_record_identity/]]: L169 (index-fixed record identity): for the odd-step map with
 q = p an odd prime (3x+1, 3n-1: p = 3; 5x+1: p = 5), the record

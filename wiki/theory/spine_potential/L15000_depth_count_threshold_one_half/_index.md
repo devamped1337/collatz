@@ -7,7 +7,7 @@ desc: |
   L527. L13529 asks for 21/64 there. The gain comes from the explicit
   first-visit count of L13795. No uniform predecessor count with a
   logarithmic clock gives more by this argument. The exponent proved at
-  the half floor is 0.96446, so L527 stays open.
+  the half floor is 0.9628 (L14646), so L527 stays open.
 tags: []
 sources: []
 id: L15000
@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L13523, L13529, L13795]
 created: 2026-12-24T08:49:58Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # theory/spine_potential/L15000_depth_count_threshold_one_half
@@ -157,19 +157,19 @@ that are not covered by it.
 ## What it does not give
 
 - **L527 is not proved.** The best bound on file at the half floor with
-  no hypothesis is $d_{1/2}\le48223/50000=0.96446$. It comes from
-  [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0)]],
+  no unproved hypothesis is $d_{1/2}\le2407/2500=0.9628$. It comes from
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0)]],
   which bounds the number $N(h)$ of odd starts of $h$ bits whose first
   $16h$ odd terms stay at or above $2^{\lfloor h/2\rfloor}$, with a
   constant that is not effective; and $D_{1/2}(h)\le N(h)$. The claim
-  asks for less than $0.5$. The distance is $0.46446$; for the threshold
-  $21/64$ it is $0.636335$.
+  asks for less than $0.5$. The distance is $0.4628$; for the threshold
+  $21/64$ it is $0.634675$.
 - **Smaller exponents on file are conditional, and not small enough.**
   [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708, clause (b) (tier 0), has $d_{1/2}\le0.958747$ under a local head bound that is not proved]],
   still $0.458747$ above the threshold.
   [[research/g1_tower/mixed_mass_past_bit_length/_index|An unproved estimate at the horizon 3 would give $N(h)$ the exponent $0.94685...$]].
-- **The saving is short by a factor of about 14.** L13537 saves
-  $0.03554$ of the trivial exponent 1, and $0.5$ is asked for. At a
+- **The saving is short by a factor of about 13.** L14646 saves
+  $0.0372$ of the trivial exponent 1, and $0.5$ is asked for. At a
   general floor, L13529(c) proves $d_\tau\le1-I\tau$ with
   $I=0.0290494...$, against $1-\tau$.
 - **No new bound for $D_\tau$.** The claim moves the target and gives
@@ -182,6 +182,9 @@ that are not covered by it.
   and L527.
 - **Clause (c) is about inputs of the form $P$ only.** It does not say
   that $d_\tau\ge1-\tau$ is the best consequence of a failing slope.
+  [[theory/spine_potential/L15214_transfer_threshold_is_sharp_from_the_axioms/_index|L15214 (tier 0) has another map on which the hypotheses of clause (a) of L15213 hold, with the same predecessor profile $1-\lambda$ and every slope failing, and on which $d_\tau=1-\tau$ at the parameters used here]].
+  So those hypotheses alone give no more than $1-\tau$. For $3x+1$
+  itself the question is open.
 
 ## What was on file and what is new
 
@@ -226,10 +229,10 @@ stand as independent confirmations.
 **Dependency roles.**
 
 - [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795 supplies $P(1,1)$]]:
-  the first sentence of its statement, at $e=0$, with the bound on
-  Syracuse steps. The prescribed classes, the bound on ordinary steps
-  and the count for the target 1 are not used. It enters clause (b)
-  only. Tier 0.
+  the count in its statement for a general target, at $e=0$, with the
+  bound on Syracuse steps. The prescribed classes, the bound on ordinary
+  steps and the count for the target 1 are not used. It enters clause
+  (b) only. Tier 0.
 - [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523, clause (a), passes from an admissible slope at most $7/3$ to L527]].
   It enters the last sentence of clause (b) only, by its statement.
   Tier 0, with a Lean check of that clause outside the corpus's Lean
@@ -264,7 +267,10 @@ that are not known to fail.
 - Towards
   [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: prove
   $d_\tau<1-\tau$ at one $\tau$, for instance $d_{1/2}<1/2$. The claim
-  concludes L527 from it and does not use L527.
+  concludes L527 from it and does not use L527. The count may be taken
+  at a longer horizon than 16:
+  [[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|L15213 (tier 0) has the same threshold for every horizon $L>0$ and every core slope $A$ and margin $\varepsilon$ with $A/(1-\varepsilon)<7/3$]].
+  For $L\le\tau$ the bound asked for is false.
 - An independent review of L13795 would remove the main uncertainty.
 - L13795 may also serve in place of L13522 in section 2 of the proof of
   [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523]],
@@ -280,3 +286,5 @@ that are not known to fail.
 - By clause (c), a better predecessor count of the form $P$ cannot
   raise the threshold above $1-\tau$. Whether starts taken from many
   failing lists can is not settled here.
+  [[theory/spine_potential/L15214_transfer_threshold_is_sharp_from_the_axioms/_index|L15214 (tier 0) shows that no argument from the axioms of L15213, the predecessor profile $1-\lambda$ and failing slopes alone can]],
+  so one that does must use more of the arithmetic of $3x+1$.

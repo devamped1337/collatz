@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T04:58:45Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/spine_potential/pointwise_slack/segments
@@ -75,9 +75,12 @@ satisfies the individual floor, and its repetitions have unbounded
 excess over U before B0. Therefore k0<=41 is impossible. The
 seven-edge floor cycle through bank one in
 [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
-(tier 0) makes every k0<=99 impossible in the same way. The clocks of
-both repetitions are bounded, so neither refutes the target, and
-neither refutes the existential large-cutoff U.
+(tier 0) makes every k0<=99 impossible in the same way, and the
+sixteen-edge floor cycle through bank one in
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(tier 0) makes every k0<=116 impossible. The clocks of
+all three repetitions are bounded, so none refutes the target, and
+none refutes the existential large-cutoff U.
 
 Finite greedy searches with bounded D ranges do not decide the
 existential statement. A positive finite excess does not refute an

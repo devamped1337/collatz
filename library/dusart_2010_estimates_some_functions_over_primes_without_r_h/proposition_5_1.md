@@ -5,7 +5,7 @@ desc: |
   Dusart's one-sided bound for the Chebyshev function theta, valid for every
   positive x.
 created: 2026-10-08T16:09:39Z
-updated: 2026-11-30T02:57:01Z
+updated: 2026-12-26T09:51:43Z
 ---
 
 ***
@@ -51,3 +51,10 @@ Table 6.3 (p. 15) at $b=28$.
   consumes the proposition as stated, in the weaker form
   $\vartheta(y)<1.000081y$ for $y>0$, to bound
   $\operatorname{lcm}(1,\ldots,h)$ for $h\ge2^{18}$.
+- [[../wiki/theory/g0_cycles/L15499_fixed_distance_bounds_for_odd_spread/height|L15499]]
+  uses the same bound on $\vartheta$ for $h\ge8\,000\,000$
+  to obtain $\ln(\operatorname{lcm}(1,\ldots,h))<1.00049h$.
+- [[../wiki/theory/g0_cycles/L15504_adaptive_slices_for_odd_spread/height|L15504]]
+  sums the stated bound on $\vartheta$ over prime powers
+  to bound $\ln(\operatorname{lcm}(1,\ldots,h))$ for
+  $h\ge64\,000\,000$.

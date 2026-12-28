@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Automatic orders: product obstruction and finite well-foundedness tests
@@ -254,6 +254,11 @@ padding-stable descent/inductivity certificate class. It is background
 context, not a premise used here or a prohibition on arbitrary state
 counts. Reversing or determinizing an automaton does not preserve such
 a small-state bound. Its census was not rerun for this exploration.
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0) excludes the certificate class for every number of states, as
+does part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0).
 
 The finite-product route is closed by L5450. Reopening it requires
 leaving global finite unions of rectangles or changing the certificate

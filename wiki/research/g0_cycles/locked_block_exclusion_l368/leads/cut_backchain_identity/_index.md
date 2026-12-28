@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:51:48Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/leads/cut_backchain_identity
@@ -89,7 +89,9 @@ G2''s dwell instruments sharing one certified chain infrastructure.
   and run vocabulary the dwell chain is stated in]] counts position-tracked
   D-block words against the H(D) < 1 entropy gate — the spray residual, the
   sole remainder of the run-mass decomposition, which L325 records as an
-  alternative route, the reciprocal-sum floor being supplied by L683. Neither
+  alternative route, the reciprocal-sum floor being supplied by L683.
+  [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+  (tier 0) bounds the count in that residual without corridor words. Neither
   door cites the other; both are the same
   single-block engine asked to survive a second binade.
 

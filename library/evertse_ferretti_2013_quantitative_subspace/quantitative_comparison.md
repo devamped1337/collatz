@@ -5,7 +5,7 @@ desc: "A comparison of the selected 2002 preprint and 2013 journal bounds, prese
 tags: []
 sources: []
 created: 2026-10-27T17:40:07Z
-updated: 2026-12-09T06:13:11Z
+updated: 2026-12-26T08:26:46Z
 ---
 
 # Quantitative Subspace Theorems: parameters and reading route
@@ -74,7 +74,7 @@ The symbol $s$ denotes the number of places in the finite set $S$.
 | [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_20_1\|ES Theorem 20.1]], pp 90–91 | $0<\delta\le1$; $H_2(x)>\max\{H,n^{2n/\delta}\}$ | $2^{3(n+8)^2}\delta^{-n-4}\log(4rD)\log\log(4rD)$ | A union covers the fixed simultaneous system |
 | [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_3_1\|ES Theorem 3.1]], pp 10–11 | $0<\delta<1$; $H_2(x)>\max\{n^{4n/\delta},H\}$ | $(3n)^{2ns}2^{3(n+9)^2}\delta^{-ns-n-4}\log(4D)\log\log(4D)$ | A union covers the product inequality |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_2_1\|EF Theorem 2.1]], p 520 | $0<\delta\le1$; $Q\ge C_0=\max\{H_{\mathcal L}^{1/R},n^{1/\delta}\}$ | $10^6 2^{2n}n^{10}\delta^{-3}\log(3\delta^{-1}R)\log(\delta^{-1}\log(3R))$ | One member of a fixed list contains all small algebraic points at each $Q$ |
-| [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2\|EF Theorem 2.2]], p 521 | $1\le Q<C_0$; points in $K^n$ only | Printed: $\delta^{-1}((90n)^{nd_K}+3\log\log(3H_{\mathcal L}^{1/R}))$ | Single-space quantifier contradicted; union with this same count unresolved |
+| [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2\|EF Theorem 2.2]], p 521 | $1\le Q<C_0$ for points in $K^n$ only | $\delta^{-1}((90n)^{nd_K}+3\log\log(3H_{\mathcal L}^{1/R}))$ | Single-space quantifier contradicted. L15446 proves the printed count for a union. |
 | [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4\|EF Proposition 4.4]], pp 527–528 | $A\ge1$; $A\le Q<2A^{1+\delta/2}$; points in $K^n$ | $(80n)^{nd_K}$ | Same single-space defect; class argument supports a union, subject to its stated dependencies |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_3_1\|EF Theorem 3.1]], pp 523–524 | $0<\varepsilon\le1$; $H(x)\ge C_1=\max\{(H^*)^{1/(3RD)},n^{n/\varepsilon}\}$ | $10^9 2^{2n}n^{14}\varepsilon^{-3}\log(3\varepsilon^{-1}RD)\log(\varepsilon^{-1}\log(3RD))$ | A union covers the fixed simultaneous system |
 | [[evertse_ferretti_2013_quantitative_subspace/corollary_3_2\|EF Corollary 3.2]], p 524 | $0<\varepsilon\le1$; printed $H(x)\ge H_0$, numerical cutoff unresolved here | $(9n^2\varepsilon^{-1})^{ns}10^{10}2^{2n}n^{15}\varepsilon^{-3}\log(3\varepsilon^{-1}D)\log(\varepsilon^{-1}\log(3D))$ | Printed product count only; **partial coverage**, not a complete numerical premise |
@@ -85,19 +85,18 @@ individual exponents may be positive. EF requires every exponent nonpositive
 and total exactly $-n-\varepsilon$. A small total product does not specify
 one fixed admissible exponent system across a sequence of points.
 
-The small-$Q$ qualification is not an OCR repair: both the journal and the
-May 3, 2012 author preprint print the stronger quantifier. The explicit
-rational witness and the conditional interval-union argument are on the
-Proposition 4.4 page. A separate defect in the final numerical simplification
-on journal p 530 leaves a union with Theorem 2.2's printed count unresolved;
-failure of that estimate does not refute the same-count union assertion.
-The canonical Theorem 2.2 page gives a distinct author-recorded bound
-$N_++(80n)^{nd_K}N_-$, with the interval counts $N_+,N_-$ defined there,
-conditional on the stated class-cover lemma. It is not the printed bound
-or an independently accepted replacement. No published correction or defect
-in the large-$Q$ theorem is asserted. The unresolved $H_0$ in Corollary 3.2 is separate:
-the identification in the simultaneous proof does not by itself check the
-product reduction's losses.
+Both the journal and the May 3, 2012 author preprint print the stronger
+small-$Q$ quantifier. The rational witness and the conditional
+interval-union argument are on the Proposition 4.4 page. The final
+numerical simplification on journal p 530 fails. A separate
+[[../wiki/theory/models_computation/L15446_projective_determinant_cover/small|author-recorded partition in L15446]]
+proves the printed count for the union of ground-field points. The
+canonical Theorem 2.2 page also gives a distinct bound
+$N_++(80n)^{nd_K}N_-$ conditional on the stated class lemma, with
+the interval counts defined there. No published correction or defect
+in the large-$Q$ theorem is asserted. The unresolved $H_0$ in
+Corollary 3.2 is separate. The simultaneous proof does not by
+itself check the product reduction's losses.
 
 ## Interval bounds and exceptional spaces
 
@@ -118,17 +117,19 @@ is not an effective last height for solutions.
 ## When the dimension grows
 
 For fixed saving and a form count growing at most polynomially in $n$,
-the displayed ES parametric bound has logarithm of order $n^2$, whereas
-the displayed EF large-$Q$ bound has logarithm of order $n$. These are
-growth rates of the published **upper bounds**, not lower bounds for the
-number of spaces actually needed. The latter bound still does not furnish
-an $\exp(o(n))$ count. In the small-$Q$ range, the printed expression
-contains $(90n)^{nd_K}$ but is not established here as a union bound.
-The separate conditional union bound contains $(80n)^{nd_K}N_-$ and
-also supplies no subexponential dimension estimate. These expressions
-give no lower bound on the number of spaces actually needed. The product
+the displayed ES parametric bound has logarithm of order $n^2$ and
+the displayed EF large-$Q$ bound has logarithm of order $n$. The
+printed small-$Q$ expression contains $(90n)^{nd_K}$. The product
 bound adds a factor growing as a power of $n$ with exponent proportional
-to $ns$.
+to $ns$. These are growth rates of the published upper bounds.
+
+The author-recorded [[../wiki/theory/models_computation/L15423_polynomial_subspace_intervals/_index|fixed-system argument in L15423]]
+gives polynomial dependence on $n$ for the large-$Q$ list under
+its two stated hypotheses. The [[../wiki/theory/models_computation/L15446_projective_determinant_cover/_index|determinant cover in L15446]]
+gives a polynomial small-$Q$ union count at fixed field degree,
+saving, and rooted determinant height. Its examples also show that
+the dependence cannot be jointly polynomial in dimension, field
+degree, and rooted height.
 
 A proposed uniform application must specify $n,R,D,s,\delta$ or
 $\varepsilon$, the determinant and coefficient heights, and the conversion

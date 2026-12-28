@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T09:15:13Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # Phase-transition structure of the Terras horizons in L13523 and L13524
@@ -136,3 +136,5 @@ the sequence of single-window Terras refinements
 (`0.96446`) remains `0.636335` above `L13529`'s threshold
 `21/64 = 0.328125`, and `0.46446` above the threshold `1/2` of
 [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), which has a stronger predecessor count]].
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) has the exponent `0.9628`, from another local count]],
+which is `0.4628` above `1/2`.

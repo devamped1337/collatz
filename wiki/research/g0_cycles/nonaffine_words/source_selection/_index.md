@@ -4,7 +4,7 @@ desc: "Actual source windows, successor increments and literal forcing retain th
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T13:00:13Z
+updated: 2026-12-24T11:30:50Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_selection
@@ -49,7 +49,9 @@ wrappers, isolated defects, and sources without an equal half.
    all source words. Distinct factors at a sufficient length do not
    preclude other two-sided or actual-value certificates.
 4. The [[theory/g0_cycles/L11689_conditional_narrow_strip_tail/_index|explicit narrow-strip tail]] excludes Omega<1.1 at K>=2^7672 only under its displayed logarithmic
-   hypothesis. Smaller periods and wider strips remain open. This
+   hypothesis. By [[theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index|L14642]], every nontrivial cycle has
+   Omega > log2(12/5) > 5/4, so no nontrivial cycle of any period meets
+   this strip hypothesis. Wider strips remain open. This
    conditional result is optional to the argument; it supplies no
    unqualified complement below discrepancy 1.94.
 5. The [[research/g0_cycles/nonaffine_words/source_selection/successors|all-clock successor consumer]] uses B_i+B_j+sigma C_k with coefficient norm at most five. It retains

@@ -6,8 +6,8 @@ desc: |
   limsup (log x_t)/t < log(3/2), the first improvement on the exponent
   of the trivial (3/2)^t ceiling. Its explicit form asks for one
   delta' > 0 for all orbits, and a uniform form asks for
-  E_t(n) >= c t - C (1 + b(n)) at every time. Known: a floor of about
-  (log2 t)^2/400 for the even steps, from L13534. Open; map: T.
+  E_t(n) >= c t - C (1 + b(n)) at every time. For fixed n, L16071
+  gives liminf E_t(n)/(log2 t)^2 >= 1/(16 log2 6). L984 stays open.
 tags: []
 sources: []
 id: L984
@@ -20,7 +20,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -99,12 +99,17 @@ implication from this claim to the uniform form is proved.
 
 ## Known partial results
 
+- [[theory/g2_divergence/L16071_even_steps_in_clusters/_index|L16071]]
+  gives `liminf E_t(n)/(log2 t)^2 >= 1/(16 log2 6) > 1/42` for each
+  fixed start. Its local bound is `E_N(n) > (log2 N)/8` for
+  `N >= 2^100` and `log2 n <= N/7`. Its bound on the number of
+  gaps requires a further sparsity condition on each window.
 - [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0)]]
-  gives the best floor proved for the even steps:
+  gives the following bound with a different local size condition.
   `E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400` with
   `U = max(2^1000, 100 (2 + b(n)))`, for every start and every time.
   It comes from a local floor, more than `(log2 N)/100` even steps
-  among `N >= 2^1000` steps from a start of at most `N/5` bits, added
+  among `N >= 2^1000` steps when `5 (1 + b(n)) <= N`, added
   over the intervals `[s, 4s)` of the orbit. It is elementary and
   effective, and it uses positivity and integrality together. It says
   nothing below `2^1000` steps, and its method cannot give a power of
@@ -121,7 +126,10 @@ implication from this claim to the uniform form is proved.
   the even-step count of every positive orbit satisfies
   `E_t / log t -> infinity`, with no rate, and no fixed number of
   consecutive runs spans a late window of ratio above `log_2 3`.
-  [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0) gives `E_t >= A ln t - C_A (1 + ln(n + 2))` for every A, with one constant for every seed and no effective value]].
+  [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0)]]
+  gives `E_t >= A ln t - C_A (1 + ln(n + 2))` for every `A > 0`,
+  with one constant for every seed. Its game argument gives no
+  effective value. L16071 gives one directly for orbits.
 - [[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823]] and
   [[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]]
   exclude every parity word in which, for some fixed number of consecutive
@@ -179,5 +187,5 @@ other card.
       on the research page, or another explicit density-one word with
       no periodic structure in its run lengths; no method on file
       reaches it.
-- [ ] Any floor `E_t >= t^c` with `c > 0` on every positive orbit. The
-      best floor proved is about `(log2 t)^2/400`, from L13534.
+- [ ] Any floor `E_t >= t^c` with `c > 0` on every positive orbit.
+      The lower bound of L16071 is still of order `(log2 t)^2`.

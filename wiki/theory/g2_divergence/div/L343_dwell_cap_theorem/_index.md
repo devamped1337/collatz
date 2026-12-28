@@ -73,7 +73,7 @@ depends_on:
   - L330
   - L335
 created: 2026-07-24T11:39:02Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem
@@ -120,6 +120,8 @@ face's floor program reduces to the single spray question -- log-weighted
 entry-count convergence, carried live as the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 door on [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]].
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) answers the count: R_j <= 2^j/j^3 for every j >= 642.
 Clause (d) records the negative that motivated the positive: the carry-automaton
 route to a spectral dwell exponent is structurally sign-blind (it certifies the
 same bound for the 3n-1 twin, whose hover band contains the infinite-dwell cycle
@@ -179,7 +181,7 @@ ceiling, and no consumer needs the sharpening.
 
 **What this claim does NOT assert.** The DIV face is not closed:
 the spray residual (S) -- entry counts, dwell-1 runs invisible to
-word pinning -- survives untouched, and (c) states the exact
+word pinning -- is not bounded by this claim, and (c) states the exact
 reduction to it. kill(DIV) remains sufficient-only for the face,
 and DIV is half of G2'. The mechanism kill (d) is scoped to
 fixed-width carry strips coupled to j-uniform rotation lanes with
@@ -257,7 +259,8 @@ clause.
    fresh-context passes whose reports are not retained (L533, L534,
    L547, the corset chain), or are
    refuted (L416, L417) with no burden left to carry.
-2. Attack the spray residual where it lives: the
+2. The count that clause (c) asks for holds by L14637. Take up the
+   contraction question for chained runs on the
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    door on L325, consuming clause (c)'s reduction -- without assuming a
    cross-run suffix-composition shortcut (obstructed per the recorded scope

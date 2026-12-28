@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
@@ -72,8 +72,11 @@ consumes ST only as a named hypothesis on the crossing class.
 **Second import item, same pass.** L538 clause (ii)
 states no exit-type or gap quantifier -- a one-line quantifier to
 import, load-bearing for any up-exit use below the
-exact-certificate end (the lead's finding). The import that files
-ST's statement settles it in the same pass.
+exact-certificate end (the lead's finding). The count itself needs no
+quantifier:
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) gives 2^j/j^4 for all windows of both exit types and all gaps
+for every j >= 862.
 
 **The fallback's financing is open.** The ST-free route charges
 2 L*(j) - 1 per run
@@ -93,7 +96,7 @@ Theta_eps(j) and g*(j) rides L343(a) plus definitions. The
 three-way split delivered on that route adds one more definitional
 charge: windows outside the ST class with c(W) <= C_j carry
 (2L*(j)-1)c(W) = O(j^2) from L343(a) and the class definition, their
-j^-4 count a named hypothesis, while the high-chain class stays
+j^-4 count a named hypothesis that L14637 supplies, while the high-chain class stays
 unfinanced. The fallback's financing is an open item on that route (the
 gap-weighted census cap, or the D3-weld expansion), not a settled
 comfort margin. Resolving this door means landing the statement

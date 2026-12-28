@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: [L3924, L9002]
 created: 2026-12-24T08:49:58Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor
@@ -171,7 +171,9 @@ implication from L9002 to
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]
 through L3924, which rests on L6000. The card of L9002 records a route
 through the stopping bridge L6001, which also rests on L6000, and the
-bounded-coefficient exclusion L9001.
+bounded-coefficient exclusion L9001. For $A<8$,
+[[theory/spine_potential/paid_excursion/L15210_live_price_gives_excursion_under_carry_exponent/_index|L15210 (tier 0) gives the implication without L6000]],
+through EXC$(\gamma)$ at the larger exponent $\gamma=9(A+1)/(8-A)$.
 
 **Other prices that reach the floor.** The companion claim
 [[theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index|L15002 (tier 0) derives L9002 from each of the open prices L8989, L8995, L8996 and L9005]].
@@ -286,7 +288,8 @@ there, far below $C_1$.
   above one, and the pieces are primitive words.
 - The card of L9002 calls L9002 sufficient for L529 and leaves its
   necessity and its strictness open. What it says of the floor and of
-  polynomial excursion bounds is taken from this claim.
+  polynomial excursion bounds is taken from this claim, except the
+  bound with exponent $9(A+1)/(8-A)$ for $A<8$, which is from L15210.
 
 So the split at a least coefficient is not new, and neither is the
 step from (ii) to (iv) with the exponent $A'+1$, nor the equivalence

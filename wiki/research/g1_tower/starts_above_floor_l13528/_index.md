@@ -7,11 +7,11 @@ desc: |
   bound that are closed (copying one orbit, and counting arrivals), and
   a barrier: a head of half the bits need not reach the same last term.
   Each result is marked as derived again or read once. No bound for the
-  count below the exponent 0.96446 is proved.
+  count below the exponent 0.9628 of L14646 is proved.
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -28,7 +28,7 @@ the page are asymptotic.
 
 ***
 
-These notes concern seven claims.
+These notes concern eight claims.
 [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) counts, with no hypothesis, the odd starts whose odd terms stay above a floor]].
 [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) ties the slope `16/7` of L13523 to the starts with a long core above half their bit length]].
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
@@ -36,6 +36,7 @@ These notes concern seven claims.
 [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers it again, to `0.96928`, with the energy of blocks of letters]].
 [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) lowers it to `0.9654`, by separating many pieces of the word at once and charging them together]].
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) lowers it to `0.96446`, with the same estimate and other parameters]].
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) lowers it to `2407/2500 = 0.9628`, with clause (2) of L14538 as the local count]].
 The cards own the statements and the proofs. This page records what is
 measured, where the count stands, which ways to bound it are closed,
 and one barrier. It proves nothing about L527.
@@ -130,13 +131,15 @@ The upper exponent of `D(h)`, that is, the upper limit of
 
 | What | Value | Kind |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.96446`; at most `0.97518` by an elementary argument | theorems |
+| Proved, with a published theorem as the only outside input | at most `0.9628`; at most `0.97518` by an elementary argument | theorems |
 | The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation, which the first row has passed |
 | Enough for every slope above `16/7` and L527 | any value below `1/2`; clause (b) of L13529 asks for one below `21/64 = 0.328125` | a threshold |
 | The least that one block of free parities can give | about `0.9499...` | the ceiling of a method |
 | The model of independent parities | no such start at large size | a heuristic |
 
 The first row is
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0)]],
+which takes its local count from clause (2) of L14538, after
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0)]],
 which gives `0.96446` with the estimate of L13533 at the horizon
 `171/100`, the moments of blocks of 8, 14 and 16 letters and a finer
@@ -158,6 +161,9 @@ cannot certify less than `1/(2 - E) = 0.95234...`, with the same E.
 [[research/g1_tower/power_saving_count_l13523/_index|The research page on the count of L13523 has that report, which is not derived there and has had no second reader]].
 The third row is clause (b) of
 [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0), which puts the predecessor count of L13795 in the place of those of L13529]].
+Clause (b) of
+[[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|L15213 (tier 0) gives L527 from the same bound on the count at any fixed horizon `L > 0` in the place of 16]];
+by its clause (c) the bound is false for `L <= 1/2`.
 The card of L13530 explains the fourth and the fifth: a count
 that charges one word of free parities is limited
 by the words on which an orbit does not descend, which are a
@@ -778,6 +784,13 @@ Lemma 1 gives `16 G_(j*-1) < 7 j*`. So the statement `W'(L)`, which is
 `W(L)` with "a core with `16 G_(j-1) <= 7 j`" in the place of "a
 core", also gives L527, and L13530 implies `W'(16)`. This repair was
 written for this page and has not been read by a second reader.
+
+**Beside L15213.** The count at the floor `2^(floor(tau h))` has a free
+horizon too:
+[[theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index|clause (b) of L15213 (tier 0) gives L527 when, for one `L > 0` and one `tau`, the starts of h bits with a core of at least `L h` terms above that floor and a score of at least `j/64` for its length j have an upper exponent below `1 - tau`]].
+That condition allows many such starts but speaks of every large h.
+`W(L)` allows none with a head y below `3 * 2^(h-2)`, takes y itself
+as the floor, and asks this for infinitely many h only.
 
 **Where it stands.** Nothing is proved toward `W(L)` or `W'(L)`, and
 the source names no first step. It needs what L13530 needs: the

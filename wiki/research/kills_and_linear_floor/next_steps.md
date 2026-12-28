@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T21:01:45Z
+updated: 2026-12-26T20:17:45Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -64,6 +64,10 @@ sections they rest on):
      `2^a 3^b` restriction, and, also under `L13757(a3)`'s per-head premise,
      even under odd clock `floor(c log_2 X)` for `c > (2 - log_2 3)^(-1)`) is
      equivalent to full Collatz.
+     The lower bound for invariant sets in
+     [[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614 (tier 0)]]
+     gives the equivalence without a clock for every class `A mod B`, from
+     `L14132` and `L13769(b1)` and without `L13707(a)`.
    - *Unweighted half-annulus density via ballot-saved UAC:*
      [[theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index|L13756 (tier 0)]]
      and `L13770(b)` prove zero-import Uniform Absolute Continuity of untimed
@@ -71,8 +75,10 @@ sections they rest on):
      `3x - 1`, `3x + 5`, all `D > 0`) and quantitative ballot-saved
      bidirectional single-AP UAC transfer at identical `(R, M, H, S)`, reducing
      the entrance-pool gate to unweighted cofinal half-annulus density
-     `|S_(k_i)|/|I_(M_(k_i))| -> 0` (which implies full Collatz via
-     `L13709(c1)`; the converse uses Tao 2019 Proposition 1.11, `L13756(c3)`).
+     `|S_(k_i)|/|I_(M_(k_i))| -> 0` (which implies full Collatz by
+     [[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133 (tier 0)]],
+     without `L13709(c1)`; the converse uses Tao 2019 Proposition 1.11,
+     `L13756(c3)`).
    - *One-edge runner-up mass and AP sink-pair gates (`P_A >> X^1.726`):*
      [[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744 (tier 0)]]
      proves cofinal `s_2(2^k, 1) = o(2^k)` on the one-edge run graph implies
@@ -763,8 +769,9 @@ bits have at least `26`, `34`, and `42` gaps.
 - **Target.** (a) Establish full Collatz
   ([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315 (tier 2)]])
   via upper relative density `1` of `B(1)` in **any** single eligible AP
-  `A mod B` (`L13757`, `L13769`, `L13770`; relative to `L13707(a)`), unweighted
-  cofinal half-annulus
+  `A mod B` (`L13757`, `L13769`, `L13770`; without `L13707(a)` by
+  [[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614 (tier 0)]]),
+  unweighted cofinal half-annulus
   density `|S_(k_i)|/|I_(M_(k_i))| -> 0` (`L13756`, `L13770(b)`), or one-edge
   runner-up mass `s_2(2^k, 1) = o(2^k)` (`L13744`); (b) establish `L529` via
   cofinal `P_A = o(X^1.726)` (`L13770(c)` / `P_sink = o(X^1.68)` /
@@ -929,7 +936,13 @@ Several narrower exploratory targets are settled on file (all tier 0):
   `> 0.30005 N`, covering `c > 0.04824224714425`, `L13506` `< 3.155816` &
   exact `M_11`, `theta_*(mu_(2/3)) = 0.628560...`, `theta_*(1/4)` in
   `(1.668270..., 1.683993...)`, cubic-log squares, `L9960` `0.31984` /
-  `0.277809`, universal 2-state slope `>= 1/(2 log_2 3)`), `L527` /
+  `0.277809` using Schlickewei (1977) for the latter, universal
+  2-state slope `>= 1/(2 log_2 3)`). For `L9960`,
+  [[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+  gives $0.277801$ with direct separation in translated intervals.
+  [[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+  gives $0.262768$ for infinite followers by counting pairs.
+  The remaining results concern `L527` /
   `log_depth_case` / ODE / de Bruijn (`L13725`–`L13731`, breaching Route
   2 Milestone 1 at `42.03%` (`46.96%` stabilizing), all-orbit ODE
   exclusion & hypertranscendence, `H1` occupation `0.588`, Ford 29 &

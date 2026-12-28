@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-20T04:42:23Z
-updated: 2026-12-20T04:42:23Z
+updated: 2026-12-26T10:10:56Z
 ---
 
 # theory/models_computation/tao_power_rate/L14129_orbit_restart_below_a_moving_height
@@ -77,6 +77,14 @@ far above it.
 
 The bits need not be the parities of $x$. The assertion allows
 a delay after $\tau$ and gives no equality at the crossing itself.
+
+Under the rational Subspace Theorem at infinity, two and three,
+[[theory/models_computation/tao_power_rate/L15378_capacity_of_a_parity_observation/_index|L15378(b)]]
+also controls the counts during the delay. Take $q=1$, $I=(0,X]$
+and a constant report on single bits. Outside one event of
+probability $O_A(r^{-A})$ for every $A>0$, $J_n(x)$ stays within
+three of $A_n$ through $\tau$ and of $A_\tau+J_{n-\tau}(x')$
+thereafter.
 
 ## What was on file and what is new
 

@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T15:49:09Z
-updated: 2026-10-28T00:48:33Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # A finite min-plus source and quotient descent certificate
@@ -50,7 +50,10 @@ instance.
 asks for matrices and a compatible finite cover. Several source/quotient
 cones per control state are permitted by the proved extension, provided
 each whole source cone has a verified target cone and each final cone has
-one uniform payment index. Existence remains open.
+one uniform payment index. Under the five manuscript inputs in
+[[theory/models_computation/tao_power_rate/L16076_weak_min_plus_tuples/_index|L16076, part 3]],
+no such paying instance exists. It would give a natural min-plus
+tuple strictly decreasing on every halted unit edge.
 
 [[theory/models_computation/L7723_missing_boundary_minplus_certificate/_index|The missing-boundary extension]]
 permits absent final paths when total natural output is proved separately.

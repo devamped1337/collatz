@@ -55,7 +55,7 @@ tier: 1
 lean: Collatz.L93.claim
 depends_on: []
 created: 2026-07-23T12:30:00Z
-updated: 2026-11-11T19:08:04Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer
@@ -116,7 +116,9 @@ is the coupling the dual contract leaves readable -- the position/value
 pricing of L329(c)'s Terras pinning, which
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343 spent by suffix
 composition to close the hover channel, leaving entry counts (the spray
-residual) as the lane's sole open residual]].
+residual) as the lane's one residual]]. That count is bounded by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0), which counts the visits of the orbit to a block and reads no word.
 
 **Conventions.** A periodic word W with v-labels V = (v_1, ..., v_P) and
 sigma = sum v_i is expanding iff a^P > 2^sigma; its 2-adic periodic point

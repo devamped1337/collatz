@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L13719, L13756, L13797, L15104]
 created: 2026-12-25T02:32:53Z
-updated: 2026-12-25T02:32:53Z
+updated: 2026-12-26T19:31:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L15105_recovering_heights_from_adjacent_mellin_rows
@@ -123,6 +123,14 @@ subsequence. At a critical height the relative phases enter.
 Equations (7) and (8) of the proof describe the transition
 under a further extraction.
 
+For the same $a_n$,
+[[theory/models_computation/tao_power_rate/L15382_ternary_rows_and_escape/_index|L15382(a,b)]]
+identifies $w_j$ as the difference of discounted reciprocal
+masses on two consecutive levels of an escaping component.
+The signed maximum of $a_n$ tends to
+$\sup(\{0\}\cup\{w_j\}_j)$. This limit is positive exactly
+when $D>0$, although each fixed coordinate tends to zero.
+
 ## What it does not give
 
 No estimate here forces small energy at a resolving cutoff.
@@ -138,6 +146,12 @@ before squaring and uses nonzero integer frequencies. It tracks
 the height cutoff and controls cancellations across many dates.
 [[theory/models_computation/tao_power_rate/L15020_separating_mass_on_cycles_and_rays/_index|L15020]]
 uses windows of undiscounted reciprocal mass and retains cycles.
+
+For the same $a_n$ and $D$,
+[[theory/models_computation/tao_power_rate/L15575_bilinear_tests_on_ternary_rows/_index|L15575(a)]]
+pairs $a_n$ with $R_{n+1}(y)/y$ clipped at a sufficiently
+large fixed height. Twice the limiting pairing equals
+$D$ plus the sum of squared discounted component masses.
 
 **The search behind "new".** On 2026-12-24 the ledger, theory,
 research and library were searched for Mellin, inverse mass,

@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528]
 created: 2026-12-01T18:08:51Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13531_two_parity_windows_half_floor
@@ -360,7 +360,9 @@ statement of clauses (a), (c) or (d), and these neighbours.
 - **Nothing about L527.** The count `N(H)` is an upper bound for the
   count of L13529. The exponent that L13529 asks for is `21/64`, and by
   L15000 one below `1/2` is enough. The distance is from `0.9739`
-  here, `0.9654` by L13533 and `0.96446` by L13537, to `1/2`.
+  here, `0.9654` by L13533, `0.96446` by L13537 and `0.9628` by
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0)]],
+  to `1/2`.
 - **Nothing at any explicit size in (c) and (d).**
 - **The second window is not a large gain.** What is new is that a
   proved count uses letters beyond the bit length at all.

@@ -1,19 +1,19 @@
 ---
 name: research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class
 desc: |
-  Open. Any impossibility proof uniform in the threshold must find
-  obligations that are neither threshold-straddling (a 16-state
-  machine satisfies the whole instrumented family; verdicts encode
-  one structural bit) nor shared-suffix fooling (empty where
-  enumerated at high thresholds). The named candidate: inductivity
-  chains — (b)-closure obligations with conditional antecedents,
-  where the N >= 5 hardness empirically lives. Carries the corrected
+  Closed door: the obligations an impossibility proof uniform in the
+  threshold needs. They are neither threshold-straddling (a
+  16-state machine satisfies the whole instrumented family; verdicts
+  encode one structural bit) nor shared-suffix fooling (empty where
+  enumerated at high thresholds). The forced orbit pairs of L15203,
+  sharing high digits at two positions, supply them, and L15204
+  excludes P1 certificates of any size. Carries the corrected
   scoping of the refuted 16-state saturation claim.
 tags: []
 sources: []
-status: open
+status: complete
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class
@@ -22,9 +22,25 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Open** — this is where a uniform-in-threshold impossibility
-proof would have to live, and no current instrument exhibits the
-required obligation class.
+**Status: complete.** The obligation class that a uniform-in-threshold
+impossibility proof needs is exhibited by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0): for all N and N0 some set of at most N(N+3)/2 forced
+verdicts at N0 is met in full by no complete automaton with at most N
+states. So no P1 certificate exists with any number of states at any
+threshold.
+
+**The obligations.** They come from a chain y_0 < y_1 < ... of integers
+prime to 3 with y_0 >= N0, built in Sections 3 and 4 of the
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_proof|proof of L15203]]
+(tier 0). Each y_l climbs to 2^j y_{l-1} for some j and has at most j
+binary digits. Write |y| for the number of binary digits of y. The orbit
+of 2^|y_i| y_{l-1} reaches y_i for i < l, and the orbit of y_l passes
+through 2^|y_l| y_{l-1}. The verdicts are NEG for the first kind of
+pair and POS for the second. If y_i and y_l lead to the same state after
+their digits, i < l, these two verdicts contradict each other, because
+the high digits of y_{l-1} follow in both. They stand above low blocks
+of different lengths, so the pairs belong to neither web below.
 
 **Both known enemy webs collapse as wall material at high
 thresholds.**
@@ -68,18 +84,19 @@ descent pairs have ARBITRARY tops; the forced-word instruments
 sample only the threshold-straddling shell. The single-step seed —
 one regular inclusion — is what any candidate must also swallow.
 
-**The candidate third class.** INDUCTIVITY CHAINS: (b)-closure
+**Inductivity chains are not needed.** These are (b)-closure
 obligations whose antecedents are themselves conditional — word
 implications acc(x, T(z)) -> acc(x, z) rather than unconditional
 verdicts. Empirically the hardness of the N >= 5 instances lives in
 these implication webs (the near-boundary instances with 100-300
 active obligations where solvers stall, models existing but hard to
-find). Concrete first move: extract and analyze the implication-web
-structure of the recorded N = 5 hard instances; a family of
-implication chains whose satisfaction forces unbounded state growth
-uniformly in the threshold would be the honest wall plank — and it
-would consume the +1 through the odd-step carry patterns of the
-obligation words, as any sound argument must (the mirrored 3n-1
-system admits certificates of the complementary kind, so
-sign-blindness is fatal — the gate of
-[[theory/models_computation/L42_cousin_kill_rig/_index|L42]]).
+find). The verdicts above are unconditional.
+
+**The sign plays no role.** By
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+pairs of the same two kinds exist for 3x-1 and 5x+1, and L15204 excludes
+certificates for these maps too, in every base 2^m. The gate of
+[[theory/models_computation/L42_cousin_kill_rig/_index|L42]] refutes
+termination proofs that survive a change of sign. An argument that
+excludes certificates proves no termination, so the gate does not
+apply to it.

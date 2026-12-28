@@ -1,8 +1,9 @@
 ---
 name: research/kills_and_linear_floor
 desc: |
-  Map of open kills L526-L529 and the even-step linear floor (reports,
-  derives nothing): targets at 1 - log_3 2; proved ceilings and dead-end
+  Map of open kills L526-L529 and the even-step linear floor, with
+  derivations for rational controls and prefix lattices. Targets at
+  1 - log_3 2, proved ceilings and dead-end
   kill-gates across norm, multi-octave, dual-lattice, Pade, Cheeger, CRT,
   Syracuse, Dirichlet, upper-relaxation, and Farkas methods; forty routes
   tried; open statements; live open doors and six post-barrier routes;
@@ -11,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-27T05:30:29Z
 ---
 
 # research/kills_and_linear_floor
@@ -33,6 +34,13 @@ with the length. Its forms, smallest first: the two-block problem
 floor, cycles. Twenty-six mechanisms, each with the statement that
 stopped it and its argument, their standing, what is open and what
 would reopen each. Reports; proves nothing about an orbit.
+
+[[research/kills_and_linear_floor/controls_by_place|controls_by_place]]: The shortcut map removes one remaining factor 3 from a denominator
+at each odd step and preserves every factor at primes from 5 on.
+Allowing positive starts with denominators that are powers of 3 preserves the
+cycle and divergence questions. For every prime p from 5 on, no
+positive rational with reduced denominator p reaches 1. The tables
+compare controls for these questions and the linear floor.
 
 [[research/kills_and_linear_floor/critical_rate_tie|critical_rate_tie]]: An integer interval gives the rate log2(9/8). Packing attains it.
 The first carry changes with the digit alphabet. Thinning ties from
@@ -73,6 +81,18 @@ determinants, Hankel/Dubickas, Matveev/Pade headroom, 57/40 transport,
 universal circuit dominance, L8138, all-moduli UAC/LP/sinks/Dirichlet,
 and ceilings), dead-end kill-gates, and stopping points. Forty routes in
 five groups, with recurring failure modes. Reports and derives nothing.
+
+[[research/kills_and_linear_floor/seed_lattice|seed_lattice]]: The rational followers of a nonempty prefix correspond up to sign to
+vectors of its plane lattice primitive in the integer plane. A vector
+off the line of the least positive integer follower bounds it from
+below. Ten cards measure lattice vectors. The same seed series appears
+at the places 2 and infinity under several names. This concordance
+records the standing of each statement. It proves no orbit exclusion.
+
+[[research/kills_and_linear_floor/single_ray_counts|single_ray_counts]]: A proposed consequence of the paper's local estimates for lead 5.
+A fixed cycle forces order K/(10^h sqrt(log K)) starts in every
+class at each of a band of odd counts. The estimate here fixes
+the cycle. L15445 gives the extended limit over moving exits.
 
 [[research/kills_and_linear_floor/targets|targets]]: The open kills L526, L527, L528 and the uniform linear floor for the
 even steps, with the implications between them on file. A floor
@@ -484,6 +504,12 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
     `8 h_(i+1) = 9 h_i + s_i` morphic, and `J = 100` block-Toeplitz
     exclusions, and universal two-state substitution
     slopes `>= 1/(2 log_2 3)`.
+    The tapered count uses Schlickewei (1977).
+    [[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+    gives $0.277801$ with its own separation proof, even at
+    its finite deadline with an odd endpoint.
+    [[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+    gives $0.264721$ at that deadline without testing the endpoint.
   - *Tower horn (`L527`), `log_depth_case`, ODE/hypertranscendence, and
     de Bruijn:*
     [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725]],

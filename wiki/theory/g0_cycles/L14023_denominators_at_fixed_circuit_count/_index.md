@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-16T20:32:28Z
-updated: 2026-12-16T20:32:28Z
+updated: 2026-12-26T05:25:02Z
 ---
 
 # theory/g0_cycles/L14023_denominators_at_fixed_circuit_count
@@ -121,5 +121,11 @@ interpolation count in the [[theory/g0_cycles/L14023_denominators_at_fixed_circu
 Run the [[theory/g0_cycles/L14023_denominators_at_fixed_circuit_count/evidence/_index|finite examples]].
 
 ## Roadmap
+
+For a different sparsity condition,
+[[theory/g0_cycles/L15356_gcd_at_fixed_residue_support/_index|L15356 bounds the common divisor]]
+when the number of nonzero coefficients after folding in the
+rotated coordinates is bounded. The comparison does not
+require an implication between the two sparsity conditions.
 
 - [ ] Control the loss when the number of circuits grows with the length.

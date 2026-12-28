@@ -1,18 +1,18 @@
 ---
 name: research/g2_divergence/exact_factorization_l393/doors/two_band_residual
 desc: |
-  Open door: close the two-band residual (corridor middle band + far band
-  at 2^j/j^{2+eps} count shape) to which clause (d) reduces kill(FD) --
-  the same bands L535's weld reduces kill(S) to (re-scoped L565 is only a
-  conditional cashing lemma). Floor is held by L683 (tier 0); closure
-  still buys kill(S) on L535 and a second route to the floor via
-  unverified clause (d). Carries obstructions O0-O4, led by Proposition-U
-  screening for fake-DIV witnesses.
+  Open door: the two-band residual (corridor middle band + far band at
+  2^j/j^{2+eps} count shape) to which clause (d) reduces kill(FD), the
+  same bands L535's weld reduces kill(S) to. L14637 proves the count
+  shape for both bands; what remains is the unproved weld L535 and
+  unverified clause (d). Floor is held by L683 (tier 0). Carries
+  obstructions O0-O4, led by Proposition-U screening for fake-DIV
+  witnesses.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/doors/two_band_residual
@@ -28,6 +28,10 @@ residual: cap the corridor middle band (I) and the far band (II) at
 the 2^j/j^{2+eps} count shape and FLOOR follows through
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) plus
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a).
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves that count shape for both bands at once, since it bounds
+all runs of level j by 2^j/j^3 for every j >= 642; what remains is the
+reduction itself, which rides L535.
 These are the same two bands to which the L535 weld reduces kill(S);
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],
 refuted as stated and re-scoped in place, records kill(S)'s closing
@@ -62,7 +66,9 @@ L393 row is tier 0, and its (a)+(b) survived only ungraded cycles).
   compliant.
 - **O1 -- a far-band supply theorem** at any exponent c < 1 (the
   band's count must be beaten below capacity by a supply argument,
-  not per-block packing). The mod-2 parity program's periodic core
+  not per-block packing). As an upper bound on lifetime counts it is
+  L14637(a), obtained from the orbit's visits to the block and not from
+  a supply argument. The mod-2 parity program's periodic core
   wants the same Maynard-template instrument in the opposite,
   easier direction (an upper bound on a digit-restricted fiber
   count, not supply), so three obligations share one analytic
@@ -80,7 +86,7 @@ L393 row is tier 0, and its (a)+(b) survived only ungraded cycles).
   (coupling the Archimedean and 2/3-adic reads inside the
   corridor, where neither alone suffices).
 
-**What would count as progress.** Any Tier-earned cap on band (I)
-or (II) at a count shape strictly below 2^j/j^2; any screening
+**What would count as progress.** A proof of L535; an independent
+review of the count in L14637 and of L980 under it; any screening
 theorem promoting O0 from a scan discipline to a closed stratum;
 any realizability theorem discharging O2 on a named chain family.

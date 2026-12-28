@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L13555]
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors
@@ -165,6 +165,9 @@ linear grid bound (`m' = 0.88 m >= 88`, `N' >= 2^999`), clearing
   [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]]
   and
   [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]].
+  [[theory/g2_divergence/L14620_rational_slope_floor_from_few_even_steps/_index|L14620]] shows that a Dirichlet grid
+  supplies that regime whenever at most `(log_2 N)/17` of the steps
+  are even.
 
 ## What was on file and what is new
 

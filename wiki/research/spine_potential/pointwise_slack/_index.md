@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T20:02:16Z
+updated: 2026-12-24T22:16:56Z
 ---
 
 # research/spine_potential/pointwise_slack
@@ -176,6 +176,8 @@ scoped results, not an exclusion of every history-sensitive argument.
    and B_(M,c,phi) is finite. Under the explicit fixed-depth premise,
    [[theory/g1_tower/pointwise_slack/L8846_profile_supplier_equivalence/_index|L8846]]
    identifies this with G_h. It is not a strictly weaker keystone.
+   [[theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index|L14618]]
+   derives the premise from Evertse's Theorem 2.
 2. **Proved consumer.** Positivity and the envelope give E_j<=B_j+c/a.
    Concavity gives H_D=o(N) when K_i tends to infinity. The floor and
    envelope give Lambda-delta log X>=(rho-delta*a)N-(1+delta)log M-delta*c,

@@ -68,7 +68,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:41:51Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L536_corridor_entrance_band_package
@@ -93,7 +93,14 @@ consumes none of this package. Together
 with the two-band partition of
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], this routes the
 program to the middle and far caps without asserting that either cap
-has been independently verified.
+has been independently verified. Read as lifetime counts on one orbit
+with distinct values, the counts of clause (v) hold for every definition
+of the band edges:
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds all windows of level \(j\) together by
+\(2^j/j^{3+\varepsilon}\), \(0<\varepsilon\le1\), for every
+\(j\ge862\). Clauses (i)--(iv) and (vi), and clause (v) read as counts of
+confined words with no orbit given, remain open.
 
 **Sign-site.** The package's priced point is
 \(x_* = L_3/(L_3-1)\). Its entropy

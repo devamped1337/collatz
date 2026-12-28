@@ -75,7 +75,7 @@ depends_on:
   - L328
   - L343
 created: 2026-07-24T17:20:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap
@@ -160,8 +160,9 @@ constant-parity twin/plus comparisons must except j = 2 BY NAME;
 (2) j = 2 is outside the counting law forever (the chain is born
 branching -- T1(v)), structurally, not as an artifact; (3) the cap
 is in-block and says nothing about the spray residual (S) -- entry
-counts remain the sole DIV residual on the twin side exactly as on
-the plus side; (4) the constant is not claimed sharp (census truth
+counts are the DIV residual that a dwell cap leaves on either side, and
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds them on the plus side only; (4) the constant is not claimed sharp (census truth
 in range: max finite twin dwell <= L*(j), saturating exactly at
 j in {4, 10} -- x = 21 in B_4, x = 1029 in B_10); (5) for j >= 4500
 the claim rides L328's leg alone, and L328's provenance grade

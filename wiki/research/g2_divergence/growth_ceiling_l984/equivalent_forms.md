@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # Statements equivalent to the linear floor, stronger than it or weaker
@@ -969,8 +969,15 @@ the hypothesis that the count does not reach.
 confirmed the identity and the three radii by a proof of its own.
 The identity was recomputed for this page on four starts, and the
 argument for the radii was checked line by line when the page was
-written. The count is for the discs in which D converges. Nothing
-here shows that D has no continuation beyond them on a given orbit.
+written. The count uses convergence discs for D.
+
+**Centered meromorphic discs.** For a nonrepeating orbit
+[[theory/g2_divergence/gf/L15484_even_times_at_oscillating_density/_index|L15484]]
+gives the same radii even allowing poles, for D and W alike.
+The even times on that card are numbered from zero, so its D has
+coefficient $3^{j+1}$ at its $t_j$. Its product of radii is
+$3^{l-u}$. This excludes the strict product inequality for both
+series and leaves other analytic domains outside the calculation.
 
 ## What this page does not give
 

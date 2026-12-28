@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T15:26:19Z
-updated: 2026-10-28T15:26:19Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8864_uniform_clock_threshold
@@ -35,7 +35,11 @@ threshold]] allows a different k for each r and does not prove this
 statement. The [[theory/g1_tower/pointwise_slack/L8865_uniform_threshold_consumers/_index|conditional
 consumers]] show that UCT implies FSS and the target exclusion, and also
 excludes every floor cycle at its joint cutoffs, uniformly over banks.
-These stronger cycle consequences remain unpaid.
+These stronger cycle consequences remain unpaid. By
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(tier 0, unreviewed), with h and k_star existential they amount to the
+open statement that some cutoff admits no floor cycle, and an explicit
+sixteen-edge floor cycle allows UCT only with h>=117 or k_star>=132.
 
 **How to verify.** Read the exact quantifiers, the conditional consumers,
 and the [[research/spine_potential/pointwise_slack/thresholds|threshold and

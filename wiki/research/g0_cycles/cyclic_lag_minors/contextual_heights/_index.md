@@ -4,7 +4,7 @@ desc: "Paid cyclic contexts, source-conditioned closed macro heights and the rem
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T22:06:04Z
+updated: 2026-12-25T23:13:28Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/contextual_heights
@@ -43,6 +43,8 @@ closed-source selection implication remains open.
    mechanism beyond positive forms and distinct phase differences.
 3. [[theory/g0_cycles/L2986_fixed_boundary_cycle_exclusion/_index|L2986 excludes each fixed rotation-boundary class above an effective conditional threshold]], also using a nearest unit when totals are not coprime.
    This does not cover arbitrary growing boundary count.
+   For coprime totals, [[theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index|L14640]] excludes d<=13, d<=14 and d<=20 from
+   K>=2^16, 2^18 and 2^19 without the minimum premise.
 4. [[theory/g0_cycles/L2984_cyclic_gap_graph_phase_anchor/_index|L2984 classifies equal-total block sources with integral gaps and an absolute phase anchor]].
    A gap-two rational circuit demonstrates why the anchor cannot be dropped.
 5. [[theory/g0_cycles/L2985_positive_terminal_tail_defect/_index|L2985 gives a strict nonzero terminal defect for an actual positive-tail path]].
@@ -50,6 +52,7 @@ closed-source selection implication remains open.
    show both its finite success and the unresolved zero-tail case.
 6. [[theory/g0_cycles/L2982_three_run_contracting_core_exclusion/_index|L2982 bounds the minimum run-start height and excludes the variable-core class with at most three remaining runs]], under the explicit minimum premise.
    Its finite remainder verifies every ordinary integer through 76006.
+   [[theory/g0_cycles/L14604_unconditional_three_run_core_exclusion/_index|L14604]] removes the minimum premise.
 7. **[GAP]** Supply for every remaining ordinary closed source either a
    context decomposition whose fully charged macro inequality is impossible,
    another paid strict nonzero form, or a smaller nontrivial ordinary target.

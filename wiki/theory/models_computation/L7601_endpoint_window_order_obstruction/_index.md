@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: [L7600]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:10:52Z
+updated: 2026-12-26T07:43:21Z
 ---
 
 # Endpoint-window comparisons cannot be Collatz descent orders
@@ -65,6 +65,10 @@ replace the argument for arbitrary \(c,D\).
 
 ## Roadmap
 
-The stated class obstruction is closed at author standing. Extending the
-allowed data by an arbitrary middle-run automaton is an open problem here;
-the proof does not erase arithmetic constraints on that run.
+The stated class obstruction is closed at author standing. The proof does
+not extend to data that include an arbitrary middle-run automaton, since it
+does not erase arithmetic constraints on that run. That case is excluded by
+another argument. Such a comparison is synchronous and regular in numeric
+alignment. Well-foundedness implies irreflexivity. Hence
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+excludes a transitive well-founded comparison of this kind containing every edge.

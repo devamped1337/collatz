@@ -4,7 +4,7 @@ desc: "Weighted reanchoring retains the actual paired-half admission as an integ
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/rotation_eliminants/twisted_source
@@ -82,5 +82,6 @@ bound cannot be obtained from its structured floor coefficients.
 
 The [[theory/g0_cycles/L11674_balanced_twisted_family_exclusion/_index|balanced Euclidean elimination]]
 supplies a nonzero small numerator for this exact coding under its stated
-ordinary-source inputs. Arbitrary loop orders and sources without an
+ordinary-source inputs. [[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] supplies those inputs from claims on
+file. Arbitrary loop orders and sources without an
 actual half have no supplied reduction to this coding.

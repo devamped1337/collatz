@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L13884, L13886]
 created: 2026-12-17T09:40:37Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-26T10:13:31Z
 ---
 
 # theory/g2_divergence/L14043_relative_descent_on_translated_intervals
@@ -129,3 +129,12 @@ and numerical inputs of
 [[theory/g2_divergence/L13886_descent_with_adaptive_corrections/_index|L13886]].
 Compare the several affine inputs and finite edits of
 [[theory/g2_divergence/L13884_joint_images_of_affine_inputs/_index|L13884]].
+
+For uncorrected paths,
+[[theory/models_computation/tao_power_rate/L15379_count_errors_with_an_explicit_deadline/_index|L15379(a)]]
+gives an explicit deadline with an additive allowance.
+Let $T_q$ halve evens and send odds to
+$(3x+q)/2$ for any odd integer $q$. For
+$\max(1,|q|/7)\le m\le V$ some $0\le t\le\lceil256\log V\rceil$
+satisfies $|T_q^t x|\le |x|m/V+512|q|/3$ outside a fraction
+at most $2^{400}(3^{v_3(|q|)}/m)^{6/125}$ of $I$.

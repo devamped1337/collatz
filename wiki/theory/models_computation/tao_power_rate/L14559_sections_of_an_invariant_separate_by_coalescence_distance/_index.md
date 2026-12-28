@@ -51,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L13901, L14311, L14558]
 created: 2026-12-24T07:08:48Z
-updated: 2026-12-24T10:15:17Z
+updated: 2026-12-24T13:01:50Z
 ---
 
 # theory/models_computation/tao_power_rate/L14559_sections_of_an_invariant_separate_by_coalescence_distance
@@ -170,7 +170,9 @@ $o(1)$ and does not determine the component densities needed to
 evaluate $\kappa(f)$. For the stronger conclusion on
 linear independence of sections see [[theory/models_computation/tao_power_rate/L14562_independence_of_affine_sections/_index|L14562]]. Clauses (b) to (e)
 assume the Subspace Theorem, and every clause rests on claims at
-tier 0.
+tier 0. Without that theorem
+[[theory/models_computation/tao_power_rate/L14672_sections_of_low_level_are_distinct/_index|L14672 (tier 0)]]
+proves the first assertion of (c) for the 40 labels with $j\le3$.
 The statement is for the map $3x+1$ on the positive integers. The
 map $3x-1$ has three known cycles, so nonconstant invariants
 exist there. The integer density arguments here concern the

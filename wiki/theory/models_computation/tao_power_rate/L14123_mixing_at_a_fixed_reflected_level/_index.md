@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13756, L13786, L13793, L13794, L14102, L14121]
 created: 2026-12-19T16:22:20Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-27T03:30:54Z
 ---
 
 # theory/models_computation/tao_power_rate/L14123_mixing_at_a_fixed_reflected_level
@@ -72,6 +72,13 @@ and the ternary weights $R_u$ of [[theory/models_computation/tao_power_rate/L137
 Thus $R_u(A)$ is $3^u$ times the probability of residue
 $A\bmod 3^u$, using just the first $u$ terms in that
 residue. The model uses the two marginal laws.
+
+For the relation with positive slope,
+[[theory/models_computation/tao_power_rate/L15792_positive_first_integers_on_inverse_paths/_index|L15792(b)]]
+uses the same marginal densities with the real argument
+negated. For a sign with positive limiting weight and
+$\sqrt n=o(s)$, $s=o(n)$, it averages the prediction
+error over prefixes of length $n-s$ with that sign.
 
 ## The comparison
 

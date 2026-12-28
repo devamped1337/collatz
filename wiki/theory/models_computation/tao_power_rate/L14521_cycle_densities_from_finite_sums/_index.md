@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L13778, L13784, L14132, L14169]
 created: 2026-12-24T03:24:56Z
-updated: 2026-12-24T03:24:56Z
+updated: 2026-12-26T10:17:02Z
 ---
 
 # theory/models_computation/tao_power_rate/L14521_cycle_densities_from_finite_sums
@@ -142,3 +142,12 @@ same reversed gaps as
 [[theory/g2_divergence/L14511_inverse_moments_after_terminal_deletion/_index|L14511]].
 The weight here uses their difference. The moment estimates
 after deletion are not needed.
+
+For the same representative the product through $n$ odd
+departures is $2^ha/(2^ha-P(e))$. The test here requires
+this product to exceed $n+1$. With $h\le8n$,
+[[theory/models_computation/tao_power_rate/L15383_sharp_crossings_at_cycle_sites/_index|L15383(c)]]
+allows a tent of width $2\lfloor\sqrt n\rfloor$ in the rounded
+binary logarithm of the product. At zero shift the limiting
+total on $C$ is again $\kappa d_C$. Its shares at odd sites
+$y$ are proportional to $\ln(1+1/(3y))$.

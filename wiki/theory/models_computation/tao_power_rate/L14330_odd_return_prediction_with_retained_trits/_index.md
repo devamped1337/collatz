@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13810]
 created: 2026-12-23T00:39:28Z
-updated: 2026-12-23T01:03:31Z
+updated: 2026-12-27T03:30:54Z
 ---
 
 # theory/models_computation/tao_power_rate/L14330_odd_return_prediction_with_retained_trits
@@ -144,6 +144,10 @@ The proof of L13810 compares successive grids by duration and
 site. Here the duration also recovers the original residue.
 Subtracting a point mass at a comparison pair for each residue
 allows tests that depend on all the retained digits.
+For a fixed unit class,
+[[theory/models_computation/tao_power_rate/L15793_negative_gap_and_the_first_integer/_index|L15793(a)]]
+stops at the first integer, allowing an even site,
+and retains the centered time to reach it.
 [[theory/models_computation/tao_power_rate/L13859_forgetting_on_a_rational_grid/_index|L13859]]
 and [[theory/models_computation/tao_power_rate/L13860_simultaneous_forgetting_on_a_rational_grid/_index|L13860]]
 compare consecutive intervals of grid indices.

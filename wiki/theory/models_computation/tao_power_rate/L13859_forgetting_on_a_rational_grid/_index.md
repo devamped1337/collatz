@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L13744]
 created: 2026-12-14T08:49:05Z
-updated: 2026-12-14T08:49:05Z
+updated: 2026-12-27T03:30:54Z
 ---
 
 # theory/models_computation/tao_power_rate/L13859_forgetting_on_a_rational_grid
@@ -119,6 +119,12 @@ indices itself shrinks. The proof adapts the sparse
 observations of that argument, retaining low ternary
 digits of the index to determine the exact final
 states used in the comparison.
+
+[[theory/models_computation/tao_power_rate/L15794_joint_first_integers_on_ternary_grids/_index|L15794]]
+uses the interval comparison after one initial odd step
+to identify the first integer on a ternary grid. A
+separate restart retains a common address for a fixed
+list of translated numerators.
 
 ## Standing
 

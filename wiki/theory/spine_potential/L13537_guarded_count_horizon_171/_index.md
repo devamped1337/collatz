@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L13528, L13531, L13533]
 created: 2026-12-02T04:43:09Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13537_guarded_count_horizon_171
@@ -70,8 +70,11 @@ exponent `0.9654`. This claim has `0.96446`: a gain of `0.00094`.
 and
 [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) needs only one below `1/2`]].
 The distance to `1/2` is `0.46446`, so the gain bears on nothing. The
-claim is the proved row of the ladder of exponents on the card of
+claim is one step in the proved row of the ladder of exponents on the
+card of
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]].
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) has the lower exponent `2407/2500 = 0.9628` for the same count]],
+with clause (2) of L14538 as the local count.
 
 **How the proof goes.** It is the argument of clause (d) of L13533 with
 three changes.

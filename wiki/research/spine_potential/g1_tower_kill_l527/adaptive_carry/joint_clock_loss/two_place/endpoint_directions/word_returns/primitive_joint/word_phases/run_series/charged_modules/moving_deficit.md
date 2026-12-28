@@ -4,7 +4,7 @@ desc: "The complete-prefix projective point has a strict proximity deficit on te
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/moving_deficit
@@ -31,8 +31,9 @@ and has a fixed positive first term. Therefore
     out(T_i)=T_i, log2 T_i=aS_i+O(1).                      (7)
 
 Suppose the selected one-/two-step future blocks have total local clocks
-o(N_i), the retained sufficient small-height hypothesis. In particular
-r_i=o(N_i). Tending runs imply i=o(N_i), so S_i=N_i+o(N_i).
+o(N_i), the retained sufficient small-height hypothesis. Under Evertse's
+Theorem 2 an infinite set of such indices exists on every tending chain,
+by [[theory/g1_tower/L14617_moving_deficit_without_a_clock_hypothesis/_index|L14617]]. In particular r_i=o(N_i). Tending runs imply i=o(N_i), so S_i=N_i+o(N_i).
 The retained exact point and form formulas now give
 
     h_i=aN_i+o(N_i),

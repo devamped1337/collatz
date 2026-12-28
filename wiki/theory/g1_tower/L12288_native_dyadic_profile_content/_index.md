@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T11:20:00Z
-updated: 2026-10-29T11:47:28Z
+updated: 2026-12-26T05:10:50Z
 ---
 
 # The full dyadic coefficient profile in a native original value
@@ -57,3 +57,7 @@ does not turn this value divisor into an image-price bound.
 The content bound and its finite certification are complete at author
 standing. The open step is to produce an affordable nonroot image at
 the same orders, paying its entire integral fiber.
+[[theory/g1_tower/L15355_ordered_blocks_with_gaps/_index|L15355 gives an example with disjoint ordered blocks]]
+where the allowance admits nonzero images but every such image
+under the threshold vanishes at the prescribed source. The
+example allows gaps in the tape.

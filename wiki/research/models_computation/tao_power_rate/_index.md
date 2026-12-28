@@ -5,25 +5,70 @@ desc: Conditional power density through joint mixing; positive weighted phases a
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-24T04:47:00Z
+updated: 2026-12-27T05:28:33Z
 ---
 
 # A power rate in the density frame
 
 [[research/models_computation/_index|..]]
 
+[[research/models_computation/tao_power_rate/adjacent_intervals|adjacent_intervals]]: The signed change in an odd count test across adjacent intervals
+detects the density of orbits missing one. Replacing a common
+prefix leaves uniform interval averages and an explicit weight
+on the times of odd departures.
+
+[[research/models_computation/tao_power_rate/arc_energy|arc_energy]]: If any orbit misses one, the generating function of misses
+has a sharp lower bound in mean square on every open arc
+away from one. A finite test uses five times the binary
+logarithm of the endpoint in shortcut steps.
+
 [[research/models_computation/tao_power_rate/arithmetic_limits|arithmetic_limits]]: An effective pairwise depth bound, a fixed-description count and exact staircase witnesses leave the growing common-frequency budget open.
+
+[[research/models_computation/tao_power_rate/balanced_targets|balanced_targets]]: At exactly twice as many shortcut steps as odd returns, the
+largest normalized count of first visits in a short interval
+of growing targets measures the largest escaping component
+contribution in the ternary density identity.
 
 [[research/models_computation/tao_power_rate/biased_affine_overlaps|biased_affine_overlaps]]: A report on a bounded high moment of the Hellinger affinity
 over all odd slopes and translations modulo a power of two.
 When the current slope is one, a run of equal letters affects
 the next displacement through its length and odd count.
 
+[[research/models_computation/tao_power_rate/collatz_proof|collatz_proof]]: An incomplete proof reduces both escape and extra cycles to
+one strict inequality at a fixed minimum. A critical parity
+count would suffice. The entrance and pair estimates explain
+where the present bounds lose the needed information.
+
 [[research/models_computation/tao_power_rate/component_minimum|component_minimum]]: The least member coprime to three determines the minimum odd count in each sufficiently high dyadic interval. A bound on arithmetic progressions measures how rarely a unit fails to save one odd step.
 
 [[research/models_computation/tao_power_rate/conditional_entropy|conditional_entropy]]: Exact-size digit entropy gives a positive equivalent mixing interface; coherent posterior packets and tilted composition fibers isolate the remaining actual-law estimate.
 
+[[research/models_computation/tao_power_rate/consecutive_depths|consecutive_depths]]: With the same excess cutoff at two depths, the difference
+of the endpoint weights has an absolute sum error of order
+at most n^(-1/3) against the transported signed sources.
+A one-sided test along fixed starts detects both extra cycles
+and escape. One residue modulo a power of three suffices.
+
+[[research/models_computation/tao_power_rate/critical_cycle_counts|critical_cycle_counts]]: On either side of the critical weight, a single reduced denominator
+attains the entropy bound. Confining the sites to a fixed ratio
+changes the exponent. At the first admissible ratios, counting
+over the divisors of the denominator gives an exact formula.
+
+[[research/models_computation/tao_power_rate/endpoint_duration|endpoint_duration]]: At a fixed number of odd returns, a cutoff on their duration
+selects components missing one in reciprocal weight. A product
+separates cycles from escape. Counting endpoints by their peak
+weight recovers the escaping component densities with multiplicity.
+
 [[research/models_computation/tao_power_rate/evidence/_index|evidence/]]: Exact binomial and cyclic identities, complex phase compositions and finite integer passage diagnostics; no asymptotic certificate.
+
+[[research/models_computation/tao_power_rate/exact_cycle_denominators|exact_cycle_denominators]]: In the two-period family of L14497, exponentially many
+classes attain the largest allowed reduced denominator.
+After the forced factors are removed, one free block gives
+the distribution of the remaining cancellation.
+
+[[research/models_computation/tao_power_rate/finite_survival|finite_survival]]: Bound the reciprocal mass of fast returns above and below by
+finite sums over tilted minima avoiding one for a prescribed
+number of returns. Large minima cost a power of their cutoff.
 
 [[research/models_computation/tao_power_rate/first_missing_binary_extension|first_missing_binary_extension]]: A report on recognizing positive integers in a tree of
 binary inputs. Two nearby depths at which the first
@@ -32,9 +77,19 @@ input digits to vanish, once the depths are large enough.
 
 [[research/models_computation/tao_power_rate/fixed_height_fourier|fixed_height_fourier]]: Exact composition windows retain the mixing target; polynomially probable overlapping long triangles rule out a local exponential overlap charge.
 
+[[research/models_computation/tao_power_rate/fixed_minimum|fixed_minimum]]: The first descent from the minimum limits the number of
+possible first visit depths. A tilted cut gives a uniform formula
+for their reciprocal weight. On finite descent the weight
+tends to zero even before division by the number of returns.
+
 [[research/models_computation/tao_power_rate/fixed_ternary_addresses|fixed_ternary_addresses]]: A report on the pointwise limits of Syracuse offset masses
 for geometric gaps. Counting lists by their excess makes it
 possible to sum the weights of first visits to minus one.
+
+[[research/models_computation/tao_power_rate/increment_errors|increment_errors]]: On a dyadic block the absolute error in the first visit
+formula sums to at most a constant times the square root
+of the depth. For finite descent the errors are summable
+even with a logarithmic weight.
 
 [[research/models_computation/tao_power_rate/late_integer_mergers|late_integer_mergers]]: A report on the last equal-count merger of a random parity word.
 A short block determines the displacement at its start. A longer
@@ -48,20 +103,81 @@ lengths and count differences.
 
 [[research/models_computation/tao_power_rate/meeting_time_densities|meeting_time_densities]]: Two midpoints share one endpoint. Counting their meetings with a bounded time difference recovers each cycle length's share of the positive integers.
 
+[[research/models_computation/tao_power_rate/minimum_cycle_mass|minimum_cycle_mass]]: At every odd depth, first visits staying above the cycle minimum
+carry reciprocal mass at least a constant times the length of each
+initial correction interval through the available part of one lap.
+Allowing earlier visits extends the bound through all available laps.
+
+[[research/models_computation/tao_power_rate/minimum_groups|minimum_groups]]: A common lower bound on the minima controls the cost of
+mergers when summing first-visit weights. The resulting
+interval bound leaves room for an escaping component.
+
+[[research/models_computation/tao_power_rate/minimum_increments|minimum_increments]]: At consecutive depths the signed weights grouped by minimum
+converge in absolute sum to a nonnegative measure. A minimum
+surviving to the later depth gives a positive increment at
+that depth under an exponential size bound. Two threshold
+scales distinguish escape from cycles.
+
+[[research/models_computation/tao_power_rate/minimum_pairs|minimum_pairs]]: The off-diagonal law of two minima at a fixed shift has a
+product limit after division by the probability of permanent
+disagreement. Five times the binary logarithm of the upper
+endpoint in shortcut steps suffices. The factors are normalized
+minimum increments.
+
+[[research/models_computation/tao_power_rate/minimum_rank|minimum_rank]]: At a single depth an escaping orbit gives linearly many singular
+values at least one half after scaling each minimum row and
+clipping it at one. The count of late endpoints separates escape,
+entry into an extra cycle and visits to one.
+
+[[research/models_computation/tao_power_rate/neighboring_fast_returns|neighboring_fast_returns]]: The fraction of neighboring odd starts on which the finite
+duration test changes has the same leading term as for eventual
+visits to one. The error is smaller than the inverse square
+root of the binary height, uniformly in the allowed depth.
+
+[[research/models_computation/tao_power_rate/optimal_segments|optimal_segments]]: At a permanent minimum, all ancestors maximizing the multiplier
+above the same floor lie in a short interval. Counting their
+parity words bounds the number of changes through one lap.
+On escape a single ancestor wins on the whole tail.
+
 [[research/models_computation/tao_power_rate/overlap_continuation|overlap_continuation]]: An exact central-fiber restart retains an exponentially growing quotient core; finite counts locate later white marks but leave uniform decay open.
 
 [[research/models_computation/tao_power_rate/paired_delay|paired_delay]]: At each sufficiently large binary length, exponentially many pairs in each branch resist every smaller synchronized partner coprime to three for a linear number of steps beyond their length.
 
+[[research/models_computation/tao_power_rate/paradoxical_octaves|paradoxical_octaves]]: An escaping odd unit z forces at least a constant times X/z²
+odd paradoxical starts in [X,2X] sharing one endpoint beyond z.
+If every orbit is bounded, paradoxical starts have density zero.
+
+[[research/models_computation/tao_power_rate/paradoxical_peak|paradoxical_peak]]: In a shrinking interval of positive deficits the largest
+first visit count at one odd target, time and odd count
+detects escape. Its normalized upper limit is an integral
+maximum over escaping components.
+
 [[research/models_computation/tao_power_rate/phase_and_passage_tests|phase_and_passage_tests]]: Finite head-phase and integer-passage tests distinguish actual joint mixing from height-only countermodels and generic operator contraction.
+
+[[research/models_computation/tao_power_rate/phrase_boundaries|phrase_boundaries]]: Counting first occurrences forces many phrase boundaries in every
+sufficiently large multiplicative window. An escaping path or a
+primitive integer lap from its minimum needs more than any constant
+times the logarithm of its length. Short parses force large rational
+denominators.
 
 [[research/models_computation/tao_power_rate/pitman_endpoints|pitman_endpoints]]: A report on how the full Pitman path of the odd count can
 determine a shortcut endpoint even when it leaves the starting
 integer ambiguous. The last different step has to take one
 walk to a strict new minimum.
 
+[[research/models_computation/tao_power_rate/positive_ternary_lifts|positive_ternary_lifts]]: A report on two observations of ternary lifts. One further
+digit recovers each even start with weight equal to its
+reciprocal. On a specified escaping orbit the largest lift
+differs by a fixed factor from the limit of finite powers.
+
 [[research/models_computation/tao_power_rate/quotient_core_bounds|quotient_core_bounds]]: An exact hypergeometric restart narrows the actual growing-core question; finite certificates and a gauge obstruction leave its uniform rate open.
 
 [[research/models_computation/tao_power_rate/reached_energy|reached_energy]]: An exact loss identity, a necessary profile for failure of joint mixing, and finite actual-frequency tests of an open late-phase observation.
+
+[[research/models_computation/tao_power_rate/record_flux|record_flux]]: First visits split exactly over the preceding record minimum.
+The weight entering a set of k labels below B is bounded by
+a power error plus k/B times a cubic logarithm. The remaining
+question concerns the labels that feed a common minimum.
 
 [[research/models_computation/tao_power_rate/recovery_from_large_divisors|recovery_from_large_divisors]]: A report on how many large divisors of successive odd sites
 determine the first site when the numbers of halvings are
@@ -73,10 +189,24 @@ coordinate one. A separate list of slopes in each other coordinate
 gives a weighted bound at prime powers and the exact constant for
 cosets of the powers of three modulo powers of two.
 
+[[research/models_computation/tao_power_rate/sparse_defects|sparse_defects]]: Finite changes move the defects of the indicator of visits to five
+above any cutoff with arbitrarily small reciprocal sum. The density
+cost and the leading term of fixed-shift disagreement stay positive.
+
 [[research/models_computation/tao_power_rate/stationary_affine_families|stationary_affine_families]]: A report on the joint law of finitely many affine starts under
 the shortcut map. The argument allows a biased bit when all
 parities agree. It distinguishes identical lines from lines that
 agree forever on one prescribed input.
+
+[[research/models_computation/tao_power_rate/tail_minimum_deficit|tail_minimum_deficit]]: A uniform bound on the logarithmic correction holds up to the
+first repetition. Rotation gives the frequency of odd counts
+admitting a paradoxical segment from a dyadic multiple of the
+minimum and a finite bound on gaps.
+
+[[research/models_computation/tao_power_rate/ternary_increments|ternary_increments]]: A signed sum at one or two depths has discrepancy of order at most
+the square root of the depth. Even after omitting small targets,
+intervals just wider than the inverse square root recover the
+full contribution from escaping paths.
 
 [[research/models_computation/tao_power_rate/tree_and_pinning|tree_and_pinning]]: Exact permutation and pinning mechanisms retain their narrower scopes; the missing step is a uniform common-frequency lower tail or weighted description bound.
 
@@ -85,6 +215,11 @@ Keeping the displacement of each word in the tree locates the second
 largest atom, including its changes of address at small depths.
 
 ***
+
+The [[research/models_computation/tao_power_rate/collatz_proof|proof sketch for convergence to one]]
+connects the estimates at a fixed minimum to a count of odd
+departures. It identifies the open inequality and separates
+the cases of extra cycles and escape.
 
 ## Target and route
 
@@ -376,6 +511,16 @@ $\Delta>e^{-\epsilon t}$ and points where $\Delta<-e^{-\epsilon t}$.
 Given that criterion, no one-sided exponentially small bound holds for
 the sharp cutoff. This shows that some smoothing
 is necessary, not that Gaussian smoothing in particular is.
+
+The same equation $F(z)=1$ occurs in
+[[theory/models_computation/tao_power_rate/L15380_resonances_of_integer_stopping_sums/_index|L15380 for a Dirichlet series over odd starts]].
+Stop at the first odd return below $n^\gamma$ with
+$(\log_2 3)/2<\gamma<1$. In the unmarked continuation region,
+each root with $\operatorname{Re}z\le0$ gives a simple pole
+at $1+(1-\gamma)z$. Subtracting the initial gap indicators
+for $(1,2)$ and $(2,1)$ cancels the nearby poles and gives
+a power saving for the marked mean. The proof works without
+the windowed criterion or the mixing hypothesis.
 
 ## Failures and repairs
 

@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture
 desc: |
-  Dormant. The certificate-direction reopening: search U_total = B u U
-  with B = D u D^2 u ... u D^r an exact regular base (seed holds by
-  construction) and U a small searched tail. Sound both ways: any P1
-  certificate contains B, so modulo-B UNSAT at size N also kills the
-  plain N-state class. Recorded (no run record retained): N = 3 and
-  N = 4 tails UNSAT at threshold 2^16 with r = 1; the open search is
-  N = 6..16, r = 2..4 — a candidate passing the exact checks would be
-  a G0 proof.
+  Walled by L15204. The certificate-direction search for
+  U_total = B u U with B = D u D^2 u ... u D^r an exact regular base
+  (seed holds by construction) and U a small searched tail. Such a
+  union would be a P1 certificate, and none exists with any number of
+  states, so the search has no solution. Recorded (no run record
+  retained): N = 3 and N = 4 tails UNSAT at threshold 2^16 with r = 1.
 tags: []
 sources: []
-status: dormant
+status: walled
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T20:51:20Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture
@@ -22,8 +20,13 @@ updated: 2026-10-07T20:51:20Z
 
 ***
 
-**Dormant** — nothing wrong, nobody has pushed since the
-construction record; the instruments are specified below.
+**Walled** (by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]],
+tier 0, which proves that no P1 certificate exists with any number of
+states at any threshold, as part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]],
+tier 0, also gives; a union B u U that passes (a), (b) and (c) would be
+one).
 
 **The architecture.** Search certificates of the form
 U_total = B u U, where B = D u D^2 u ... u D^r is a FIXED,
@@ -54,16 +57,12 @@ wall. No record of these runs is retained in this repository and the claim's
 evidence does not re-run them, so they are author-recorded observations that
 warrant nothing; they are not part of L347's statement.
 
-**The open search.** N = 6..16 tails with r = 2..4, at thresholds 2^16 and 2^64.
-Rationale for the tail-size range: the searched tail must swallow the single-step
+**The search has no solution.** This covers N = 6..16 tails with r = 2..4, at
+thresholds 2^16 and 2^64, and every other size, r and threshold. A tail would
+have to swallow the single-step
 seed D itself with ARBITRARY tops (the 16-state family machine fails exactly
 there — see
 [[research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class/_index|third_obligation_class]])
-plus the deep-shell obligation words; the family shell alone is 16-state cheap,
-so the interesting range starts where the tail can also afford top-pattern
-generality. Any FAMILY-SAT survivor must be run through the exact automaton
-checks of (a), (b), (c); a candidate passing those, with the finite check of
-_proof.md Lemma 0.1 that every n below the threshold reaches {1, 2}, IS a proof
-that T has no nontrivial cycle, and must be treated with maximal suspicion under
-the independent re-verification protocol: fresh implementation, brute-force pair
-sampling at scale, orbit-walk cross-checks.
+plus the deep-shell obligation words; the family shell alone is 16-state cheap.
+A FAMILY-SAT survivor may exist, but it fails one of the exact automaton checks
+of (a), (b), (c).

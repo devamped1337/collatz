@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T08:41:36Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T07:20:57Z
 ---
 
 # research/spine_potential/pointwise_slack/profiles
@@ -56,8 +56,13 @@ left side at least .019N_0>0. Thus U excludes every floor cycle at its
 cutoff. The exact loop b=1, D=41,K=65,C=2^65-3^41 refutes cutoffs at
 most 41, and the seven-edge cycle through b=1 in
 [[theory/g1_tower/pointwise_slack/L15005_unit_toll_cycles_against_slack_suppliers/_index|L15005]]
-(tier 0) refutes cutoffs at most 99; neither settles the existential
-higher cutoff.
+(tier 0) refutes cutoffs at most 99. The sixteen-edge cycle through b=1
+in
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212]]
+(tier 0) refutes cutoffs at most 116. None of these settles the
+existential higher cutoff. With cutoffs and constants existential, the
+same claim proves that the cycle consequences of T and U are equivalent:
+each holds exactly when some cutoff admits no floor cycle.
 
 For AC the carry cannot be discarded. Put R_0=N_0-aE_0>0. The
 [[theory/g1_tower/pointwise_slack/L8842_complete_block_heights/_index|complete residual bound]]
@@ -106,7 +111,9 @@ Lambda <= .01log X+A_h H_D+B_(M,c,phi).             (T_D_phi)
 [[theory/g1_tower/pointwise_slack/L8846_profile_supplier_equivalence/_index|L8846]]
 proves its consumer without extra premises and its equivalence to G_h
 under the explicitly stated fixed-depth arithmetic interface. It is
-not classified as a strictly weaker keystone. The profile
+not classified as a strictly weaker keystone.
+[[theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index|L14618]]
+derives the interface from Evertse's Theorem 2. The profile
 phi(i)=3+floor(log2(i+1)) allows only 16 edges of the displayed repeated
 cycle. Its constant cannot be divided out along an infinite repetition
 outside its hypotheses. The fixed-bank ladder obligation remains.

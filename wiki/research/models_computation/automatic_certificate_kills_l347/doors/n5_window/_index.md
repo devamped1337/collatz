@@ -1,17 +1,17 @@
 ---
 name: research/models_computation/automatic_certificate_kills_l347/doors/n5_window
 desc: |
-  Open. The N = 5 uniform kill: window [40, 100) (sixty residues,
-  Lambda = lcm(1..5) = 60) is fixed by Theorem P, but the word system
-  sits in a hard-SAT regime; partial windows prove nothing (residue
-  subtlety). Ways in: SAT portfolio, symmetry-broken pruned
-  enumeration, or a Lambda-reduction lemma. Compute-bound, not
-  idea-bound; the depth-25 family's frontier is bracketed in [5, 16].
+  Closed door: no P1 certificate with five states exists, since L15204
+  excludes every number of states at every threshold. The window
+  [40, 100) that Theorem P fixes for N = 5 (sixty residues,
+  Lambda = lcm(1..5) = 60) stays undecided as a finite system; its
+  words sit in a hard-SAT regime and partial windows prove nothing.
+  The depth-25 family's frontier is bracketed in [5, 16].
 tags: []
 sources: []
-status: open
+status: complete
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T20:47:17Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/doors/n5_window
@@ -20,7 +20,14 @@ updated: 2026-10-07T20:47:17Z
 
 ***
 
-**Open.**
+**Status: complete.** No P1 certificate exists with five states, or
+with any number of states, at any threshold:
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0) proves it, and part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0) also gives it, both without this window. The sixty finite
+systems below remain undecided. They bear only on how large a machine
+the depth-25 family alone needs.
 
 Theorem P fixes everything except the compute: for N = 5 the window
 is [m1, m1 + Lambda) = [40, 100) — sixty exponents, since
@@ -65,7 +72,5 @@ exact certificate checks — see the
 door), so the frontier N* of the depth-25 family lies in [5, 16] (that door
 records why the 16-state bound does not extend beyond depth 25): the N = 5
 window is the next rung of a ladder that terminates by 16 for this instrument.
-Success at N = 5 narrows the bracket; a FAMILY-SAT survivor at some N in
-[5, 16] that also passed the exact (a)/(b)/(c) automaton checks would be a G0
-proof and must be treated under the independent re-verification protocol (fresh
-implementation, brute-force pair sampling at scale, orbit-walk cross-checks).
+Success at N = 5 narrows the bracket. A FAMILY-SAT survivor at any N fails the
+exact (a)/(b)/(c) automaton checks, since no P1 certificate exists.

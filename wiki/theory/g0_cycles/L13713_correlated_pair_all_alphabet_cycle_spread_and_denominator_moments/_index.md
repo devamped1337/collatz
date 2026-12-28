@@ -65,7 +65,7 @@ depends_on:
   - L13505
   - L13714
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-26T08:37:50Z
 ---
 
 # theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments
@@ -167,9 +167,9 @@ The complete proof is on [the proof page](_proof.md).
 
 ## What it does not give
 
-- **Large-period $S = 3.0$ and all-period $S = 2.70$ remain open.** Clause
-  (d3) quantifies the exact remaining twelfth-moment seed (`2.9381`) needed
-  for all-period $S > 2.70$.
+Clause (d3) gives a sufficient twelfth-moment estimate for the
+$S>2.70$ target. The spread bounds below use other arguments and
+leave that moment estimate open.
 
 ## Standing
 
@@ -184,4 +184,15 @@ Lean declaration covers this claim.
 ## Roadmap
 
 - [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (and library carding of the published journal-only imports cited in Clauses (a1) and (c2)).
-- [ ] Advance all-alphabet spread past $S = 3$ for large periods and supply the twelfth-moment seed required for all-period $S > 27/10$.
+- [x] Under Wu and Wang's logarithm estimate,
+  [[theory/g0_cycles/L15438_odd_cycle_visits_above_three/_index|L15438]]
+  gives $S>3.12704$ for all sufficiently large $K$ with
+  $q\le K^{0.000015}$. Under the same estimate,
+  [[theory/g0_cycles/L15439_odd_cycle_stays_up_to_four/_index|L15439]]
+  forces $z>K^{3.9794}$ when $q=1$, $K$ is sufficiently large,
+  and $S\le27/8$. This does not exclude the entire band.
+- [x] With L13714 (c1) and L14700 (a),
+  [[theory/g0_cycles/L15485_all_period_odd_spread_above_three/_index|L15485]]
+  gives $S>3.11212$ at every $K\ge2$ for $q\le K^{1/65536}$,
+  including all nontrivial positive integer cycles.
+- [ ] Prove the twelfth-moment estimate of (d3) at $H_0=2^{24}$.

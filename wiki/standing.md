@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-25T03:58:00Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # standing
@@ -7565,6 +7565,67 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L14563 | [a measure of splits on the affine group](theory/models_computation/tao_power_rate/L14563_a_measure_of_splits_on_the_affine_group/_index.md) | models_computation | proved | 0 |  |
 | L14564 | [linear independence of late parities](theory/models_computation/tao_power_rate/L14564_linear_independence_of_late_parities/_index.md) | models_computation | proved | 0 |  |
 | L14565 | [translations and recurrences of a mark](theory/models_computation/tao_power_rate/L14565_translations_and_recurrences_of_a_mark/_index.md) | models_computation | proved | 0 |  |
+| L14600 | [one sided linear form floor](theory/g0_cycles/L14600_one_sided_linear_form_floor/_index.md) | g0_cycles | proved | 0 |  |
+| L14602 | [unconditional balanced state exclusion](theory/g0_cycles/L14602_unconditional_balanced_state_exclusion/_index.md) | g0_cycles | proved | 0 |  |
+| L14603 | [unconditional profile exclusions](theory/g0_cycles/L14603_unconditional_profile_exclusions/_index.md) | g0_cycles | proved | 0 |  |
+| L14604 | [unconditional three run core exclusion](theory/g0_cycles/L14604_unconditional_three_run_core_exclusion/_index.md) | g0_cycles | proved | 0 |  |
+| L14605 | [unconditional two block singleton](theory/g0_cycles/L14605_unconditional_two_block_singleton/_index.md) | g0_cycles | proved | 0 |  |
+| L14606 | [unconditional depth balanced relations](theory/g0_cycles/L14606_unconditional_depth_balanced_relations/_index.md) | g0_cycles | proved | 0 |  |
+| L14607 | [antiperiod and interval families are not cycles](theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L14613 | [convergence share in binary ternary classes](theory/models_computation/tao_power_rate/L14613_convergence_share_in_binary_ternary_classes/_index.md) | models_computation | proved | 0 |  |
+| L14614 | [convergence share in any progression](theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index.md) | models_computation | proved | 0 |  |
+| L14617 | [moving deficit without a clock hypothesis](theory/g1_tower/L14617_moving_deficit_without_a_clock_hypothesis/_index.md) | g1_tower | proved | 0 |  |
+| L14618 | [fixed depth premise from evertse](theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index.md) | g1_tower | proved | 0 |  |
+| L14620 | [rational slope floor from few even steps](theory/g2_divergence/L14620_rational_slope_floor_from_few_even_steps/_index.md) | g2_divergence | proved | 0 |  |
+| L14621 | [three sites under the subspace theorem alone](theory/models_computation/tao_power_rate/L14621_three_sites_under_the_subspace_theorem_alone/_index.md) | models_computation | proved | 0 |  |
+| L14622 | [supercritical price at every margin event](theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index.md) | wall | proved | 0 |  |
+| L14623 | [rare gains from small upward variation](theory/g2_divergence/div/L14623_rare_gains_from_small_upward_variation/_index.md) | g2_divergence | proved | 0 |  |
+| L14628 | [odd base automatic invariants are constant](theory/models_computation/L14628_odd_base_automatic_invariants_are_constant/_index.md) | models_computation | proved | 0 |  |
+| L14629 | [binary automatic invariants are constant](theory/models_computation/L14629_binary_automatic_invariants_are_constant/_index.md) | models_computation | proved | 0 |  |
+| L14630 | [generating series of invariants are not mahler](theory/models_computation/L14630_generating_series_of_invariants_are_not_mahler/_index.md) | models_computation | proved | 0 |  |
+| L14632 | [ergodicity on the profinite integers](theory/models_computation/tao_power_rate/L14632_ergodicity_on_the_profinite_integers/_index.md) | models_computation | proved | 0 |  |
+| L14636 | [level counts below the entropy rate](theory/g2_divergence/L14636_level_counts_below_the_entropy_rate/_index.md) | g2_divergence | proved | 0 |  |
+| L14637 | [lifetime window counts of both exit types](theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index.md) | g2_divergence | proved | 0 |  |
+| L14640 | [boundary counts excluded from small periods](theory/g0_cycles/L14640_boundary_counts_excluded_from_small_periods/_index.md) | g0_cycles | proved | 0 |  |
+| L14641 | [weighted count of cycles by odd count](theory/g0_cycles/L14641_weighted_count_of_cycles_by_odd_count/_index.md) | g0_cycles | proved | 0 |  |
+| L14642 | [no cycle in a narrow strip](theory/g0_cycles/L14642_no_cycle_in_a_narrow_strip/_index.md) | g0_cycles | proved | 0 |  |
+| L14643 | [polynomial ceiling for near returns](theory/models_computation/L14643_polynomial_ceiling_for_near_returns/_index.md) | models_computation | proved | 0 |  |
+| L14646 | [half floor count by high residues](theory/spine_potential/L14646_half_floor_count_by_high_residues/_index.md) | spine_potential | proved | 0 |  |
+| L14648 | [late first descents on every interval](theory/g2_divergence/L14648_late_first_descents_on_every_interval/_index.md) | g2_divergence | proved | 0 |  |
+| L14653 | [no mahler equation in base two or three](theory/models_computation/tao_power_rate/L14653_no_mahler_equation_in_base_two_or_three/_index.md) | models_computation | proved | 0 |  |
+| L14658 | [splits cut out by the basin of zero](theory/models_computation/tao_power_rate/L14658_splits_cut_out_by_the_basin_of_zero/_index.md) | models_computation | proved | 0 |  |
+| L14659 | [two triples with a split of weight zero](theory/models_computation/tao_power_rate/L14659_two_triples_with_a_split_of_weight_zero/_index.md) | models_computation | proved | 0 |  |
+| L14664 | [local time formula for the pair constant](theory/models_computation/tao_power_rate/L14664_local_time_formula_for_the_pair_constant/_index.md) | models_computation | proved | 0 |  |
+| L14665 | [upper bound for the constant of a shift](theory/models_computation/tao_power_rate/L14665_upper_bound_for_the_constant_of_a_shift/_index.md) | models_computation | proved | 0 |  |
+| L14666 | [shifts with a small constant are rare](theory/models_computation/tao_power_rate/L14666_shifts_with_a_small_constant_are_rare/_index.md) | models_computation | proved | 0 |  |
+| L14667 | [constant of a typical shift](theory/models_computation/tao_power_rate/L14667_constant_of_a_typical_shift/_index.md) | models_computation | proved | 0 |  |
+| L14672 | [sections of low level are distinct](theory/models_computation/tao_power_rate/L14672_sections_of_low_level_are_distinct/_index.md) | models_computation | proved | 0 |  |
+| L14673 | [terminal relations through modulus 81](theory/models_computation/tao_power_rate/L14673_terminal_relations_through_modulus_81/_index.md) | models_computation | proved | 0 |  |
+| L14674 | [doubling an invariant count](theory/models_computation/tao_power_rate/L14674_doubling_an_invariant_count/_index.md) | models_computation | proved | 0 |  |
+| L14676 | [partition law of a finite family on fair digits](theory/models_computation/tao_power_rate/L14676_partition_law_of_a_finite_family_on_fair_digits/_index.md) | models_computation | proved | 0 |  |
+| L14677 | [mean disagreement in a short window](theory/models_computation/tao_power_rate/L14677_mean_disagreement_in_a_short_window/_index.md) | models_computation | proved | 0 |  |
+| L14682 | [coalescence metric on the affine group](theory/models_computation/tao_power_rate/L14682_coalescence_metric_on_the_affine_group/_index.md) | models_computation | proved | 0 |  |
+| L14683 | [stable length of the coalescence metric](theory/models_computation/tao_power_rate/L14683_stable_length_of_the_coalescence_metric/_index.md) | models_computation | proved | 0 |  |
+| L14684 | [invariant walls for the coalescence metric](theory/models_computation/tao_power_rate/L14684_invariant_walls_for_the_coalescence_metric/_index.md) | models_computation | proved | 0 |  |
+| L14685 | [coalescence metric is not hyperbolic](theory/models_computation/tao_power_rate/L14685_coalescence_metric_is_not_hyperbolic/_index.md) | models_computation | proved | 0 |  |
+| L14688 | [natural extension of the shortcut map](theory/models_computation/tao_power_rate/L14688_natural_extension_of_the_shortcut_map/_index.md) | models_computation | proved | 0 |  |
+| L14689 | [one past bit split between two places](theory/models_computation/tao_power_rate/L14689_one_past_bit_split_between_two_places/_index.md) | models_computation | proved | 0 |  |
+| L14694 | [low frequency window digits are carries](theory/models_computation/tao_power_rate/L14694_low_frequency_window_digits_are_carries/_index.md) | models_computation | proved | 0 |  |
+| L14695 | [gap principle for carries of a unit](theory/models_computation/tao_power_rate/L14695_gap_principle_for_carries_of_a_unit/_index.md) | models_computation | proved | 0 |  |
+| L14700 | [two sided log bound](theory/g0_cycles/L14700_two_sided_log_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L14701 | [rational cycles of either sign](theory/g0_cycles/L14701_rational_cycles_of_either_sign/_index.md) | g0_cycles | proved | 0 |  |
+| L14702 | [three x minus one cycle floor](theory/g0_cycles/L14702_three_x_minus_one_cycle_floor/_index.md) | g0_cycles | proved | 0 |  |
+| L14703 | [denominator floor quadratic height](theory/g0_cycles/L14703_denominator_floor_quadratic_height/_index.md) | g0_cycles | proved | 0 |  |
+| L14704 | [two drop cycles from depth eighteen](theory/g1_tower/L14704_two_drop_cycles_from_depth_eighteen/_index.md) | g1_tower | proved | 0 |  |
+| L14705 | [return price with quadratic measure](theory/g1_tower/L14705_return_price_with_quadratic_measure/_index.md) | g1_tower | proved | 0 |  |
+| L14706 | [unit toll spread from depth twenty two](theory/g1_tower/L14706_unit_toll_spread_from_depth_twenty_two/_index.md) | g1_tower | proved | 0 |  |
+| L14710 | [invariant densities for signed offsets](theory/models_computation/tao_power_rate/L14710_invariant_densities_for_signed_offsets/_index.md) | models_computation | proved | 0 |  |
+| L14718 | [record sites and the mass of a head](theory/models_computation/tao_power_rate/L14718_record_sites_and_the_mass_of_a_head/_index.md) | models_computation | proved | 0 |  |
+| L14719 | [rate of the label law for every offset](theory/models_computation/tao_power_rate/L14719_rate_of_the_label_law_for_every_offset/_index.md) | models_computation | proved | 0 |  |
+| L14720 | [permanent classes of a finite family on the integers](theory/models_computation/tao_power_rate/L14720_permanent_classes_of_a_finite_family_on_the_integers/_index.md) | models_computation | proved | 0 |  |
+| L14721 | [three x minus one cycle spread five halves](theory/g0_cycles/L14721_three_x_minus_one_cycle_spread_five_halves/_index.md) | g0_cycles | proved | 0 |  |
+| L14722 | [three x plus q cycle spread five halves](theory/g0_cycles/L14722_three_x_plus_q_cycle_spread_five_halves/_index.md) | g0_cycles | proved | 0 |  |
+| L14723 | [lifetime form of the harmonic increments](theory/models_computation/tao_power_rate/L14723_lifetime_form_of_the_harmonic_increments/_index.md) | models_computation | proved | 0 |  |
 | L15000 | [depth count threshold one half](theory/spine_potential/L15000_depth_count_threshold_one_half/_index.md) | spine_potential | proved | 0 |  |
 | L15001 | [clock free price is the critical floor](theory/spine_potential/paid_excursion/L15001_clock_free_price_is_the_critical_floor/_index.md) | spine_potential | proved | 0 |  |
 | L15002 | [uniform prices imply clock free price](theory/spine_potential/paid_excursion/L15002_uniform_prices_imply_clock_free_price/_index.md) | spine_potential | proved | 0 |  |
@@ -7665,3 +7726,681 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L15103 | [rank cutoff on escaping components](theory/models_computation/tao_power_rate/L15103_rank_cutoff_on_escaping_components/_index.md) | models_computation | proved | 0 |  |
 | L15104 | [transition for signed cutoffs](theory/models_computation/tao_power_rate/L15104_transition_for_signed_cutoffs/_index.md) | models_computation | proved | 0 |  |
 | L15105 | [recovering heights from adjacent mellin rows](theory/models_computation/tao_power_rate/L15105_recovering_heights_from_adjacent_mellin_rows/_index.md) | models_computation | proved | 0 |  |
+| L15106 | [neighborhoods of first visit marks](theory/models_computation/tao_power_rate/L15106_neighborhoods_of_first_visit_marks/_index.md) | models_computation | proved | 0 |  |
+| L15107 | [errors modulo one lap](theory/models_computation/tao_power_rate/L15107_errors_modulo_one_lap/_index.md) | models_computation | proved | 0 |  |
+| L15200 | [distinct segment carry across denominators](theory/g2_divergence/L15200_distinct_segment_carry_across_denominators/_index.md) | g2_divergence | proved | 0 |  |
+| L15201 | [superlinear complexity for the two three class](theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index.md) | g2_divergence | proved | 0 |  |
+| L15202 | [low complexity words are not rational itineraries](theory/g2_divergence/L15202_low_complexity_words_are_not_rational_itineraries/_index.md) | g2_divergence | proved | 0 |  |
+| L15203 | [no synchronous separator of orbit pairs](theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index.md) | models_computation | proved | 0 |  |
+| L15204 | [no p1 certificate of any size](theory/models_computation/L15204_no_p1_certificate_of_any_size/_index.md) | models_computation | proved | 0 |  |
+| L15205 | [two sided rotation stability](theory/models_computation/L15205_two_sided_rotation_stability/_index.md) | models_computation | proved | 0 |  |
+| L15206 | [periodic sections force residue types](theory/models_computation/L15206_periodic_sections_force_residue_types/_index.md) | models_computation | proved | 0 |  |
+| L15207 | [one kernel rigidity in base m](theory/models_computation/L15207_one_kernel_rigidity_in_base_m/_index.md) | models_computation | proved | 0 |  |
+| L15208 | [harmonic rigidity of invariant sets](theory/models_computation/L15208_harmonic_rigidity_of_invariant_sets/_index.md) | models_computation | proved | 0 |  |
+| L15209 | [loss sums of invariant sets of 3x plus d](theory/models_computation/L15209_loss_sums_of_invariant_sets_of_3x_plus_d/_index.md) | models_computation | proved | 0 |  |
+| L15210 | [live price gives excursion under carry exponent](theory/spine_potential/paid_excursion/L15210_live_price_gives_excursion_under_carry_exponent/_index.md) | spine_potential | proved | 0 |  |
+| L15211 | [fixed point anchor barrier](theory/models_computation/relational_induction/L15211_fixed_point_anchor_barrier/_index.md) | models_computation | proved | 0 |  |
+| L15212 | [common repetition shadow of slack suppliers](theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index.md) | g1_tower | proved | 0 |  |
+| L15213 | [axiomatic count to orbit transfer](theory/spine_potential/L15213_axiomatic_count_to_orbit_transfer/_index.md) | spine_potential | proved | 0 |  |
+| L15214 | [transfer threshold is sharp from the axioms](theory/spine_potential/L15214_transfer_threshold_is_sharp_from_the_axioms/_index.md) | spine_potential | proved | 0 |  |
+| L15215 | [vanishing lifted sum for seven unit displacements](theory/g0_cycles/L15215_vanishing_lifted_sum_for_seven_unit_displacements/_index.md) | g0_cycles | proved | 0 |  |
+| L15300 | [signed odd residue weights](theory/models_computation/tao_power_rate/L15300_signed_odd_residue_weights/_index.md) | models_computation | proved | 0 |  |
+| L15301 | [weighted disagreement upper bound](theory/models_computation/tao_power_rate/L15301_weighted_disagreement_upper_bound/_index.md) | models_computation | proved | 0 |  |
+| L15302 | [distinct disagreements near the minimum](theory/models_computation/tao_power_rate/L15302_distinct_disagreements_near_the_minimum/_index.md) | models_computation | proved | 0 |  |
+| L15303 | [interval bounds and the escape trace](theory/models_computation/tao_power_rate/L15303_interval_bounds_and_the_escape_trace/_index.md) | models_computation | proved | 0 |  |
+| L15311 | [delayed meetings in finite visitor sets](theory/models_computation/tao_power_rate/L15311_delayed_meetings_in_finite_visitor_sets/_index.md) | models_computation | proved | 0 |  |
+| L15312 | [binary concentration and escape](theory/models_computation/tao_power_rate/L15312_binary_concentration_and_escape/_index.md) | models_computation | proved | 0 |  |
+| L15313 | [geometric occupation and profiles](theory/models_computation/tao_power_rate/L15313_geometric_occupation_and_profiles/_index.md) | models_computation | proved | 0 |  |
+| L15314 | [moving cutoffs for visitor densities](theory/models_computation/tao_power_rate/L15314_moving_cutoffs_for_visitor_densities/_index.md) | models_computation | proved | 0 |  |
+| L15315 | [polynomial tests at separated sites](theory/g2_divergence/div/L15315_polynomial_tests_at_separated_sites/_index.md) | g2_divergence | proved | 0 |  |
+| L15316 | [sharp octal descent scores](theory/g2_divergence/L15316_sharp_octal_descent_scores/_index.md) | g2_divergence | proved | 0 |  |
+| L15317 | [lipschitz tests for visitor densities](theory/models_computation/tao_power_rate/L15317_lipschitz_tests_for_visitor_densities/_index.md) | models_computation | proved | 0 |  |
+| L15318 | [covariance at two ages after binary erasure](theory/models_computation/tao_power_rate/L15318_covariance_at_two_ages_after_binary_erasure/_index.md) | models_computation | proved | 0 |  |
+| L15319 | [two ternary cutoffs for misses](theory/models_computation/tao_power_rate/L15319_two_ternary_cutoffs_for_misses/_index.md) | models_computation | proved | 0 |  |
+| L15320 | [lower tail of one ternary residue](theory/models_computation/tao_power_rate/L15320_lower_tail_of_one_ternary_residue/_index.md) | models_computation | proved | 0 |  |
+| L15321 | [sparse exchanges preserving defect sums](theory/models_computation/tao_power_rate/L15321_sparse_exchanges_preserving_defect_sums/_index.md) | models_computation | proved | 0 |  |
+| L15322 | [translated images for every offset](theory/g2_divergence/L15322_translated_images_for_every_offset/_index.md) | g2_divergence | proved | 0 |  |
+| L15323 | [maximal visit sums for every offset](theory/models_computation/tao_power_rate/L15323_maximal_visit_sums_for_every_offset/_index.md) | models_computation | proved | 0 |  |
+| L15324 | [density bounds uniform in the offset](theory/models_computation/tao_power_rate/L15324_density_bounds_uniform_in_the_offset/_index.md) | models_computation | proved | 0 |  |
+| L15325 | [cycles at the height of the offset](theory/models_computation/tao_power_rate/L15325_cycles_at_the_height_of_the_offset/_index.md) | models_computation | proved | 0 |  |
+| L15326 | [parity word counts above the offset](theory/models_computation/tao_power_rate/L15326_parity_word_counts_above_the_offset/_index.md) | models_computation | proved | 0 |  |
+| L15327 | [strict first visits for every offset](theory/models_computation/tao_power_rate/L15327_strict_first_visits_for_every_offset/_index.md) | models_computation | proved | 0 |  |
+| L15333 | [deciding singleton splits](theory/models_computation/tao_power_rate/L15333_deciding_singleton_splits/_index.md) | models_computation | proved | 0 |  |
+| L15334 | [deciding splits through five maps](theory/models_computation/tao_power_rate/L15334_deciding_splits_through_five_maps/_index.md) | models_computation | proved | 0 |  |
+| L15335 | [three consecutive cost winners](theory/models_computation/tao_power_rate/L15335_three_consecutive_cost_winners/_index.md) | models_computation | proved | 0 |  |
+| L15336 | [sharp band coverage in eighteen returns](theory/models_computation/tao_power_rate/L15336_sharp_band_coverage_in_eighteen_returns/_index.md) | models_computation | proved | 0 |  |
+| L15337 | [band visits at every depth](theory/models_computation/tao_power_rate/L15337_band_visits_at_every_depth/_index.md) | models_computation | proved | 0 |  |
+| L15338 | [component tests at missed sites](theory/models_computation/tao_power_rate/L15338_component_tests_at_missed_sites/_index.md) | models_computation | proved | 0 |  |
+| L15339 | [rank in arbitrary plateau windows](theory/g1_tower/L15339_rank_in_arbitrary_plateau_windows/_index.md) | g1_tower | proved | 0 |  |
+| L15340 | [rank at a first peak](theory/g2_divergence/L15340_rank_at_a_first_peak/_index.md) | g2_divergence | proved | 0 |  |
+| L15341 | [shortest paths and normalized cost](theory/models_computation/tao_power_rate/L15341_shortest_paths_and_normalized_cost/_index.md) | models_computation | proved | 0 |  |
+| L15342 | [ties between shortest sources](theory/models_computation/tao_power_rate/L15342_ties_between_shortest_sources/_index.md) | models_computation | proved | 0 |  |
+| L15343 | [critical records in every escaping component](theory/models_computation/tao_power_rate/L15343_critical_records_in_every_escaping_component/_index.md) | models_computation | proved | 0 |  |
+| L15344 | [label records and direct returns](theory/models_computation/tao_power_rate/L15344_label_records_and_direct_returns/_index.md) | models_computation | proved | 0 |  |
+| L15345 | [rank across inverse depths](theory/models_computation/tao_power_rate/L15345_rank_across_inverse_depths/_index.md) | models_computation | proved | 0 |  |
+| L15350 | [cycles at the mark bound](theory/models_computation/tao_power_rate/L15350_cycles_at_the_mark_bound/_index.md) | models_computation | proved | 0 |  |
+| L15351 | [partition cost of algebraic parity words](theory/g2_divergence/L15351_partition_cost_of_algebraic_parity_words/_index.md) | g2_divergence | proved | 0 |  |
+| L15352 | [mechanical gap minors](theory/g2_divergence/L15352_mechanical_gap_minors/_index.md) | g2_divergence | proved | 0 |  |
+| L15353 | [odd return score gap](theory/g2_divergence/L15353_odd_return_score_gap/_index.md) | g2_divergence | proved | 0 |  |
+| L15354 | [forced gaps in shortest arrivals](theory/g2_divergence/L15354_forced_gaps_in_shortest_arrivals/_index.md) | g2_divergence | proved | 0 |  |
+| L15355 | [ordered blocks with gaps](theory/g1_tower/L15355_ordered_blocks_with_gaps/_index.md) | g1_tower | proved | 0 |  |
+| L15356 | [gcd at fixed residue support](theory/g0_cycles/L15356_gcd_at_fixed_residue_support/_index.md) | g0_cycles | proved | 0 |  |
+| L15357 | [delayed lifts and packet tails](theory/g2_divergence/L15357_delayed_lifts_and_packet_tails/_index.md) | g2_divergence | proved | 0 |  |
+| L15358 | [prefix ceiling and signed packets](theory/g2_divergence/L15358_prefix_ceiling_and_signed_packets/_index.md) | g2_divergence | proved | 0 |  |
+| L15359 | [stopped hankel windows](theory/g2_divergence/L15359_stopped_hankel_windows/_index.md) | g2_divergence | proved | 0 |  |
+| L15360 | [timed arrivals at sparse moduli](theory/models_computation/tao_power_rate/L15360_timed_arrivals_at_sparse_moduli/_index.md) | models_computation | proved | 0 |  |
+| L15361 | [independent samples from one progression](theory/models_computation/tao_power_rate/L15361_independent_samples_from_one_progression/_index.md) | models_computation | proved | 0 |  |
+| L15362 | [terminal collisions for mahler words](theory/models_computation/L15362_terminal_collisions_for_mahler_words/_index.md) | models_computation | proved | 0 |  |
+| L15363 | [two confined power counts](theory/models_computation/L15363_two_confined_power_counts/_index.md) | models_computation | proved | 0 |  |
+| L15364 | [local counts for confined powers](theory/models_computation/L15364_local_counts_for_confined_powers/_index.md) | models_computation | proved | 0 |  |
+| L15365 | [simultaneous sparse scales](theory/models_computation/tao_power_rate/L15365_simultaneous_sparse_scales/_index.md) | models_computation | proved | 0 |  |
+| L15366 | [joint syracuse decay](theory/models_computation/tao_power_rate/L15366_joint_syracuse_decay/_index.md) | models_computation | proved | 0 |  |
+| L15369 | [prescribed sparse moduli](theory/models_computation/tao_power_rate/L15369_prescribed_sparse_moduli/_index.md) | models_computation | proved | 0 |  |
+| L15370 | [random arrival profiles](theory/models_computation/tao_power_rate/L15370_random_arrival_profiles/_index.md) | models_computation | proved | 0 |  |
+| L15373 | [lag excess and denominators](theory/g0_cycles/L15373_lag_excess_and_denominators/_index.md) | g0_cycles | proved | 0 |  |
+| L15374 | [prime support at a peak](theory/g0_cycles/L15374_prime_support_at_a_peak/_index.md) | g0_cycles | proved | 0 |  |
+| L15375 | [multiplicative rank at every lag](theory/g0_cycles/L15375_multiplicative_rank_at_every_lag/_index.md) | g0_cycles | proved | 0 |  |
+| L15376 | [witt relation bound](theory/g0_cycles/L15376_witt_relation_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L15377 | [local marks in cycles](theory/g0_cycles/L15377_local_marks_in_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L15378 | [capacity of a parity observation](theory/models_computation/tao_power_rate/L15378_capacity_of_a_parity_observation/_index.md) | models_computation | proved | 0 |  |
+| L15379 | [count errors with an explicit deadline](theory/models_computation/tao_power_rate/L15379_count_errors_with_an_explicit_deadline/_index.md) | models_computation | proved | 0 |  |
+| L15380 | [resonances of integer stopping sums](theory/models_computation/tao_power_rate/L15380_resonances_of_integer_stopping_sums/_index.md) | models_computation | proved | 0 |  |
+| L15381 | [essential spectrum of the skew map](theory/models_computation/tao_power_rate/L15381_essential_spectrum_of_the_skew_map/_index.md) | models_computation | proved | 0 |  |
+| L15382 | [ternary rows and escape](theory/models_computation/tao_power_rate/L15382_ternary_rows_and_escape/_index.md) | models_computation | proved | 0 |  |
+| L15383 | [sharp crossings at cycle sites](theory/models_computation/tao_power_rate/L15383_sharp_crossings_at_cycle_sites/_index.md) | models_computation | proved | 0 |  |
+| L15386 | [effective polynomial comparison](theory/models_computation/tao_power_rate/L15386_effective_polynomial_comparison/_index.md) | models_computation | proved | 0 |  |
+| L15387 | [uniformity in prime lists](theory/models_computation/tao_power_rate/L15387_uniformity_in_prime_lists/_index.md) | models_computation | proved | 0 |  |
+| L15388 | [relative height and syracuse decay](theory/models_computation/tao_power_rate/L15388_relative_height_and_syracuse_decay/_index.md) | models_computation | proved | 0 |  |
+| L15389 | [periodic pieces of cycle depths](theory/g0_cycles/L15389_periodic_pieces_of_cycle_depths/_index.md) | g0_cycles | proved | 0 |  |
+| L15390 | [optimal meetings of translates](theory/models_computation/tao_power_rate/L15390_optimal_meetings_of_translates/_index.md) | models_computation | proved | 0 |  |
+| L15391 | [cycle denominators from short sums](theory/g0_cycles/L15391_cycle_denominators_from_short_sums/_index.md) | g0_cycles | proved | 0 |  |
+| L15400 | [prime orbit records](theory/models_computation/tao_power_rate/L15400_prime_orbit_records/_index.md) | models_computation | proved | 0 |  |
+| L15401 | [short intervals from sites](theory/models_computation/tao_power_rate/L15401_short_intervals_from_sites/_index.md) | models_computation | proved | 0 |  |
+| L15402 | [prime records in each odd class](theory/models_computation/tao_power_rate/L15402_prime_records_in_each_odd_class/_index.md) | models_computation | proved | 0 |  |
+| L15403 | [modular improvements at primes](theory/models_computation/tao_power_rate/L15403_modular_improvements_at_primes/_index.md) | models_computation | proved | 0 |  |
+| L15404 | [sieving orbit records](theory/models_computation/tao_power_rate/L15404_sieving_orbit_records/_index.md) | models_computation | proved | 0 |  |
+| L15405 | [balanced merging times in general bases](theory/models_computation/tao_power_rate/L15405_balanced_merging_times_in_general_bases/_index.md) | models_computation | proved | 0 |  |
+| L15406 | [growth of the affine coalescence metric](theory/models_computation/tao_power_rate/L15406_growth_of_the_affine_coalescence_metric/_index.md) | models_computation | proved | 0 |  |
+| L15407 | [affine distance from rational digits](theory/models_computation/tao_power_rate/L15407_affine_distance_from_rational_digits/_index.md) | models_computation | proved | 0 |  |
+| L15408 | [shortest affine pairs and neighbor bias](theory/models_computation/tao_power_rate/L15408_shortest_affine_pairs_and_neighbor_bias/_index.md) | models_computation | proved | 0 |  |
+| L15409 | [permanent disagreement at all shifts](theory/models_computation/tao_power_rate/L15409_permanent_disagreement_at_all_shifts/_index.md) | models_computation | proved | 0 |  |
+| L15410 | [oriented splits and lifetimes](theory/models_computation/tao_power_rate/L15410_oriented_splits_and_lifetimes/_index.md) | models_computation | proved | 0 |  |
+| L15411 | [meeting probabilities on two clocks](theory/models_computation/tao_power_rate/L15411_meeting_probabilities_on_two_clocks/_index.md) | models_computation | proved | 0 |  |
+| L15412 | [arrival times and meeting lags](theory/models_computation/tao_power_rate/L15412_arrival_times_and_meeting_lags/_index.md) | models_computation | proved | 0 |  |
+| L15413 | [binary length variation](theory/models_computation/tao_power_rate/L15413_binary_length_variation/_index.md) | models_computation | proved | 0 |  |
+| L15414 | [fractions at two moduli](theory/g0_cycles/L15414_fractions_at_two_moduli/_index.md) | g0_cycles | proved | 0 |  |
+| L15415 | [multipliers in rational intervals](theory/g0_cycles/L15415_multipliers_in_rational_intervals/_index.md) | g0_cycles | proved | 0 |  |
+| L15416 | [cycle gaps across denominators](theory/g0_cycles/L15416_cycle_gaps_across_denominators/_index.md) | g0_cycles | proved | 0 |  |
+| L15417 | [periods and reduced odd frequencies](theory/g0_cycles/L15417_periods_and_reduced_odd_frequencies/_index.md) | g0_cycles | proved | 0 |  |
+| L15418 | [cancellation after every prefix test](theory/g0_cycles/L15418_cancellation_after_every_prefix_test/_index.md) | g0_cycles | proved | 0 |  |
+| L15419 | [primitive pressure and critical selection](theory/g0_cycles/L15419_primitive_pressure_and_critical_selection/_index.md) | g0_cycles | proved | 0 |  |
+| L15420 | [the law of the balancing field](theory/g0_cycles/L15420_the_law_of_the_balancing_field/_index.md) | g0_cycles | proved | 0 |  |
+| L15421 | [exceptional horizons and all critical mixtures](theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index.md) | g0_cycles | proved | 0 |  |
+| L15422 | [moving subspace scales](theory/models_computation/L15422_moving_subspace_scales/_index.md) | models_computation | proved | 0 |  |
+| L15423 | [polynomial subspace intervals](theory/models_computation/L15423_polynomial_subspace_intervals/_index.md) | models_computation | proved | 0 |  |
+| L15424 | [parity distance and block edits](theory/g0_cycles/L15424_parity_distance_and_block_edits/_index.md) | g0_cycles | proved | 0 |  |
+| L15425 | [digit packing](theory/models_computation/L15425_digit_packing/_index.md) | models_computation | proved | 0 |  |
+| L15426 | [clusters of algebraic powers](theory/models_computation/tao_power_rate/L15426_clusters_of_algebraic_powers/_index.md) | models_computation | proved | 0 |  |
+| L15427 | [covering arbitrary phase targets](theory/models_computation/tao_power_rate/L15427_covering_arbitrary_phase_targets/_index.md) | models_computation | proved | 0 |  |
+| L15428 | [counting centered rational digits](theory/models_computation/tao_power_rate/L15428_counting_centered_rational_digits/_index.md) | models_computation | proved | 0 |  |
+| L15429 | [fourier peaks at salem bases](theory/models_computation/tao_power_rate/L15429_fourier_peaks_at_salem_bases/_index.md) | models_computation | proved | 0 |  |
+| L15430 | [weighted inverse counts at positive targets](theory/models_computation/tao_power_rate/L15430_weighted_inverse_counts_at_positive_targets/_index.md) | models_computation | proved | 0 |  |
+| L15431 | [sharp marginal ranges for inverse paths](theory/models_computation/tao_power_rate/L15431_sharp_marginal_ranges_for_inverse_paths/_index.md) | models_computation | proved | 0 |  |
+| L15432 | [inverse dimensions at every unit](theory/models_computation/tao_power_rate/L15432_inverse_dimensions_at_every_unit/_index.md) | models_computation | proved | 0 |  |
+| L15433 | [two bias thresholds at a fixed target](theory/models_computation/tao_power_rate/L15433_two_bias_thresholds_at_a_fixed_target/_index.md) | models_computation | proved | 0 |  |
+| L15434 | [peaks and tails of positive gap sums](theory/models_computation/tao_power_rate/L15434_peaks_and_tails_of_positive_gap_sums/_index.md) | models_computation | proved | 0 |  |
+| L15435 | [conditional moments of ternary offsets](theory/models_computation/tao_power_rate/L15435_conditional_moments_of_ternary_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15436 | [critical tails of biased offsets](theory/models_computation/tao_power_rate/L15436_critical_tails_of_biased_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15437 | [critical moments in two clocks](theory/models_computation/tao_power_rate/L15437_critical_moments_in_two_clocks/_index.md) | models_computation | proved | 0 |  |
+| L15438 | [odd cycle visits above three](theory/g0_cycles/L15438_odd_cycle_visits_above_three/_index.md) | g0_cycles | proved | 0 |  |
+| L15439 | [odd cycle stays up to four](theory/g0_cycles/L15439_odd_cycle_stays_up_to_four/_index.md) | g0_cycles | proved | 0 |  |
+| L15440 | [weighted projections of parity windows](theory/g2_divergence/L15440_weighted_projections_of_parity_windows/_index.md) | g2_divergence | proved | 0 |  |
+| L15441 | [cycle counts by logarithmic gap](theory/g0_cycles/L15441_cycle_counts_by_logarithmic_gap/_index.md) | g0_cycles | proved | 0 |  |
+| L15442 | [ternary poisson equation](theory/models_computation/tao_power_rate/L15442_ternary_poisson_equation/_index.md) | models_computation | proved | 0 |  |
+| L15443 | [finite poisson programs](theory/models_computation/tao_power_rate/L15443_finite_poisson_programs/_index.md) | models_computation | proved | 0 |  |
+| L15444 | [harmonic discrepancy in residue classes](theory/models_computation/tao_power_rate/L15444_harmonic_discrepancy_in_residue_classes/_index.md) | models_computation | proved | 0 |  |
+| L15445 | [largest groups at a moving exit](theory/models_computation/tao_power_rate/L15445_largest_groups_at_a_moving_exit/_index.md) | models_computation | proved | 0 |  |
+| L15446 | [projective determinant cover](theory/models_computation/L15446_projective_determinant_cover/_index.md) | models_computation | proved | 0 |  |
+| L15447 | [upper occupations before one](theory/models_computation/tao_power_rate/L15447_upper_occupations_before_one/_index.md) | models_computation | proved | 0 |  |
+| L15448 | [modular improvements in binary classes](theory/models_computation/tao_power_rate/L15448_modular_improvements_in_binary_classes/_index.md) | models_computation | proved | 0 |  |
+| L15449 | [visits cycles and escape from class counts](theory/models_computation/tao_power_rate/L15449_visits_cycles_and_escape_from_class_counts/_index.md) | models_computation | proved | 0 |  |
+| L15450 | [ordinary iterates from modular ranks](theory/models_computation/tao_power_rate/L15450_ordinary_iterates_from_modular_ranks/_index.md) | models_computation | proved | 0 |  |
+| L15451 | [marks at the first exit from a box](theory/models_computation/tao_power_rate/L15451_marks_at_the_first_exit_from_a_box/_index.md) | models_computation | proved | 0 |  |
+| L15452 | [local mass of first visit marks](theory/models_computation/tao_power_rate/L15452_local_mass_of_first_visit_marks/_index.md) | models_computation | proved | 0 |  |
+| L15453 | [fourier bands of terminal phases](theory/models_computation/tao_power_rate/L15453_fourier_bands_of_terminal_phases/_index.md) | models_computation | proved | 0 |  |
+| L15454 | [recovering an orbit from two dilations](theory/models_computation/tao_power_rate/L15454_recovering_an_orbit_from_two_dilations/_index.md) | models_computation | proved | 0 |  |
+| L15455 | [sampling many starts](theory/models_computation/tao_power_rate/L15455_sampling_many_starts/_index.md) | models_computation | proved | 0 |  |
+| L15456 | [splits of growing families](theory/models_computation/tao_power_rate/L15456_splits_of_growing_families/_index.md) | models_computation | proved | 0 |  |
+| L15457 | [low digits of the walsh sample](theory/models_computation/tao_power_rate/L15457_low_digits_of_the_walsh_sample/_index.md) | models_computation | proved | 0 |  |
+| L15458 | [counted agreement at two ages](theory/models_computation/tao_power_rate/L15458_counted_agreement_at_two_ages/_index.md) | models_computation | proved | 0 |  |
+| L15459 | [fractional bits and counted agreement](theory/models_computation/tao_power_rate/L15459_fractional_bits_and_counted_agreement/_index.md) | models_computation | proved | 0 |  |
+| L15460 | [fourier decay of first visit marks](theory/models_computation/tao_power_rate/L15460_fourier_decay_of_first_visit_marks/_index.md) | models_computation | proved | 0 |  |
+| L15461 | [entropy of ordinary sites](theory/models_computation/tao_power_rate/L15461_entropy_of_ordinary_sites/_index.md) | models_computation | proved | 0 |  |
+| L15462 | [counted agreement with biased bits](theory/models_computation/tao_power_rate/L15462_counted_agreement_with_biased_bits/_index.md) | models_computation | proved | 0 |  |
+| L15463 | [exact gauge of ternary sections](theory/models_computation/tao_power_rate/L15463_exact_gauge_of_ternary_sections/_index.md) | models_computation | proved | 0 |  |
+| L15464 | [predicting the fair inverse bits](theory/models_computation/tao_power_rate/L15464_predicting_the_fair_inverse_bits/_index.md) | models_computation | proved | 0 |  |
+| L15465 | [five prime covers of odd predecessors](theory/models_computation/tao_power_rate/L15465_five_prime_covers_of_odd_predecessors/_index.md) | models_computation | proved | 0 |  |
+| L15466 | [clusters of strict first arrivals](theory/models_computation/tao_power_rate/L15466_clusters_of_strict_first_arrivals/_index.md) | models_computation | proved | 0 |  |
+| L15467 | [harmonic sums and even departures](theory/g2_divergence/L15467_harmonic_sums_and_even_departures/_index.md) | g2_divergence | proved | 0 |  |
+| L15468 | [entropy in every ternary class](theory/models_computation/tao_power_rate/L15468_entropy_in_every_ternary_class/_index.md) | models_computation | proved | 0 |  |
+| L15469 | [harmonic sums in one octave](theory/models_computation/tao_power_rate/L15469_harmonic_sums_in_one_octave/_index.md) | models_computation | proved | 0 |  |
+| L15470 | [two scales for first repetitions](theory/g2_divergence/L15470_two_scales_for_first_repetitions/_index.md) | g2_divergence | proved | 0 |  |
+| L15471 | [prediction with sublinear memory](theory/models_computation/tao_power_rate/L15471_prediction_with_sublinear_memory/_index.md) | models_computation | proved | 0 |  |
+| L15472 | [height after a compressed prefix](theory/g2_divergence/L15472_height_after_a_compressed_prefix/_index.md) | g2_divergence | proved | 0 |  |
+| L15473 | [rational cost of a periodic suffix](theory/g2_divergence/L15473_rational_cost_of_a_periodic_suffix/_index.md) | g2_divergence | proved | 0 |  |
+| L15474 | [two factor inverse rows](theory/models_computation/tao_power_rate/L15474_two_factor_inverse_rows/_index.md) | models_computation | proved | 0 |  |
+| L15475 | [two shifts on the positive indices](theory/models_computation/tao_power_rate/L15475_two_shifts_on_the_positive_indices/_index.md) | models_computation | proved | 0 |  |
+| L15476 | [uniform rows below half entropy](theory/models_computation/tao_power_rate/L15476_uniform_rows_below_half_entropy/_index.md) | models_computation | proved | 0 |  |
+| L15477 | [moments of the conditional supremum](theory/models_computation/tao_power_rate/L15477_moments_of_the_conditional_supremum/_index.md) | models_computation | proved | 0 |  |
+| L15478 | [centered meromorphic radii](theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index.md) | g2_divergence | proved | 0 |  |
+| L15479 | [parity sums and remaining delay](theory/models_computation/tao_power_rate/L15479_parity_sums_and_remaining_delay/_index.md) | models_computation | proved | 0 |  |
+| L15480 | [exact level expansions at every root](theory/models_computation/tao_power_rate/L15480_exact_level_expansions_at_every_root/_index.md) | models_computation | proved | 0 |  |
+| L15481 | [leaf records on bias intervals](theory/models_computation/tao_power_rate/L15481_leaf_records_on_bias_intervals/_index.md) | models_computation | proved | 0 |  |
+| L15482 | [positive changes on a delayed path](theory/models_computation/tao_power_rate/L15482_positive_changes_on_a_delayed_path/_index.md) | models_computation | proved | 0 |  |
+| L15483 | [harmonic endpoint energy on an arc](theory/models_computation/tao_power_rate/L15483_harmonic_endpoint_energy_on_an_arc/_index.md) | models_computation | proved | 0 |  |
+| L15484 | [even times at oscillating density](theory/g2_divergence/gf/L15484_even_times_at_oscillating_density/_index.md) | g2_divergence | proved | 0 |  |
+| L15485 | [all period odd spread above three](theory/g0_cycles/L15485_all_period_odd_spread_above_three/_index.md) | g0_cycles | proved | 0 |  |
+| L15486 | [collective margin from return durations](theory/g0_cycles/L15486_collective_margin_from_return_durations/_index.md) | g0_cycles | proved | 0 |  |
+| L15487 | [differences of neighboring binary lengths](theory/models_computation/tao_power_rate/L15487_differences_of_neighboring_binary_lengths/_index.md) | models_computation | proved | 0 |  |
+| L15488 | [joint fourier law on a log octave](theory/models_computation/tao_power_rate/L15488_joint_fourier_law_on_a_log_octave/_index.md) | models_computation | proved | 0 |  |
+| L15489 | [counting one odd level on escape](theory/models_computation/tao_power_rate/L15489_counting_one_odd_level_on_escape/_index.md) | models_computation | proved | 0 |  |
+| L15490 | [binary lifts and visits to five](theory/models_computation/tao_power_rate/L15490_binary_lifts_and_visits_to_five/_index.md) | models_computation | proved | 0 |  |
+| L15491 | [resistance to a high boundary](theory/models_computation/tao_power_rate/L15491_resistance_to_a_high_boundary/_index.md) | models_computation | proved | 0 |  |
+| L15492 | [heat kernel and reflected limit](theory/models_computation/tao_power_rate/L15492_heat_kernel_and_reflected_limit/_index.md) | models_computation | proved | 0 |  |
+| L15493 | [descent in geometric progressions](theory/models_computation/tao_power_rate/L15493_descent_in_geometric_progressions/_index.md) | models_computation | proved | 0 |  |
+| L15494 | [cost of a prescribed start](theory/models_computation/tao_power_rate/L15494_cost_of_a_prescribed_start/_index.md) | models_computation | proved | 0 |  |
+| L15495 | [directed visits as ternary overlap](theory/models_computation/tao_power_rate/L15495_directed_visits_as_ternary_overlap/_index.md) | models_computation | proved | 0 |  |
+| L15496 | [approximate spectrum of weighted composition](theory/models_computation/tao_power_rate/L15496_approximate_spectrum_of_weighted_composition/_index.md) | models_computation | proved | 0 |  |
+| L15497 | [first hits on polynomial progressions](theory/models_computation/tao_power_rate/L15497_first_hits_on_polynomial_progressions/_index.md) | models_computation | proved | 0 |  |
+| L15498 | [optimal matching and nearest visitors](theory/models_computation/tao_power_rate/L15498_optimal_matching_and_nearest_visitors/_index.md) | models_computation | proved | 0 |  |
+| L15499 | [fixed distance bounds for odd spread](theory/g0_cycles/L15499_fixed_distance_bounds_for_odd_spread/_index.md) | g0_cycles | proved | 0 |  |
+| L15500 | [odd spread near four](theory/g0_cycles/L15500_odd_spread_near_four/_index.md) | g0_cycles | proved | 0 |  |
+| L15501 | [power sums under prefix restrictions](theory/models_computation/tao_power_rate/L15501_power_sums_under_prefix_restrictions/_index.md) | models_computation | proved | 0 |  |
+| L15502 | [cycles and escaping components](theory/g0_cycles/L15502_cycles_and_escaping_components/_index.md) | g0_cycles | proved | 0 |  |
+| L15503 | [total period at high odd density](theory/g0_cycles/L15503_total_period_at_high_odd_density/_index.md) | g0_cycles | proved | 0 |  |
+| L15504 | [adaptive slices for odd spread](theory/g0_cycles/L15504_adaptive_slices_for_odd_spread/_index.md) | g0_cycles | proved | 0 |  |
+| L15505 | [sharp range for parity continuations](theory/models_computation/tao_power_rate/L15505_sharp_range_for_parity_continuations/_index.md) | models_computation | proved | 0 |  |
+| L15507 | [the balancing field at the half exponent](theory/g0_cycles/L15507_the_balancing_field_at_the_half_exponent/_index.md) | g0_cycles | proved | 0 |  |
+| L15508 | [joint residues on rising words](theory/models_computation/tao_power_rate/L15508_joint_residues_on_rising_words/_index.md) | models_computation | proved | 0 |  |
+| L15509 | [rough endpoints and displacement](theory/models_computation/tao_power_rate/L15509_rough_endpoints_and_displacement/_index.md) | models_computation | proved | 0 |  |
+| L15510 | [prime counts at moving odd dates](theory/models_computation/tao_power_rate/L15510_prime_counts_at_moving_odd_dates/_index.md) | models_computation | proved | 0 |  |
+| L15511 | [joint excursions after sifting](theory/models_computation/tao_power_rate/L15511_joint_excursions_after_sifting/_index.md) | models_computation | proved | 0 |  |
+| L15512 | [denominators under sparse parity edits](theory/g0_cycles/L15512_denominators_under_sparse_parity_edits/_index.md) | g0_cycles | proved | 0 |  |
+| L15513 | [balanced edits and small denominators](theory/g0_cycles/L15513_balanced_edits_and_small_denominators/_index.md) | g0_cycles | proved | 0 |  |
+| L15514 | [primitive weight below the critical field](theory/g0_cycles/L15514_primitive_weight_below_the_critical_field/_index.md) | g0_cycles | proved | 0 |  |
+| L15516 | [odd return labels at a variable height](theory/models_computation/tao_power_rate/L15516_odd_return_labels_at_a_variable_height/_index.md) | models_computation | proved | 0 |  |
+| L15517 | [one character for two inverse sums](theory/models_computation/tao_power_rate/L15517_one_character_for_two_inverse_sums/_index.md) | models_computation | proved | 0 |  |
+| L15518 | [high moments on two frequency samples](theory/models_computation/tao_power_rate/L15518_high_moments_on_two_frequency_samples/_index.md) | models_computation | proved | 0 |  |
+| L15519 | [large values of limiting inverse sums](theory/models_computation/tao_power_rate/L15519_large_values_of_limiting_inverse_sums/_index.md) | models_computation | proved | 0 |  |
+| L15521 | [balanced harmonic sums for signed offsets](theory/models_computation/tao_power_rate/L15521_balanced_harmonic_sums_for_signed_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15522 | [balanced sine sums at rational centers](theory/models_computation/tao_power_rate/L15522_balanced_sine_sums_at_rational_centers/_index.md) | models_computation | proved | 0 |  |
+| L15523 | [adjacent dyadic grids](theory/models_computation/tao_power_rate/L15523_adjacent_dyadic_grids/_index.md) | models_computation | proved | 0 |  |
+| L15524 | [recovering the slope distribution](theory/models_computation/tao_power_rate/L15524_recovering_the_slope_distribution/_index.md) | models_computation | proved | 0 |  |
+| L15525 | [moving dyadic centers](theory/models_computation/tao_power_rate/L15525_moving_dyadic_centers/_index.md) | models_computation | proved | 0 |  |
+| L15526 | [moving cutoff for the next parity](theory/models_computation/tao_power_rate/L15526_moving_cutoff_for_the_next_parity/_index.md) | models_computation | proved | 0 |  |
+| L15527 | [positive weights on one balanced count](theory/models_computation/tao_power_rate/L15527_positive_weights_on_one_balanced_count/_index.md) | models_computation | proved | 0 |  |
+| L15528 | [signed differences of exponential labels](theory/g0_cycles/L15528_signed_differences_of_exponential_labels/_index.md) | g0_cycles | proved | 0 |  |
+| L15529 | [minimum growth at bounded odd spread](theory/g0_cycles/L15529_minimum_growth_at_bounded_odd_spread/_index.md) | g0_cycles | proved | 0 |  |
+| L15530 | [three halvings between odd sites](theory/g0_cycles/L15530_three_halvings_between_odd_sites/_index.md) | g0_cycles | proved | 0 |  |
+| L15532 | [convexity near odd spread four](theory/g0_cycles/L15532_convexity_near_odd_spread_four/_index.md) | g0_cycles | proved | 0 |  |
+| L15534 | [merging after prescribed bits](theory/models_computation/tao_power_rate/L15534_merging_after_prescribed_bits/_index.md) | models_computation | proved | 0 |  |
+| L15535 | [simultaneous strict visits in progressions](theory/models_computation/tao_power_rate/L15535_simultaneous_strict_visits_in_progressions/_index.md) | models_computation | proved | 0 |  |
+| L15536 | [minima at the first coefficient dip](theory/g0_cycles/L15536_minima_at_the_first_coefficient_dip/_index.md) | g0_cycles | proved | 0 |  |
+| L15537 | [cycle minima in a prescribed prefix](theory/g0_cycles/L15537_cycle_minima_in_a_prescribed_prefix/_index.md) | g0_cycles | proved | 0 |  |
+| L15538 | [forced cancellation in short extensions](theory/g0_cycles/L15538_forced_cancellation_in_short_extensions/_index.md) | g0_cycles | proved | 0 |  |
+| L15539 | [finite families of ternary overlaps](theory/models_computation/tao_power_rate/L15539_finite_families_of_ternary_overlaps/_index.md) | models_computation | proved | 0 |  |
+| L15540 | [affine images of a ternary gap law](theory/models_computation/tao_power_rate/L15540_affine_images_of_a_ternary_gap_law/_index.md) | models_computation | proved | 0 |  |
+| L15541 | [first arrivals in one ternary measure](theory/models_computation/tao_power_rate/L15541_first_arrivals_in_one_ternary_measure/_index.md) | models_computation | proved | 0 |  |
+| L15542 | [threshold counts of inverse maxima](theory/models_computation/tao_power_rate/L15542_threshold_counts_of_inverse_maxima/_index.md) | models_computation | proved | 0 |  |
+| L15543 | [profile of the meeting product](theory/models_computation/tao_power_rate/L15543_profile_of_the_meeting_product/_index.md) | models_computation | proved | 0 |  |
+| L15544 | [zeros of inverse offset counts](theory/models_computation/tao_power_rate/L15544_zeros_of_inverse_offset_counts/_index.md) | models_computation | proved | 0 |  |
+| L15545 | [cancellation in averages of affine sections](theory/models_computation/tao_power_rate/L15545_cancellation_in_averages_of_affine_sections/_index.md) | models_computation | proved | 0 |  |
+| L15546 | [gaussian correlations of block differences](theory/models_computation/tao_power_rate/L15546_gaussian_correlations_of_block_differences/_index.md) | models_computation | proved | 0 |  |
+| L15547 | [reflected series for a dyadic ray](theory/models_computation/tao_power_rate/L15547_reflected_series_for_a_dyadic_ray/_index.md) | models_computation | proved | 0 |  |
+| L15548 | [nonintegral sites of a dyadic lift](theory/models_computation/tao_power_rate/L15548_nonintegral_sites_of_a_dyadic_lift/_index.md) | models_computation | proved | 0 |  |
+| L15549 | [singleton columns of affine marks](theory/models_computation/tao_power_rate/L15549_singleton_columns_of_affine_marks/_index.md) | models_computation | proved | 0 |  |
+| L15550 | [reading binary marks from the high end](theory/models_computation/tao_power_rate/L15550_reading_binary_marks_from_the_high_end/_index.md) | models_computation | proved | 0 |  |
+| L15551 | [the cost of a message about low digits](theory/models_computation/tao_power_rate/L15551_the_cost_of_a_message_about_low_digits/_index.md) | models_computation | proved | 0 |  |
+| L15552 | [compensated first visit rows](theory/models_computation/tao_power_rate/L15552_compensated_first_visit_rows/_index.md) | models_computation | proved | 0 |  |
+| L15553 | [first visit rows on a moving orbit](theory/models_computation/tao_power_rate/L15553_first_visit_rows_on_a_moving_orbit/_index.md) | models_computation | proved | 0 |  |
+| L15554 | [interval moments of inverse weights](theory/models_computation/tao_power_rate/L15554_interval_moments_of_inverse_weights/_index.md) | models_computation | proved | 0 |  |
+| L15555 | [pointwise transfer and cycle entry](theory/models_computation/tao_power_rate/L15555_pointwise_transfer_and_cycle_entry/_index.md) | models_computation | proved | 0 |  |
+| L15556 | [ordered series of signed currents](theory/models_computation/tao_power_rate/L15556_ordered_series_of_signed_currents/_index.md) | models_computation | proved | 0 |  |
+| L15557 | [cost of crossing a cutoff](theory/models_computation/tao_power_rate/L15557_cost_of_crossing_a_cutoff/_index.md) | models_computation | proved | 0 |  |
+| L15558 | [meetings across one even step](theory/g2_divergence/L15558_meetings_across_one_even_step/_index.md) | g2_divergence | proved | 0 |  |
+| L15559 | [pairs of terminal phase laws](theory/models_computation/tao_power_rate/L15559_pairs_of_terminal_phase_laws/_index.md) | models_computation | proved | 0 |  |
+| L15561 | [lengths from comparable divisors](theory/g0_cycles/L15561_lengths_from_comparable_divisors/_index.md) | g0_cycles | proved | 0 |  |
+| L15562 | [counting lengths of sparse mixed words](theory/g0_cycles/L15562_counting_lengths_of_sparse_mixed_words/_index.md) | g0_cycles | proved | 0 |  |
+| L15564 | [odd spread and repeated differences](theory/g0_cycles/L15564_odd_spread_and_repeated_differences/_index.md) | g0_cycles | proved | 0 |  |
+| L15565 | [ternary relations on one word](theory/models_computation/tao_power_rate/L15565_ternary_relations_on_one_word/_index.md) | models_computation | proved | 0 |  |
+| L15566 | [late polynomials under growth](theory/models_computation/tao_power_rate/L15566_late_polynomials_under_growth/_index.md) | models_computation | proved | 0 |  |
+| L15567 | [polynomial identities through first descent](theory/models_computation/tao_power_rate/L15567_polynomial_identities_through_first_descent/_index.md) | models_computation | proved | 0 |  |
+| L15568 | [coefficient heights at separated sites](theory/models_computation/tao_power_rate/L15568_coefficient_heights_at_separated_sites/_index.md) | models_computation | proved | 0 |  |
+| L15569 | [prime directions through first descent](theory/models_computation/tao_power_rate/L15569_prime_directions_through_first_descent/_index.md) | models_computation | proved | 0 |  |
+| L15570 | [first returns from character correlations](theory/models_computation/tao_power_rate/L15570_first_returns_from_character_correlations/_index.md) | models_computation | proved | 0 |  |
+| L15571 | [logarithmic mass of shifted sites](theory/models_computation/tao_power_rate/L15571_logarithmic_mass_of_shifted_sites/_index.md) | models_computation | proved | 0 |  |
+| L15572 | [repeated factors after unit displacements](theory/g0_cycles/L15572_repeated_factors_after_unit_displacements/_index.md) | g0_cycles | proved | 0 |  |
+| L15573 | [denominators at a lag with few exceptions](theory/g0_cycles/L15573_denominators_at_a_lag_with_few_exceptions/_index.md) | g0_cycles | proved | 0 |  |
+| L15574 | [joint norm bound for mahler floors](theory/models_computation/L15574_joint_norm_bound_for_mahler_floors/_index.md) | models_computation | proved | 0 |  |
+| L15575 | [bilinear tests on ternary rows](theory/models_computation/tao_power_rate/L15575_bilinear_tests_on_ternary_rows/_index.md) | models_computation | proved | 0 |  |
+| L15576 | [weighted counts for two parity blocks](theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index.md) | models_computation | proved | 0 |  |
+| L15582 | [cancellation of prime powers at a lag](theory/g0_cycles/L15582_cancellation_of_prime_powers_at_a_lag/_index.md) | g0_cycles | proved | 0 |  |
+| L15583 | [ranks of ratios and peak sites](theory/g0_cycles/L15583_ranks_of_ratios_and_peak_sites/_index.md) | g0_cycles | proved | 0 |  |
+| L15584 | [rise groups in positive cycles](theory/g0_cycles/L15584_rise_groups_in_positive_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L15585 | [total excess of gap sums](theory/g0_cycles/L15585_total_excess_of_gap_sums/_index.md) | g0_cycles | proved | 0 |  |
+| L15588 | [terminal clock and site on odd grids](theory/models_computation/tao_power_rate/L15588_terminal_clock_and_site_on_odd_grids/_index.md) | models_computation | proved | 0 |  |
+| L15589 | [more ternary digits at first visit](theory/models_computation/tao_power_rate/L15589_more_ternary_digits_at_first_visit/_index.md) | models_computation | proved | 0 |  |
+| L15591 | [sharp width for strict arrivals](theory/models_computation/tao_power_rate/L15591_sharp_width_for_strict_arrivals/_index.md) | models_computation | proved | 0 |  |
+| L15595 | [pointwise mixing of parity numerators](theory/g0_cycles/L15595_pointwise_mixing_of_parity_numerators/_index.md) | g0_cycles | proved | 0 |  |
+| L15596 | [fourier extension for strict offsets](theory/models_computation/tao_power_rate/L15596_fourier_extension_for_strict_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15597 | [smooth counts and the minimum law](theory/models_computation/tao_power_rate/L15597_smooth_counts_and_the_minimum_law/_index.md) | models_computation | proved | 0 |  |
+| L15598 | [clock at rare odd sites](theory/models_computation/tao_power_rate/L15598_clock_at_rare_odd_sites/_index.md) | models_computation | proved | 0 |  |
+| L15599 | [fourier extension for the stationary pair](theory/models_computation/tao_power_rate/L15599_fourier_extension_for_the_stationary_pair/_index.md) | models_computation | proved | 0 |  |
+| L15600 | [cost of sparse edits to a mixed word](theory/g0_cycles/L15600_cost_of_sparse_edits_to_a_mixed_word/_index.md) | g0_cycles | proved | 0 |  |
+| L15601 | [counting states at bounded edit cost](theory/g0_cycles/L15601_counting_states_at_bounded_edit_cost/_index.md) | g0_cycles | proved | 0 |  |
+| L15610 | [coprime divisors at a prescribed ratio](theory/g0_cycles/L15610_coprime_divisors_at_a_prescribed_ratio/_index.md) | g0_cycles | proved | 0 |  |
+| L15611 | [edit costs at typical periods](theory/g0_cycles/L15611_edit_costs_at_typical_periods/_index.md) | g0_cycles | proved | 0 |  |
+| L15612 | [counts in three edit cost intervals](theory/g0_cycles/L15612_counts_in_three_edit_cost_intervals/_index.md) | g0_cycles | proved | 0 |  |
+| L15613 | [alternating edits and cycle counts](theory/g0_cycles/L15613_alternating_edits_and_cycle_counts/_index.md) | g0_cycles | proved | 0 |  |
+| L15620 | [rational limits at bounded edit distance](theory/g0_cycles/L15620_rational_limits_at_bounded_edit_distance/_index.md) | g0_cycles | proved | 0 |  |
+| L15621 | [cycle counts at integer and irrational costs](theory/g0_cycles/L15621_cycle_counts_at_integer_and_irrational_costs/_index.md) | g0_cycles | proved | 0 |  |
+| L15630 | [ballot heights and cycle phases](theory/models_computation/tao_power_rate/L15630_ballot_heights_and_cycle_phases/_index.md) | models_computation | proved | 0 |  |
+| L15631 | [tilted minima at one ballot height](theory/models_computation/tao_power_rate/L15631_tilted_minima_at_one_ballot_height/_index.md) | models_computation | proved | 0 |  |
+| L15632 | [first visit products on ballot paths](theory/models_computation/tao_power_rate/L15632_first_visit_products_on_ballot_paths/_index.md) | models_computation | proved | 0 |  |
+| L15633 | [delay moments at two ballot heights](theory/models_computation/tao_power_rate/L15633_delay_moments_at_two_ballot_heights/_index.md) | models_computation | proved | 0 |  |
+| L15634 | [the distribution of the decreasing terminal](theory/models_computation/tao_power_rate/L15634_the_distribution_of_the_decreasing_terminal/_index.md) | models_computation | proved | 0 |  |
+| L15635 | [deep vertices in the decreasing forest](theory/models_computation/tao_power_rate/L15635_deep_vertices_in_the_decreasing_forest/_index.md) | models_computation | proved | 0 |  |
+| L15636 | [reciprocal visits at a moving height](theory/models_computation/tao_power_rate/L15636_reciprocal_visits_at_a_moving_height/_index.md) | models_computation | proved | 0 |  |
+| L15637 | [recovering initial parity from late sites](theory/models_computation/tao_power_rate/L15637_recovering_initial_parity_from_late_sites/_index.md) | models_computation | proved | 0 |  |
+| L15638 | [ballot weights on exact terminal labels](theory/models_computation/tao_power_rate/L15638_ballot_weights_on_exact_terminal_labels/_index.md) | models_computation | proved | 0 |  |
+| L15639 | [parity at shifted record sites](theory/models_computation/tao_power_rate/L15639_parity_at_shifted_record_sites/_index.md) | models_computation | proved | 0 |  |
+| L15640 | [reflected counts with an odd budget](theory/models_computation/tao_power_rate/L15640_reflected_counts_with_an_odd_budget/_index.md) | models_computation | proved | 0 |  |
+| L15641 | [even layers at positive targets](theory/models_computation/tao_power_rate/L15641_even_layers_at_positive_targets/_index.md) | models_computation | proved | 0 |  |
+| L15642 | [signed order at the right endpoint](theory/models_computation/tao_power_rate/L15642_signed_order_at_the_right_endpoint/_index.md) | models_computation | proved | 0 |  |
+| L15643 | [one odd count for moving targets](theory/models_computation/tao_power_rate/L15643_one_odd_count_for_moving_targets/_index.md) | models_computation | proved | 0 |  |
+| L15644 | [signed endpoint masses at the central count](theory/models_computation/tao_power_rate/L15644_signed_endpoint_masses_at_the_central_count/_index.md) | models_computation | proved | 0 |  |
+| L15645 | [joint first crossings of a high level](theory/models_computation/tao_power_rate/L15645_joint_first_crossings_of_a_high_level/_index.md) | models_computation | proved | 0 |  |
+| L15646 | [reciprocal loss at a fixed shortcut time](theory/models_computation/tao_power_rate/L15646_reciprocal_loss_at_a_fixed_shortcut_time/_index.md) | models_computation | proved | 0 |  |
+| L15647 | [loss at a binary threshold](theory/models_computation/tao_power_rate/L15647_loss_at_a_binary_threshold/_index.md) | models_computation | proved | 0 |  |
+| L15648 | [moving binary thresholds](theory/models_computation/tao_power_rate/L15648_moving_binary_thresholds/_index.md) | models_computation | proved | 0 |  |
+| L15649 | [repeated differences above cubic height](theory/g0_cycles/L15649_repeated_differences_above_cubic_height/_index.md) | g0_cycles | proved | 0 |  |
+| L15650 | [signed records with unequal letter weights](theory/g0_cycles/L15650_signed_records_with_unequal_letter_weights/_index.md) | g0_cycles | proved | 0 |  |
+| L15651 | [hamming separation of shortcut cycles](theory/g0_cycles/L15651_hamming_separation_of_shortcut_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L15652 | [ballot counts at a fixed endpoint](theory/models_computation/tao_power_rate/L15652_ballot_counts_at_a_fixed_endpoint/_index.md) | models_computation | proved | 0 |  |
+| L15653 | [parity at a prescribed odd count](theory/models_computation/tao_power_rate/L15653_parity_at_a_prescribed_odd_count/_index.md) | models_computation | proved | 0 |  |
+| L15654 | [strict returns and the sum of periods](theory/models_computation/tao_power_rate/L15654_strict_returns_and_the_sum_of_periods/_index.md) | models_computation | proved | 0 |  |
+| L15655 | [signed order on ternary grids](theory/models_computation/tao_power_rate/L15655_signed_order_on_ternary_grids/_index.md) | models_computation | proved | 0 |  |
+| L15656 | [parity in strict inverse rows](theory/models_computation/tao_power_rate/L15656_parity_in_strict_inverse_rows/_index.md) | models_computation | proved | 0 |  |
+| L15657 | [signed height thresholds](theory/models_computation/tao_power_rate/L15657_signed_height_thresholds/_index.md) | models_computation | proved | 0 |  |
+| L15658 | [two parity signs at the central count](theory/models_computation/tao_power_rate/L15658_two_parity_signs_at_the_central_count/_index.md) | models_computation | proved | 0 |  |
+| L15659 | [record histories of the odd count](theory/models_computation/tao_power_rate/L15659_record_histories_of_the_odd_count/_index.md) | models_computation | proved | 0 |  |
+| L15660 | [tripling and staggered offsets](theory/models_computation/tao_power_rate/L15660_tripling_and_staggered_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15661 | [agreement along powers of three](theory/models_computation/tao_power_rate/L15661_agreement_along_powers_of_three/_index.md) | models_computation | proved | 0 |  |
+| L15662 | [offsets meeting a fixed ray](theory/models_computation/tao_power_rate/L15662_offsets_meeting_a_fixed_ray/_index.md) | models_computation | proved | 0 |  |
+| L15663 | [clocks along powers of three](theory/models_computation/tao_power_rate/L15663_clocks_along_powers_of_three/_index.md) | models_computation | proved | 0 |  |
+| L15664 | [nearest exact inverse](theory/models_computation/tao_power_rate/L15664_nearest_exact_inverse/_index.md) | models_computation | proved | 0 |  |
+| L15665 | [even starts in exceptional inverse rows](theory/models_computation/tao_power_rate/L15665_even_starts_in_exceptional_inverse_rows/_index.md) | models_computation | proved | 0 |  |
+| L15666 | [mixed moduli at small odd frequency](theory/models_computation/tao_power_rate/L15666_mixed_moduli_at_small_odd_frequency/_index.md) | models_computation | proved | 0 |  |
+| L15667 | [time frequencies at fixed ternary precision](theory/models_computation/tao_power_rate/L15667_time_frequencies_at_fixed_ternary_precision/_index.md) | models_computation | proved | 0 |  |
+| L15668 | [fourth moment for the exponential rank profile](theory/g0_cycles/L15668_fourth_moment_for_the_exponential_rank_profile/_index.md) | g0_cycles | proved | 0 |  |
+| L15691 | [paired incoming parents](theory/models_computation/tao_power_rate/L15691_paired_incoming_parents/_index.md) | models_computation | proved | 0 |  |
+| L15694 | [adjacent odd counts at one date](theory/models_computation/tao_power_rate/L15694_adjacent_odd_counts_at_one_date/_index.md) | models_computation | proved | 0 |  |
+| L15695 | [three densities from two odd counts](theory/models_computation/tao_power_rate/L15695_three_densities_from_two_odd_counts/_index.md) | models_computation | proved | 0 |  |
+| L15696 | [positive suffixes on a balanced count](theory/models_computation/tao_power_rate/L15696_positive_suffixes_on_a_balanced_count/_index.md) | models_computation | proved | 0 |  |
+| L15712 | [moving trits and sparse lists](theory/models_computation/tao_power_rate/L15712_moving_trits_and_sparse_lists/_index.md) | models_computation | proved | 0 |  |
+| L15713 | [recovering odd histories and counting sources](theory/models_computation/tao_power_rate/L15713_recovering_odd_histories_and_counting_sources/_index.md) | models_computation | proved | 0 |  |
+| L15731 | [ternary fourier bounds at every real value](theory/models_computation/tao_power_rate/L15731_ternary_fourier_bounds_at_every_real_value/_index.md) | models_computation | proved | 0 |  |
+| L15732 | [projection costs for parity cubes](theory/g2_divergence/L15732_projection_costs_for_parity_cubes/_index.md) | g2_divergence | proved | 0 |  |
+| L15735 | [inverse gap recovery and trit entropy](theory/models_computation/tao_power_rate/L15735_inverse_gap_recovery_and_trit_entropy/_index.md) | models_computation | proved | 0 |  |
+| L15736 | [classes with omitted terminal trits](theory/models_computation/tao_power_rate/L15736_classes_with_omitted_terminal_trits/_index.md) | models_computation | proved | 0 |  |
+| L15737 | [entropy across the gap threshold](theory/models_computation/tao_power_rate/L15737_entropy_across_the_gap_threshold/_index.md) | models_computation | proved | 0 |  |
+| L15739 | [denominators at small total excess](theory/g0_cycles/L15739_denominators_at_small_total_excess/_index.md) | g0_cycles | proved | 0 |  |
+| L15752 | [cost of sources on parity words](theory/models_computation/tao_power_rate/L15752_cost_of_sources_on_parity_words/_index.md) | models_computation | proved | 0 |  |
+| L15753 | [one more bit at a fixed target](theory/models_computation/tao_power_rate/L15753_one_more_bit_at_a_fixed_target/_index.md) | models_computation | proved | 0 |  |
+| L15763 | [entropy of parallel binary windows](theory/models_computation/tao_power_rate/L15763_entropy_of_parallel_binary_windows/_index.md) | models_computation | proved | 0 |  |
+| L15764 | [parity automata and cycle rank](theory/g0_cycles/L15764_parity_automata_and_cycle_rank/_index.md) | g0_cycles | proved | 0 |  |
+| L15768 | [three blocks of binary digits](theory/models_computation/tao_power_rate/L15768_three_blocks_of_binary_digits/_index.md) | models_computation | proved | 0 |  |
+| L15769 | [rapid arrivals with sparse changes](theory/models_computation/tao_power_rate/L15769_rapid_arrivals_with_sparse_changes/_index.md) | models_computation | proved | 0 |  |
+| L15780 | [inverse gap classes](theory/models_computation/tao_power_rate/L15780_inverse_gap_classes/_index.md) | models_computation | proved | 0 |  |
+| L15781 | [restricted parity windows](theory/models_computation/tao_power_rate/L15781_restricted_parity_windows/_index.md) | models_computation | proved | 0 |  |
+| L15782 | [two observations after shared bits](theory/models_computation/tao_power_rate/L15782_two_observations_after_shared_bits/_index.md) | models_computation | proved | 0 |  |
+| L15783 | [first visits at matching scales](theory/models_computation/tao_power_rate/L15783_first_visits_at_matching_scales/_index.md) | models_computation | proved | 0 |  |
+| L15784 | [smooth multipliers at first visits](theory/models_computation/tao_power_rate/L15784_smooth_multipliers_at_first_visits/_index.md) | models_computation | proved | 0 |  |
+| L15785 | [finite time separation of affine paths](theory/models_computation/tao_power_rate/L15785_finite_time_separation_of_affine_paths/_index.md) | models_computation | proved | 0 |  |
+| L15786 | [least distance at a translation height](theory/models_computation/tao_power_rate/L15786_least_distance_at_a_translation_height/_index.md) | models_computation | proved | 0 |  |
+| L15787 | [translations at bounded relative cost](theory/models_computation/tao_power_rate/L15787_translations_at_bounded_relative_cost/_index.md) | models_computation | proved | 0 |  |
+| L15788 | [first count ties at large degree](theory/models_computation/tao_power_rate/L15788_first_count_ties_at_large_degree/_index.md) | models_computation | proved | 0 |  |
+| L15789 | [affine maps near the least distance](theory/models_computation/tao_power_rate/L15789_affine_maps_near_the_least_distance/_index.md) | models_computation | proved | 0 |  |
+| L15790 | [agreement at one date for translates](theory/models_computation/tao_power_rate/L15790_agreement_at_one_date_for_translates/_index.md) | models_computation | proved | 0 |  |
+| L15791 | [a fair word for fixed lists of shifts](theory/models_computation/tao_power_rate/L15791_a_fair_word_for_fixed_lists_of_shifts/_index.md) | models_computation | proved | 0 |  |
+| L15792 | [positive first integers on inverse paths](theory/models_computation/tao_power_rate/L15792_positive_first_integers_on_inverse_paths/_index.md) | models_computation | proved | 0 |  |
+| L15793 | [negative gap and the first integer](theory/models_computation/tao_power_rate/L15793_negative_gap_and_the_first_integer/_index.md) | models_computation | proved | 0 |  |
+| L15794 | [joint first integers on ternary grids](theory/models_computation/tao_power_rate/L15794_joint_first_integers_on_ternary_grids/_index.md) | models_computation | proved | 0 |  |
+| L15795 | [joint predictions at ternary dates](theory/models_computation/tao_power_rate/L15795_joint_predictions_at_ternary_dates/_index.md) | models_computation | proved | 0 |  |
+| L15796 | [hausdorff measure of a split](theory/models_computation/tao_power_rate/L15796_hausdorff_measure_of_a_split/_index.md) | models_computation | proved | 0 |  |
+| L15797 | [occupation on a split component](theory/models_computation/tao_power_rate/L15797_occupation_on_a_split_component/_index.md) | models_computation | proved | 0 |  |
+| L15798 | [reflected paths on an oriented split](theory/models_computation/tao_power_rate/L15798_reflected_paths_on_an_oriented_split/_index.md) | models_computation | proved | 0 |  |
+| L15799 | [split paths from integer and inverse samples](theory/models_computation/tao_power_rate/L15799_split_paths_from_integer_and_inverse_samples/_index.md) | models_computation | proved | 0 |  |
+| L15800 | [distribution of first site masses](theory/models_computation/tao_power_rate/L15800_distribution_of_first_site_masses/_index.md) | models_computation | proved | 0 |  |
+| L15801 | [optimal sampling of first entries](theory/models_computation/tao_power_rate/L15801_optimal_sampling_of_first_entries/_index.md) | models_computation | proved | 0 |  |
+| L15802 | [first entries with prescribed weights](theory/models_computation/tao_power_rate/L15802_first_entries_with_prescribed_weights/_index.md) | models_computation | proved | 0 |  |
+| L15803 | [first sites on selected odd progressions](theory/models_computation/tao_power_rate/L15803_first_sites_on_selected_odd_progressions/_index.md) | models_computation | proved | 0 |  |
+| L15804 | [first site collisions at signed offsets](theory/models_computation/tao_power_rate/L15804_first_site_collisions_at_signed_offsets/_index.md) | models_computation | proved | 0 |  |
+| L15805 | [noisy first sites on prescribed phase grids](theory/models_computation/tao_power_rate/L15805_noisy_first_sites_on_prescribed_phase_grids/_index.md) | models_computation | proved | 0 |  |
+| L15806 | [entropy of weighted orbit sums](theory/models_computation/tao_power_rate/L15806_entropy_of_weighted_orbit_sums/_index.md) | models_computation | proved | 0 |  |
+| L15807 | [entropy of products on odd segments](theory/models_computation/tao_power_rate/L15807_entropy_of_products_on_odd_segments/_index.md) | models_computation | proved | 0 |  |
+| L15808 | [equal sums on many polynomial orbit segments](theory/models_computation/tao_power_rate/L15808_equal_sums_on_many_polynomial_orbit_segments/_index.md) | models_computation | proved | 0 |  |
+| L15809 | [metric pair counts on sampled orbits](theory/models_computation/tao_power_rate/L15809_metric_pair_counts_on_sampled_orbits/_index.md) | models_computation | proved | 0 |  |
+| L15810 | [metric pair counts for real polynomials](theory/models_computation/tao_power_rate/L15810_metric_pair_counts_for_real_polynomials/_index.md) | models_computation | proved | 0 |  |
+| L15811 | [affine images and directed visits](theory/models_computation/tao_power_rate/L15811_affine_images_and_directed_visits/_index.md) | models_computation | proved | 0 |  |
+| L15812 | [affine images of independent inverse codes](theory/models_computation/tao_power_rate/L15812_affine_images_of_independent_inverse_codes/_index.md) | models_computation | proved | 0 |  |
+| L15813 | [sums of affine overlaps](theory/models_computation/tao_power_rate/L15813_sums_of_affine_overlaps/_index.md) | models_computation | proved | 0 |  |
+| L15814 | [entropy of random polynomial images](theory/models_computation/tao_power_rate/L15814_entropy_of_random_polynomial_images/_index.md) | models_computation | proved | 0 |  |
+| L15815 | [polynomial images of finite gap classes](theory/models_computation/tao_power_rate/L15815_polynomial_images_of_finite_gap_classes/_index.md) | models_computation | proved | 0 |  |
+| L15816 | [algebraic dependence of two inverse codes](theory/models_computation/tao_power_rate/L15816_algebraic_dependence_of_two_inverse_codes/_index.md) | models_computation | proved | 0 |  |
+| L15817 | [rational patterns in positive sets](theory/models_computation/tao_power_rate/L15817_rational_patterns_in_positive_sets/_index.md) | models_computation | proved | 0 |  |
+| L15818 | [matching paths with a choice of clock](theory/g0_cycles/L15818_matching_paths_with_a_choice_of_clock/_index.md) | g0_cycles | proved | 0 |  |
+| L15819 | [separate references for marked intervals](theory/g0_cycles/L15819_separate_references_for_marked_intervals/_index.md) | g0_cycles | proved | 0 |  |
+| L15820 | [common disagreement sets for rotations](theory/g0_cycles/L15820_common_disagreement_sets_for_rotations/_index.md) | g0_cycles | proved | 0 |  |
+| L15821 | [cost of periodic pieces](theory/g0_cycles/L15821_cost_of_periodic_pieces/_index.md) | g0_cycles | proved | 0 |  |
+| L15822 | [inverse distances over all rotations](theory/g0_cycles/L15822_inverse_distances_over_all_rotations/_index.md) | g0_cycles | proved | 0 |  |
+| L15823 | [residues of offsets times the odd count](theory/g0_cycles/L15823_residues_of_offsets_times_the_odd_count/_index.md) | g0_cycles | proved | 0 |  |
+| L15824 | [cycle multiplicities near predicted lines](theory/g0_cycles/L15824_cycle_multiplicities_near_predicted_lines/_index.md) | g0_cycles | proved | 0 |  |
+| L15850 | [offsets at every power of four](theory/models_computation/tao_power_rate/L15850_offsets_at_every_power_of_four/_index.md) | models_computation | proved | 0 |  |
+| L15851 | [disagreements at two fixed centers](theory/models_computation/tao_power_rate/L15851_disagreements_at_two_fixed_centers/_index.md) | models_computation | proved | 0 |  |
+| L15852 | [finite agreement classes on a power ray](theory/models_computation/tao_power_rate/L15852_finite_agreement_classes_on_a_power_ray/_index.md) | models_computation | proved | 0 |  |
+| L15853 | [central trits of a signed cut](theory/models_computation/tao_power_rate/L15853_central_trits_of_a_signed_cut/_index.md) | models_computation | proved | 0 |  |
+| L15854 | [one more trit at reflected arrivals](theory/models_computation/tao_power_rate/L15854_one_more_trit_at_reflected_arrivals/_index.md) | models_computation | proved | 0 |  |
+| L15855 | [left intervals at dyadic cuts](theory/models_computation/tao_power_rate/L15855_left_intervals_at_dyadic_cuts/_index.md) | models_computation | proved | 0 |  |
+| L15856 | [prime tests by first visits](theory/models_computation/tao_power_rate/L15856_prime_tests_by_first_visits/_index.md) | models_computation | proved | 0 |  |
+| L15857 | [jumps of the lifted count](theory/models_computation/tao_power_rate/L15857_jumps_of_the_lifted_count/_index.md) | models_computation | proved | 0 |  |
+| L15858 | [record costs and odd count tails](theory/models_computation/tao_power_rate/L15858_record_costs_and_odd_count_tails/_index.md) | models_computation | proved | 0 |  |
+| L15859 | [tilted records and logarithmic stopping](theory/models_computation/tao_power_rate/L15859_tilted_records_and_logarithmic_stopping/_index.md) | models_computation | proved | 0 |  |
+| L15860 | [component masses from selected binary losses](theory/models_computation/tao_power_rate/L15860_component_masses_from_selected_binary_losses/_index.md) | models_computation | proved | 0 |  |
+| L15861 | [individual jumps at binary thresholds](theory/models_computation/tao_power_rate/L15861_individual_jumps_at_binary_thresholds/_index.md) | models_computation | proved | 0 |  |
+| L15862 | [positive approximation of binary loss](theory/models_computation/tao_power_rate/L15862_positive_approximation_of_binary_loss/_index.md) | models_computation | proved | 0 |  |
+| L15863 | [angular differences of binary loss](theory/models_computation/tao_power_rate/L15863_angular_differences_of_binary_loss/_index.md) | models_computation | proved | 0 |  |
+| L15864 | [directed rotations of binary crossings](theory/models_computation/tao_power_rate/L15864_directed_rotations_of_binary_crossings/_index.md) | models_computation | proved | 0 |  |
+| L15865 | [one binary level at binomial scale](theory/models_computation/tao_power_rate/L15865_one_binary_level_at_binomial_scale/_index.md) | models_computation | proved | 0 |  |
+| L15866 | [cumulative and relative binary losses](theory/models_computation/tao_power_rate/L15866_cumulative_and_relative_binary_losses/_index.md) | models_computation | proved | 0 |  |
+| L15867 | [moderate ballot heights](theory/models_computation/tao_power_rate/L15867_moderate_ballot_heights/_index.md) | models_computation | proved | 0 |  |
+| L15868 | [linear ballot heights](theory/models_computation/tao_power_rate/L15868_linear_ballot_heights/_index.md) | models_computation | proved | 0 |  |
+| L15869 | [parent sizes on escaping records](theory/models_computation/tao_power_rate/L15869_parent_sizes_on_escaping_records/_index.md) | models_computation | proved | 0 |  |
+| L15870 | [component masses at large terminal cutoffs](theory/models_computation/tao_power_rate/L15870_component_masses_at_large_terminal_cutoffs/_index.md) | models_computation | proved | 0 |  |
+| L15871 | [large odd terminals and their successors](theory/models_computation/tao_power_rate/L15871_large_odd_terminals_and_their_successors/_index.md) | models_computation | proved | 0 |  |
+| L15872 | [record histories at irregular cuts](theory/models_computation/tao_power_rate/L15872_record_histories_at_irregular_cuts/_index.md) | models_computation | proved | 0 |  |
+| L15873 | [dyck representatives at one depth](theory/models_computation/tao_power_rate/L15873_dyck_representatives_at_one_depth/_index.md) | models_computation | proved | 0 |  |
+| L15874 | [prescribed inverse gaps at one depth](theory/models_computation/tao_power_rate/L15874_prescribed_inverse_gaps_at_one_depth/_index.md) | models_computation | proved | 0 |  |
+| L15875 | [first active powers and vertical frequencies](theory/models_computation/tao_power_rate/L15875_first_active_powers_and_vertical_frequencies/_index.md) | models_computation | proved | 0 |  |
+| L15876 | [second order ballot means](theory/models_computation/tao_power_rate/L15876_second_order_ballot_means/_index.md) | models_computation | proved | 0 |  |
+| L15877 | [signed ballot means before descent](theory/models_computation/tao_power_rate/L15877_signed_ballot_means_before_descent/_index.md) | models_computation | proved | 0 |  |
+| L15878 | [fixed ballot heights at the critical size](theory/models_computation/tao_power_rate/L15878_fixed_ballot_heights_at_the_critical_size/_index.md) | models_computation | proved | 0 |  |
+| L15879 | [strict returns and discounted delay](theory/models_computation/tao_power_rate/L15879_strict_returns_and_discounted_delay/_index.md) | models_computation | proved | 0 |  |
+| L15880 | [repeated differences on separate odd paths](theory/g0_cycles/L15880_repeated_differences_on_separate_odd_paths/_index.md) | g0_cycles | proved | 0 |  |
+| L15881 | [longer radius for the exponential rank profile](theory/g0_cycles/L15881_longer_radius_for_the_exponential_rank_profile/_index.md) | g0_cycles | proved | 0 |  |
+| L15882 | [short rank intervals from an auxiliary mean](theory/g0_cycles/L15882_short_rank_intervals_from_an_auxiliary_mean/_index.md) | g0_cycles | proved | 0 |  |
+| L15883 | [signed targets and shapes on short arcs](theory/g0_cycles/L15883_signed_targets_and_shapes_on_short_arcs/_index.md) | g0_cycles | proved | 0 |  |
+| L15884 | [reversed excursions and a narrow interval](theory/models_computation/tao_power_rate/L15884_reversed_excursions_and_a_narrow_interval/_index.md) | models_computation | proved | 0 |  |
+| L15885 | [odd residues and simultaneous denominators](theory/models_computation/tao_power_rate/L15885_odd_residues_and_simultaneous_denominators/_index.md) | models_computation | proved | 0 |  |
+| L15886 | [a fourier test of completed heights](theory/models_computation/tao_power_rate/L15886_a_fourier_test_of_completed_heights/_index.md) | models_computation | proved | 0 |  |
+| L15887 | [odd excess in every ternary class](theory/models_computation/tao_power_rate/L15887_odd_excess_in_every_ternary_class/_index.md) | models_computation | proved | 0 |  |
+| L15888 | [total period below half odd density](theory/g0_cycles/L15888_total_period_below_half_odd_density/_index.md) | g0_cycles | proved | 0 |  |
+| L15889 | [denominator series for positive cycles](theory/g0_cycles/L15889_denominator_series_for_positive_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L15890 | [parity mismatches at reduced orders](theory/g0_cycles/L15890_parity_mismatches_at_reduced_orders/_index.md) | g0_cycles | proved | 0 |  |
+| L15891 | [parity alignments with consecutive lags](theory/g0_cycles/L15891_parity_alignments_with_consecutive_lags/_index.md) | g0_cycles | proved | 0 |  |
+| L15892 | [witness gaps and disjoint translates](theory/g0_cycles/L15892_witness_gaps_and_disjoint_translates/_index.md) | g0_cycles | proved | 0 |  |
+| L15893 | [witness times near the largest odd site](theory/g0_cycles/L15893_witness_times_near_the_largest_odd_site/_index.md) | g0_cycles | proved | 0 |  |
+| L15894 | [signed short ranges of linked powers](theory/models_computation/tao_power_rate/L15894_signed_short_ranges_of_linked_powers/_index.md) | models_computation | proved | 0 |  |
+| L15895 | [shapes with one restricted side](theory/g0_cycles/L15895_shapes_with_one_restricted_side/_index.md) | g0_cycles | proved | 0 |  |
+| L15896 | [shapes with a small side](theory/g0_cycles/L15896_shapes_with_a_small_side/_index.md) | g0_cycles | proved | 0 |  |
+| L15897 | [moving cutoffs for the terminal loss](theory/models_computation/tao_power_rate/L15897_moving_cutoffs_for_the_terminal_loss/_index.md) | models_computation | proved | 0 |  |
+| L15898 | [time differences of binary loss](theory/models_computation/tao_power_rate/L15898_time_differences_of_binary_loss/_index.md) | models_computation | proved | 0 |  |
+| L15899 | [height thresholds on sifted progressions](theory/models_computation/tao_power_rate/L15899_height_thresholds_on_sifted_progressions/_index.md) | models_computation | proved | 0 |  |
+| L15909 | [rational cycles at fixed moduli](theory/g0_cycles/L15909_rational_cycles_at_fixed_moduli/_index.md) | g0_cycles | proved | 0 |  |
+| L15910 | [odd marks and residue peaks](theory/g0_cycles/L15910_odd_marks_and_residue_peaks/_index.md) | g0_cycles | proved | 0 |  |
+| L15911 | [smooth endpoints at fixed lag](theory/g1_tower/L15911_smooth_endpoints_at_fixed_lag/_index.md) | g1_tower | proved | 0 |  |
+| L15912 | [prime factors of the raw cycle denominator](theory/g0_cycles/L15912_prime_factors_of_the_raw_cycle_denominator/_index.md) | g0_cycles | proved | 0 |  |
+| L15920 | [first repeated parity words](theory/models_computation/tao_power_rate/L15920_first_repeated_parity_words/_index.md) | models_computation | proved | 0 |  |
+| L15922 | [guarded disagreements and outgoing weight](theory/models_computation/tao_power_rate/L15922_guarded_disagreements_and_outgoing_weight/_index.md) | models_computation | proved | 0 |  |
+| L15924 | [repeated words and two meeting clocks](theory/models_computation/tao_power_rate/L15924_repeated_words_and_two_meeting_clocks/_index.md) | models_computation | proved | 0 |  |
+| L15926 | [long blocks and odd cycle spread](theory/models_computation/tao_power_rate/L15926_long_blocks_and_odd_cycle_spread/_index.md) | models_computation | proved | 0 |  |
+| L15927 | [spacing at cycle crossings](theory/g0_cycles/L15927_spacing_at_cycle_crossings/_index.md) | g0_cycles | proved | 0 |  |
+| L15931 | [ranks of digits and shifted floors](theory/models_computation/tao_power_rate/L15931_ranks_of_digits_and_shifted_floors/_index.md) | models_computation | proved | 0 |  |
+| L15936 | [copying dates at the least minimizer](theory/models_computation/tao_power_rate/L15936_copying_dates_at_the_least_minimizer/_index.md) | models_computation | proved | 0 |  |
+| L15937 | [sparse relations on finite plateaus](theory/g1_tower/L15937_sparse_relations_on_finite_plateaus/_index.md) | g1_tower | proved | 0 |  |
+| L15938 | [births and retired minima](theory/models_computation/tao_power_rate/L15938_births_and_retired_minima/_index.md) | models_computation | proved | 0 |  |
+| L15942 | [rotations of closed visitor sets](theory/models_computation/tao_power_rate/L15942_rotations_of_closed_visitor_sets/_index.md) | models_computation | proved | 0 |  |
+| L15943 | [low frequencies of many odd counts](theory/models_computation/tao_power_rate/L15943_low_frequencies_of_many_odd_counts/_index.md) | models_computation | proved | 0 |  |
+| L15944 | [sparse counts at a change of depth](theory/g1_tower/L15944_sparse_counts_at_a_change_of_depth/_index.md) | g1_tower | proved | 0 |  |
+| L15945 | [plateau bands and repeated contexts](theory/g1_tower/L15945_plateau_bands_and_repeated_contexts/_index.md) | g1_tower | proved | 0 |  |
+| L15946 | [switches at finite inverse minima](theory/models_computation/tao_power_rate/L15946_switches_at_finite_inverse_minima/_index.md) | models_computation | proved | 0 |  |
+| L15949 | [rotations of first visit errors](theory/models_computation/tao_power_rate/L15949_rotations_of_first_visit_errors/_index.md) | models_computation | proved | 0 |  |
+| L15950 | [discounted costs between odd runs](theory/models_computation/tao_power_rate/L15950_discounted_costs_between_odd_runs/_index.md) | models_computation | proved | 0 |  |
+| L15951 | [counts at fixed prime support](theory/g0_cycles/L15951_counts_at_fixed_prime_support/_index.md) | g0_cycles | proved | 0 |  |
+| L15965 | [cosine peaks near rational anchors](theory/g0_cycles/L15965_cosine_peaks_near_rational_anchors/_index.md) | g0_cycles | proved | 0 |  |
+| L15966 | [the fourier cost of cycle majorants](theory/g0_cycles/L15966_the_fourier_cost_of_cycle_majorants/_index.md) | g0_cycles | proved | 0 |  |
+| L15976 | [four level winners and switches](theory/models_computation/tao_power_rate/L15976_four_level_winners_and_switches/_index.md) | models_computation | proved | 0 |  |
+| L15977 | [competitors for permanent odd winners](theory/models_computation/tao_power_rate/L15977_competitors_for_permanent_odd_winners/_index.md) | models_computation | proved | 0 |  |
+| L15978 | [duration deficit at unit targets](theory/models_computation/tao_power_rate/L15978_duration_deficit_at_unit_targets/_index.md) | models_computation | proved | 0 |  |
+| L15979 | [squared logarithm duration deficit](theory/models_computation/tao_power_rate/L15979_squared_logarithm_duration_deficit/_index.md) | models_computation | proved | 0 |  |
+| L16001 | [arc energies](theory/models_computation/tao_power_rate/L16001_arc_energies/_index.md) | models_computation | proved | 0 |  |
+| L16002 | [dispersion history](theory/models_computation/tao_power_rate/L16002_dispersion_history/_index.md) | models_computation | proved | 0 |  |
+| L16003 | [balanced additive joinings](theory/models_computation/tao_power_rate/L16003_balanced_additive_joinings/_index.md) | models_computation | proved | 0 |  |
+| L16004 | [dislocation and clearing](theory/g0_cycles/L16004_dislocation_and_clearing/_index.md) | g0_cycles | proved | 0 |  |
+| L16005 | [crossing energy rotation](theory/models_computation/tao_power_rate/L16005_crossing_energy_rotation/_index.md) | models_computation | proved | 0 |  |
+| L16006 | [cycle ceiling](theory/g0_cycles/L16006_cycle_ceiling/_index.md) | g0_cycles | proved | 0 |  |
+| L16007 | [hidden bit classification](theory/models_computation/L16007_hidden_bit_classification/_index.md) | models_computation | proved | 0 |  |
+| L16008 | [cycle polynomial escape](theory/g0_cycles/L16008_cycle_polynomial_escape/_index.md) | g0_cycles | proved | 0 |  |
+| L16009 | [five late products of length differences](theory/models_computation/tao_power_rate/L16009_five_late_products_of_length_differences/_index.md) | models_computation | proved | 0 |  |
+| L16010 | [tripling witnesses from the first odd run](theory/models_computation/tao_power_rate/L16010_tripling_witnesses_from_the_first_odd_run/_index.md) | models_computation | proved | 0 |  |
+| L16011 | [streaming memory for the odd count](theory/models_computation/tao_power_rate/L16011_streaming_memory_for_the_odd_count/_index.md) | models_computation | proved | 0 |  |
+| L16020 | [strict arrivals at tilted heads](theory/models_computation/tao_power_rate/L16020_strict_arrivals_at_tilted_heads/_index.md) | models_computation | proved | 0 |  |
+| L16021 | [marking odd visits and testing convergence](theory/models_computation/tao_power_rate/L16021_marking_odd_visits_and_testing_convergence/_index.md) | models_computation | proved | 0 |  |
+| L16022 | [reading adjacent coefficients of length polynomials](theory/models_computation/tao_power_rate/L16022_reading_adjacent_coefficients_of_length_polynomials/_index.md) | models_computation | proved | 0 |  |
+| L16023 | [adaptive rewards on odd inverse paths](theory/models_computation/tao_power_rate/L16023_adaptive_rewards_on_odd_inverse_paths/_index.md) | models_computation | proved | 0 |  |
+| L16024 | [initial credit on the odd inverse tree](theory/models_computation/tao_power_rate/L16024_initial_credit_on_the_odd_inverse_tree/_index.md) | models_computation | proved | 0 |  |
+| L16025 | [single products at moving odd counts](theory/models_computation/tao_power_rate/L16025_single_products_at_moving_odd_counts/_index.md) | models_computation | proved | 0 |  |
+| L16026 | [separating cycles and escape by one product](theory/models_computation/tao_power_rate/L16026_separating_cycles_and_escape_by_one_product/_index.md) | models_computation | proved | 0 |  |
+| L16027 | [extremal heights of mechanical words](theory/g0_cycles/L16027_extremal_heights_of_mechanical_words/_index.md) | g0_cycles | proved | 0 |  |
+| L16028 | [finite deadlines uniform in the offset](theory/models_computation/tao_power_rate/L16028_finite_deadlines_uniform_in_the_offset/_index.md) | models_computation | proved | 0 |  |
+| L16029 | [explicit horizons for parity windows](theory/models_computation/tao_power_rate/L16029_explicit_horizons_for_parity_windows/_index.md) | models_computation | proved | 0 |  |
+| L16030 | [effective prefix count](theory/models_computation/tao_power_rate/L16030_effective_prefix_count/_index.md) | models_computation | proved | 0 |  |
+| L16031 | [effective deadline](theory/models_computation/tao_power_rate/L16031_effective_deadline/_index.md) | models_computation | proved | 0 |  |
+| L16032 | [exact memory for the odd count](theory/models_computation/tao_power_rate/L16032_exact_memory_for_the_odd_count/_index.md) | models_computation | proved | 0 |  |
+| L16033 | [entropy of low digit messages](theory/models_computation/tao_power_rate/L16033_entropy_of_low_digit_messages/_index.md) | models_computation | proved | 0 |  |
+| L16034 | [messages for neighboring differences](theory/models_computation/tao_power_rate/L16034_messages_for_neighboring_differences/_index.md) | models_computation | proved | 0 |  |
+| L16035 | [binary and ternary inversions](theory/g0_cycles/L16035_binary_and_ternary_inversions/_index.md) | g0_cycles | proved | 0 |  |
+| L16036 | [large peaks before first contact](theory/g2_divergence/L16036_large_peaks_before_first_contact/_index.md) | g2_divergence | proved | 0 |  |
+| L16037 | [entropy at the height bound](theory/g2_divergence/L16037_entropy_at_the_height_bound/_index.md) | g2_divergence | proved | 0 |  |
+| L16038 | [shifted ballot loss](theory/models_computation/tao_power_rate/L16038_shifted_ballot_loss/_index.md) | models_computation | proved | 0 |  |
+| L16039 | [sampling inverse branches](theory/models_computation/tao_power_rate/L16039_sampling_inverse_branches/_index.md) | models_computation | proved | 0 |  |
+| L16040 | [marked endpoint peaks](theory/models_computation/tao_power_rate/L16040_marked_endpoint_peaks/_index.md) | models_computation | proved | 0 |  |
+| L16041 | [marked plateau and response](theory/models_computation/tao_power_rate/L16041_marked_plateau_and_response/_index.md) | models_computation | proved | 0 |  |
+| L16042 | [marked slice hessian](theory/models_computation/tao_power_rate/L16042_marked_slice_hessian/_index.md) | models_computation | proved | 0 |  |
+| L16043 | [escape with convergent truncations](theory/models_computation/tao_power_rate/L16043_escape_with_convergent_truncations/_index.md) | models_computation | proved | 0 |  |
+| L16044 | [high cycles by bounded changes](theory/g0_cycles/L16044_high_cycles_by_bounded_changes/_index.md) | g0_cycles | proved | 0 |  |
+| L16045 | [decoding neighboring count records](theory/models_computation/tao_power_rate/L16045_decoding_neighboring_count_records/_index.md) | models_computation | proved | 0 |  |
+| L16046 | [reversing neighboring records](theory/models_computation/tao_power_rate/L16046_reversing_neighboring_records/_index.md) | models_computation | proved | 0 |  |
+| L16047 | [refining a neighboring disagreement](theory/models_computation/tao_power_rate/L16047_refining_a_neighboring_disagreement/_index.md) | models_computation | proved | 0 |  |
+| L16048 | [final gaps of neighbors](theory/models_computation/tao_power_rate/L16048_final_gaps_of_neighbors/_index.md) | models_computation | proved | 0 |  |
+| L16049 | [offsets chosen after the bits](theory/models_computation/tao_power_rate/L16049_offsets_chosen_after_the_bits/_index.md) | models_computation | proved | 0 |  |
+| L16050 | [prime support near an odd maximum](theory/g0_cycles/L16050_prime_support_near_an_odd_maximum/_index.md) | g0_cycles | proved | 0 |  |
+| L16051 | [occupation of disconnected bands](theory/g0_cycles/L16051_occupation_of_disconnected_bands/_index.md) | g0_cycles | proved | 0 |  |
+| L16052 | [four block first visits](theory/models_computation/tao_power_rate/L16052_four_block_first_visits/_index.md) | models_computation | proved | 0 |  |
+| L16053 | [regular lags at a minimum](theory/g0_cycles/L16053_regular_lags_at_a_minimum/_index.md) | g0_cycles | proved | 0 |  |
+| L16054 | [affine dimension of aligned blocks](theory/g2_divergence/L16054_affine_dimension_of_aligned_blocks/_index.md) | g2_divergence | proved | 0 |  |
+| L16055 | [paired paths in translated intervals](theory/g0_cycles/L16055_paired_paths_in_translated_intervals/_index.md) | g0_cycles | proved | 0 |  |
+| L16056 | [common frequencies of length bits](theory/models_computation/tao_power_rate/L16056_common_frequencies_of_length_bits/_index.md) | models_computation | proved | 0 |  |
+| L16057 | [shrinking arcs of the escape test](theory/models_computation/tao_power_rate/L16057_shrinking_arcs_of_the_escape_test/_index.md) | models_computation | proved | 0 |  |
+| L16058 | [spatial spectrum of neighbor differences](theory/models_computation/tao_power_rate/L16058_spatial_spectrum_of_neighbor_differences/_index.md) | models_computation | proved | 0 |  |
+| L16059 | [dimension of words with small starts](theory/models_computation/tao_power_rate/L16059_dimension_of_words_with_small_starts/_index.md) | models_computation | proved | 0 |  |
+| L16060 | [one step leads on escape](theory/models_computation/tao_power_rate/L16060_one_step_leads_on_escape/_index.md) | models_computation | proved | 0 |  |
+| L16061 | [translated tschakaloff values](theory/g2_divergence/L16061_translated_tschakaloff_values/_index.md) | g2_divergence | proved | 0 |  |
+| L16062 | [cubic exclusion for tschakaloff values](theory/g2_divergence/L16062_cubic_exclusion_for_tschakaloff_values/_index.md) | g2_divergence | proved | 0 |  |
+| L16063 | [periodic pieces at odd density one](theory/g1_tower/L16063_periodic_pieces_at_odd_density_one/_index.md) | g1_tower | proved | 0 |  |
+| L16064 | [exact radii for thue morse blocks](theory/g2_divergence/L16064_exact_radii_for_thue_morse_blocks/_index.md) | g2_divergence | proved | 0 |  |
+| L16065 | [rational followers from block collisions](theory/g2_divergence/L16065_rational_followers_from_block_collisions/_index.md) | g2_divergence | proved | 0 |  |
+| L16066 | [sharp spread of cyclic residues](theory/g0_cycles/L16066_sharp_spread_of_cyclic_residues/_index.md) | g0_cycles | proved | 0 |  |
+| L16067 | [branch phases and first hit counts](theory/models_computation/tao_power_rate/L16067_branch_phases_and_first_hit_counts/_index.md) | models_computation | proved | 0 |  |
+| L16068 | [profinite predecessor coverage](theory/models_computation/tao_power_rate/L16068_profinite_predecessor_coverage/_index.md) | models_computation | proved | 0 |  |
+| L16069 | [patterns at depth](theory/g2_divergence/L16069_patterns_at_depth/_index.md) | g2_divergence | proved | 0 |  |
+| L16070 | [occupation under a depth bound](theory/g2_divergence/L16070_occupation_under_a_depth_bound/_index.md) | g2_divergence | proved | 0 |  |
+| L16071 | [even steps in clusters](theory/g2_divergence/L16071_even_steps_in_clusters/_index.md) | g2_divergence | proved | 0 |  |
+| L16073 | [closure of rational cycles](theory/g0_cycles/L16073_closure_of_rational_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L16074 | [unit terms and clock thresholds](theory/g1_tower/pointwise_slack/L16074_unit_terms_and_clock_thresholds/_index.md) | g1_tower | proved | 0 |  |
+| L16075 | [returns with leading digits](theory/wall/wallb/d2_d3/L16075_returns_with_leading_digits/_index.md) | wall | proved | 0 |  |
+| L16076 | [weak min plus tuples](theory/models_computation/tao_power_rate/L16076_weak_min_plus_tuples/_index.md) | models_computation | proved | 0 |  |
+| L16077 | [record odd runs and mixed guards](theory/models_computation/tao_power_rate/L16077_record_odd_runs_and_mixed_guards/_index.md) | models_computation | proved | 0 |  |
+| L16078 | [tame descent windows](theory/models_computation/tao_power_rate/L16078_tame_descent_windows/_index.md) | models_computation | proved | 0 |  |
+| L16079 | [occupation near the cycle minimum](theory/g0_cycles/L16079_occupation_near_the_cycle_minimum/_index.md) | g0_cycles | proved | 0 |  |
+| L16080 | [octave visits and the full ascent](theory/g0_cycles/L16080_octave_visits_and_the_full_ascent/_index.md) | g0_cycles | proved | 0 |  |
+| L16081 | [weighted cycle windows](theory/g0_cycles/L16081_weighted_cycle_windows/_index.md) | g0_cycles | proved | 0 |  |
+| L16082 | [denominators near odd spread two](theory/g0_cycles/L16082_denominators_near_odd_spread_two/_index.md) | g0_cycles | proved | 0 |  |
+| L16083 | [denominators below odd spread three](theory/g0_cycles/L16083_denominators_below_odd_spread_three/_index.md) | g0_cycles | proved | 0 |  |
+| L16084 | [exponent word entropy at subpolynomial spread](theory/g0_cycles/L16084_exponent_word_entropy_at_subpolynomial_spread/_index.md) | g0_cycles | proved | 0 |  |
+| L16085 | [relative first visit occupation](theory/models_computation/tao_power_rate/L16085_relative_first_visit_occupation/_index.md) | models_computation | proved | 0 |  |
+| L16086 | [entropy moments of mergers](theory/models_computation/tao_power_rate/L16086_entropy_moments_of_mergers/_index.md) | models_computation | proved | 0 |  |
+| L16087 | [jumps on mixed grids](theory/models_computation/tao_power_rate/L16087_jumps_on_mixed_grids/_index.md) | models_computation | proved | 0 |  |
+| L16088 | [counting by shortcut lead](theory/models_computation/tao_power_rate/L16088_counting_by_shortcut_lead/_index.md) | models_computation | proved | 0 |  |
+| L16089 | [pair spread of integer cycles](theory/g0_cycles/L16089_pair_spread_of_integer_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L16090 | [many cycles at one small denominator](theory/g0_cycles/L16090_many_cycles_at_one_small_denominator/_index.md) | g0_cycles | proved | 0 |  |
+| L16092 | [fixed targets of the inverse gap chain](theory/models_computation/tao_power_rate/L16092_fixed_targets_of_the_inverse_gap_chain/_index.md) | models_computation | proved | 0 |  |
+| L16093 | [components of finite inverse height](theory/models_computation/tao_power_rate/L16093_components_of_finite_inverse_height/_index.md) | models_computation | proved | 0 |  |
+| L16094 | [critical syracuse characters](theory/models_computation/tao_power_rate/L16094_critical_syracuse_characters/_index.md) | models_computation | proved | 0 |  |
+| L16095 | [supercritical syracuse characters](theory/models_computation/tao_power_rate/L16095_supercritical_syracuse_characters/_index.md) | models_computation | proved | 0 |  |
+| L16096 | [entropy of counted classes](theory/models_computation/tao_power_rate/L16096_entropy_of_counted_classes/_index.md) | models_computation | proved | 0 |  |
+| L16097 | [irreducible factor at the dyadic root](theory/g2_divergence/L16097_irreducible_factor_at_the_dyadic_root/_index.md) | g2_divergence | proved | 0 |  |
+| L16098 | [joint unit winners](theory/models_computation/tao_power_rate/L16098_joint_unit_winners/_index.md) | models_computation | proved | 0 |  |
+| L16099 | [repetitions with local permutations](theory/g2_divergence/L16099_repetitions_with_local_permutations/_index.md) | g2_divergence | proved | 0 |  |
+| L16100 | [linear cap loss](theory/models_computation/tao_power_rate/L16100_linear_cap_loss/_index.md) | models_computation | proved | 0 |  |
+| L16101 | [many odd runs before contact](theory/g2_divergence/L16101_many_odd_runs_before_contact/_index.md) | g2_divergence | proved | 0 |  |
+| L16102 | [odd visits to polynomial bands](theory/g2_divergence/L16102_odd_visits_to_polynomial_bands/_index.md) | g2_divergence | proved | 0 |  |
+| L16103 | [first visits across the square root threshold](theory/models_computation/tao_power_rate/L16103_first_visits_across_the_square_root_threshold/_index.md) | models_computation | proved | 0 |  |
+| L16104 | [short intervals for marks with sparse defects](theory/models_computation/tao_power_rate/L16104_short_intervals_for_marks_with_sparse_defects/_index.md) | models_computation | proved | 0 |  |
+| L16105 | [local law at a moving entrance](theory/models_computation/tao_power_rate/L16105_local_law_at_a_moving_entrance/_index.md) | models_computation | proved | 0 |  |
+| L16106 | [clipped odd flow](theory/models_computation/tao_power_rate/L16106_clipped_odd_flow/_index.md) | models_computation | proved | 0 |  |
+| L16107 | [odd flow costs](theory/models_computation/tao_power_rate/L16107_odd_flow_costs/_index.md) | models_computation | proved | 0 |  |
+| L16108 | [odd tree capacities](theory/models_computation/tao_power_rate/L16108_odd_tree_capacities/_index.md) | models_computation | proved | 0 |  |
+| L16109 | [record pairs force a clique](theory/g2_divergence/L16109_record_pairs_force_a_clique/_index.md) | g2_divergence | proved | 0 |  |
+| L16110 | [equal digit counts in any order](theory/g0_cycles/L16110_equal_digit_counts_in_any_order/_index.md) | g0_cycles | proved | 0 |  |
+| L16111 | [lag two on integer paths](theory/models_computation/tao_power_rate/L16111_lag_two_on_integer_paths/_index.md) | models_computation | proved | 0 |  |
+| L16112 | [conductor determinants and signed cycles](theory/models_computation/tao_power_rate/L16112_conductor_determinants_and_signed_cycles/_index.md) | models_computation | proved | 0 |  |
+| L16113 | [spectrum of conductor blocks](theory/models_computation/tao_power_rate/L16113_spectrum_of_conductor_blocks/_index.md) | models_computation | proved | 0 |  |
+| L16114 | [critical weight and basin projection](theory/models_computation/tao_power_rate/L16114_critical_weight_and_basin_projection/_index.md) | models_computation | proved | 0 |  |
+| L16115 | [delayed pair restart](theory/models_computation/tao_power_rate/L16115_delayed_pair_restart/_index.md) | models_computation | proved | 0 |  |
+| L16116 | [early and separated products](theory/models_computation/tao_power_rate/L16116_early_and_separated_products/_index.md) | models_computation | proved | 0 |  |
+| L16117 | [clipped lag products](theory/models_computation/tao_power_rate/L16117_clipped_lag_products/_index.md) | models_computation | proved | 0 |  |
+| L16118 | [conditional low rows](theory/models_computation/tao_power_rate/L16118_conditional_low_rows/_index.md) | models_computation | proved | 0 |  |
+| L16119 | [simultaneous survival under refinement](theory/models_computation/tao_power_rate/L16119_simultaneous_survival_under_refinement/_index.md) | models_computation | proved | 0 |  |
+| L16120 | [one sided correction gaps](theory/models_computation/tao_power_rate/L16120_one_sided_correction_gaps/_index.md) | models_computation | proved | 0 |  |
+| L16121 | [short windows on odd paths](theory/g0_cycles/L16121_short_windows_on_odd_paths/_index.md) | g0_cycles | proved | 0 |  |
+| L16122 | [digit ranks of rounded powers](theory/models_computation/tao_power_rate/L16122_digit_ranks_of_rounded_powers/_index.md) | models_computation | proved | 0 |  |
+| L16123 | [words in coprime powers](theory/models_computation/tao_power_rate/L16123_words_in_coprime_powers/_index.md) | models_computation | proved | 0 |  |
+| L16124 | [adjacent signs and lag spectrum](theory/models_computation/tao_power_rate/L16124_adjacent_signs_and_lag_spectrum/_index.md) | models_computation | proved | 0 |  |
+| L16125 | [translated octaves and terminal bits](theory/models_computation/tao_power_rate/L16125_translated_octaves_and_terminal_bits/_index.md) | models_computation | proved | 0 |  |
+| L16126 | [simultaneous cancellation on neighboring paths](theory/models_computation/tao_power_rate/L16126_simultaneous_cancellation_on_neighboring_paths/_index.md) | models_computation | proved | 0 |  |
+| L16127 | [adaptive shifts at a count gap](theory/models_computation/tao_power_rate/L16127_adaptive_shifts_at_a_count_gap/_index.md) | models_computation | proved | 0 |  |
+| L16128 | [averages of binary length differences](theory/models_computation/tao_power_rate/L16128_averages_of_binary_length_differences/_index.md) | models_computation | proved | 0 |  |
+| L16129 | [walsh bounds for counted disagreement](theory/models_computation/tao_power_rate/L16129_walsh_bounds_for_counted_disagreement/_index.md) | models_computation | proved | 0 |  |
+| L16130 | [small side masses on prescribed paths](theory/models_computation/tao_power_rate/L16130_small_side_masses_on_prescribed_paths/_index.md) | models_computation | proved | 0 |  |
+| L16131 | [flow and credit caps at finite depth](theory/models_computation/tao_power_rate/L16131_flow_and_credit_caps_at_finite_depth/_index.md) | models_computation | proved | 0 |  |
+| L16132 | [fixed measures for two ladder kernels](theory/models_computation/tao_power_rate/L16132_fixed_measures_for_two_ladder_kernels/_index.md) | models_computation | proved | 0 |  |
+| L16133 | [digit costs and approximate grammars](theory/models_computation/tao_power_rate/L16133_digit_costs_and_approximate_grammars/_index.md) | models_computation | proved | 0 |  |
+| L16134 | [recurrent blocks of boolean marks](theory/models_computation/tao_power_rate/L16134_recurrent_blocks_of_boolean_marks/_index.md) | models_computation | proved | 0 |  |
+| L16135 | [first common site of marked pairs](theory/models_computation/tao_power_rate/L16135_first_common_site_of_marked_pairs/_index.md) | models_computation | proved | 0 |  |
+| L16136 | [entropy of late neighbor products](theory/models_computation/tao_power_rate/L16136_entropy_of_late_neighbor_products/_index.md) | models_computation | proved | 0 |  |
+| L16137 | [central parity continuations](theory/models_computation/tao_power_rate/L16137_central_parity_continuations/_index.md) | models_computation | proved | 0 |  |
+| L16138 | [images of generalized collatz maps](theory/g2_divergence/L16138_images_of_generalized_collatz_maps/_index.md) | g2_divergence | proved | 0 |  |
+| L16139 | [preserving both first minima](theory/models_computation/tao_power_rate/L16139_preserving_both_first_minima/_index.md) | models_computation | proved | 0 |  |
+| L16140 | [stable ideals for binary followers](theory/models_computation/burst_compression/L16140_stable_ideals_for_binary_followers/_index.md) | models_computation | proved | 0 |  |
+| L16141 | [odd count moments and invariant minima](theory/g2_divergence/L16141_odd_count_moments_and_invariant_minima/_index.md) | g2_divergence | proved | 0 |  |
+| L16142 | [odd runs and discounted depth](theory/g2_divergence/L16142_odd_runs_and_discounted_depth/_index.md) | g2_divergence | proved | 0 |  |
+| L16143 | [recognizing escaping value sets](theory/g2_divergence/L16143_recognizing_escaping_value_sets/_index.md) | g2_divergence | proved | 0 |  |
+| L16144 | [sparse digit visits](theory/g2_divergence/L16144_sparse_digit_visits/_index.md) | g2_divergence | proved | 0 |  |
+| L16145 | [ranks at fixed length and depth](theory/models_computation/tao_power_rate/L16145_ranks_at_fixed_length_and_depth/_index.md) | models_computation | proved | 0 |  |
+| L16146 | [moving counts and times](theory/models_computation/tao_power_rate/L16146_moving_counts_and_times/_index.md) | models_computation | proved | 0 |  |
+| L16147 | [critical window marks](theory/models_computation/tao_power_rate/L16147_critical_window_marks/_index.md) | models_computation | proved | 0 |  |
+| L16148 | [one cut before permanent disagreement](theory/models_computation/tao_power_rate/L16148_one_cut_before_permanent_disagreement/_index.md) | models_computation | proved | 0 |  |
+| L16149 | [blocks of contraction times](theory/models_computation/tao_power_rate/L16149_blocks_of_contraction_times/_index.md) | models_computation | proved | 0 |  |
+| L16150 | [marks of growing windows](theory/models_computation/tao_power_rate/L16150_marks_of_growing_windows/_index.md) | models_computation | proved | 0 |  |
+| L16151 | [sizes and dates of classes](theory/models_computation/tao_power_rate/L16151_sizes_and_dates_of_classes/_index.md) | models_computation | proved | 0 |  |
+| L16152 | [earliest visits and all ties](theory/models_computation/tao_power_rate/L16152_earliest_visits_and_all_ties/_index.md) | models_computation | proved | 0 |  |
+| L16153 | [tails of the earliest visit and first change](theory/models_computation/tao_power_rate/L16153_tails_of_the_earliest_visit_and_first_change/_index.md) | models_computation | proved | 0 |  |
+| L16154 | [final gaps at linear depth](theory/models_computation/tao_power_rate/L16154_final_gaps_at_linear_depth/_index.md) | models_computation | proved | 0 |  |
+| L16155 | [products at moving shifts and lags](theory/models_computation/tao_power_rate/L16155_products_at_moving_shifts_and_lags/_index.md) | models_computation | proved | 0 |  |
+| L16156 | [an adjacent switch at the central count](theory/models_computation/tao_power_rate/L16156_an_adjacent_switch_at_the_central_count/_index.md) | models_computation | proved | 0 |  |
+| L16157 | [discounted energy on the odd inverse tree](theory/models_computation/tao_power_rate/L16157_discounted_energy_on_the_odd_inverse_tree/_index.md) | models_computation | proved | 0 |  |
+| L16158 | [real dilations of orbit labels](theory/models_computation/tao_power_rate/L16158_real_dilations_of_orbit_labels/_index.md) | models_computation | proved | 0 |  |
+| L16159 | [percolation on neighbor prefixes](theory/models_computation/tao_power_rate/L16159_percolation_on_neighbor_prefixes/_index.md) | models_computation | proved | 0 |  |
+| L16160 | [automatic value sets](theory/g2_divergence/L16160_automatic_value_sets/_index.md) | g2_divergence | proved | 0 |  |
+| L16161 | [periodic excess clock](theory/g0_cycles/L16161_periodic_excess_clock/_index.md) | g0_cycles | proved | 0 |  |
+| L16162 | [periodic site exponent](theory/g0_cycles/L16162_periodic_site_exponent/_index.md) | g0_cycles | proved | 0 |  |
+| L16163 | [period and odd range](theory/g0_cycles/L16163_period_and_odd_range/_index.md) | g0_cycles | proved | 0 |  |
+| L16164 | [height and mechanical edits](theory/g0_cycles/L16164_height_and_mechanical_edits/_index.md) | g0_cycles | proved | 0 |  |
+| L16165 | [phase order of cycle words](theory/g0_cycles/L16165_phase_order_of_cycle_words/_index.md) | g0_cycles | proved | 0 |  |
+| L16166 | [two ends of ceiling rays](theory/g0_cycles/L16166_two_ends_of_ceiling_rays/_index.md) | g0_cycles | proved | 0 |  |
+| L16167 | [radial gap polynomial](theory/g0_cycles/L16167_radial_gap_polynomial/_index.md) | g0_cycles | proved | 0 |  |
+| L16168 | [parity words from excursions](theory/g0_cycles/L16168_parity_words_from_excursions/_index.md) | g0_cycles | proved | 0 |  |
+| L16169 | [cancellation on ceiling words](theory/g0_cycles/L16169_cancellation_on_ceiling_words/_index.md) | g0_cycles | proved | 0 |  |
+| L16170 | [excess over all components](theory/g2_divergence/L16170_excess_over_all_components/_index.md) | g2_divergence | proved | 0 |  |
+| L16171 | [complexity of carry words](theory/g2_divergence/L16171_complexity_of_carry_words/_index.md) | g2_divergence | proved | 0 |  |
+| L16172 | [two windows for escape](theory/g2_divergence/L16172_two_windows_for_escape/_index.md) | g2_divergence | proved | 0 |  |
+| L16173 | [pressure and peak height](theory/g2_divergence/L16173_pressure_and_peak_height/_index.md) | g2_divergence | proved | 0 |  |
+| L16174 | [dispersion of squared slopes](theory/g2_divergence/L16174_dispersion_of_squared_slopes/_index.md) | g2_divergence | proved | 0 |  |
+| L16175 | [maxima of squared slopes](theory/g2_divergence/L16175_maxima_of_squared_slopes/_index.md) | g2_divergence | proved | 0 |  |
+| L16176 | [growth of component crossings](theory/models_computation/tao_power_rate/L16176_growth_of_component_crossings/_index.md) | models_computation | proved | 0 |  |
+| L16177 | [capacity at finite exponents](theory/models_computation/tao_power_rate/L16177_capacity_at_finite_exponents/_index.md) | models_computation | proved | 0 |  |
+| L16178 | [concentration of escape amplitudes](theory/models_computation/tao_power_rate/L16178_concentration_of_escape_amplitudes/_index.md) | models_computation | proved | 0 |  |
+| L16179 | [poles from reflected cycles](theory/g2_divergence/L16179_poles_from_reflected_cycles/_index.md) | g2_divergence | proved | 0 |  |
+| L16180 | [escape energy on thin windows](theory/g2_divergence/L16180_escape_energy_on_thin_windows/_index.md) | g2_divergence | proved | 0 |  |
+| L16181 | [gaussian clock and escape mass](theory/g2_divergence/L16181_gaussian_clock_and_escape_mass/_index.md) | g2_divergence | proved | 0 |  |
+| L16182 | [delay of two acoustic layers](theory/models_computation/tao_power_rate/L16182_delay_of_two_acoustic_layers/_index.md) | models_computation | proved | 0 |  |
+| L16183 | [green profiles on cycles](theory/models_computation/tao_power_rate/L16183_green_profiles_on_cycles/_index.md) | models_computation | proved | 0 |  |
+| L16184 | [boundary mass of an escape](theory/models_computation/tao_power_rate/L16184_boundary_mass_of_an_escape/_index.md) | models_computation | proved | 0 |  |
+| L16185 | [incoming cost of periodic sites](theory/g0_cycles/L16185_incoming_cost_of_periodic_sites/_index.md) | g0_cycles | proved | 0 |  |
+| L16186 | [high moments of periodic sites](theory/g0_cycles/L16186_high_moments_of_periodic_sites/_index.md) | g0_cycles | proved | 0 |  |
+| L16187 | [odd range and cycle minimum](theory/g0_cycles/L16187_odd_range_and_cycle_minimum/_index.md) | g0_cycles | proved | 0 |  |
+| L16188 | [translated intervals on disjoint paths](theory/g2_divergence/L16188_translated_intervals_on_disjoint_paths/_index.md) | g2_divergence | proved | 0 |  |
+| L16189 | [sum over initial rays](theory/g2_divergence/L16189_sum_over_initial_rays/_index.md) | g2_divergence | proved | 0 |  |
+| L16190 | [carry words and one window](theory/g2_divergence/L16190_carry_words_and_one_window/_index.md) | g2_divergence | proved | 0 |  |
+| L16191 | [spread from eight sums](theory/g0_cycles/L16191_spread_from_eight_sums/_index.md) | g0_cycles | proved | 0 |  |
+| L16192 | [response gap on integer cycles](theory/g0_cycles/L16192_response_gap_on_integer_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L16193 | [phase edits and rational counts](theory/g0_cycles/L16193_phase_edits_and_rational_counts/_index.md) | g0_cycles | proved | 0 |  |
+| L16194 | [two logarithms and reduced period](theory/g0_cycles/L16194_two_logarithms_and_reduced_period/_index.md) | g0_cycles | proved | 0 |  |
+| L16195 | [active phases and denominator growth](theory/g0_cycles/L16195_active_phases_and_denominator_growth/_index.md) | g0_cycles | proved | 0 |  |
+| L16196 | [roots and odd range](theory/g0_cycles/L16196_roots_and_odd_range/_index.md) | g0_cycles | proved | 0 |  |
+| L16197 | [reverse competition and path length](theory/g2_divergence/L16197_reverse_competition_and_path_length/_index.md) | g2_divergence | proved | 0 |  |
+| L16198 | [scale cost for squared slopes](theory/g2_divergence/L16198_scale_cost_for_squared_slopes/_index.md) | g2_divergence | proved | 0 |  |
+| L16199 | [squared slope maxima through 157](theory/g2_divergence/L16199_squared_slope_maxima_through_157/_index.md) | g2_divergence | proved | 0 |  |
+| L16200 | [logarithmic growth of crossings](theory/models_computation/tao_power_rate/L16200_logarithmic_growth_of_crossings/_index.md) | models_computation | proved | 0 |  |
+| L16201 | [capacity on short scales](theory/models_computation/tao_power_rate/L16201_capacity_on_short_scales/_index.md) | models_computation | proved | 0 |  |
+| L16202 | [transport with one pin](theory/models_computation/tao_power_rate/L16202_transport_with_one_pin/_index.md) | models_computation | proved | 0 |  |
+| L16203 | [visibility of reflected phases](theory/g2_divergence/L16203_visibility_of_reflected_phases/_index.md) | g2_divergence | proved | 0 |  |
+| L16204 | [frequency gaps and observation times](theory/g2_divergence/L16204_frequency_gaps_and_observation_times/_index.md) | g2_divergence | proved | 0 |  |
+| L16205 | [density of visits to odd sites](theory/g2_divergence/L16205_density_of_visits_to_odd_sites/_index.md) | g2_divergence | proved | 0 |  |
+| L16206 | [contraction for random gaps](theory/models_computation/tao_power_rate/L16206_contraction_for_random_gaps/_index.md) | models_computation | proved | 0 |  |
+| L16207 | [bridges and integer routes](theory/models_computation/tao_power_rate/L16207_bridges_and_integer_routes/_index.md) | models_computation | proved | 0 |  |
+| L16208 | [uncertainty of long gap records](theory/models_computation/tao_power_rate/L16208_uncertainty_of_long_gap_records/_index.md) | models_computation | proved | 0 |  |
+| L16209 | [christoffel words in both orientations](theory/g0_cycles/L16209_christoffel_words_in_both_orientations/_index.md) | g0_cycles | proved | 0 |  |
+| L16210 | [small ancestors under ternary lifts](theory/g2_divergence/L16210_small_ancestors_under_ternary_lifts/_index.md) | g2_divergence | proved | 0 |  |
+| L16211 | [meetings on specified rises](theory/g2_divergence/L16211_meetings_on_specified_rises/_index.md) | g2_divergence | proved | 0 |  |
+| L16212 | [positive entrances at tilted minima](theory/models_computation/tao_power_rate/L16212_positive_entrances_at_tilted_minima/_index.md) | models_computation | proved | 0 |  |
+| L16213 | [harmonic increments and time to a cycle](theory/models_computation/tao_power_rate/L16213_harmonic_increments_and_time_to_a_cycle/_index.md) | models_computation | proved | 0 |  |
+| L16214 | [first contact at each of ten rises](theory/g2_divergence/L16214_first_contact_at_each_of_ten_rises/_index.md) | g2_divergence | proved | 0 |  |
+| L16215 | [strict arrivals below a ceiling](theory/models_computation/tao_power_rate/L16215_strict_arrivals_below_a_ceiling/_index.md) | models_computation | proved | 0 |  |
+| L16216 | [entrance mass of an unresolved class](theory/models_computation/tao_power_rate/L16216_entrance_mass_of_an_unresolved_class/_index.md) | models_computation | proved | 0 |  |
+| L16217 | [maximal fractions of visitors](theory/models_computation/tao_power_rate/L16217_maximal_fractions_of_visitors/_index.md) | models_computation | proved | 0 |  |
+| L16218 | [longest chains of two blocks](theory/models_computation/L16218_longest_chains_of_two_blocks/_index.md) | models_computation | proved | 0 |  |
+| L16219 | [contact at the least unresolved unit](theory/g2_divergence/L16219_contact_at_the_least_unresolved_unit/_index.md) | g2_divergence | proved | 0 |  |
+| L16220 | [displaced relations on two block paths](theory/models_computation/L16220_displaced_relations_on_two_block_paths/_index.md) | models_computation | proved | 0 |  |
+| L16221 | [simultaneous parity counts for affine starts](theory/g2_divergence/L16221_simultaneous_parity_counts_for_affine_starts/_index.md) | g2_divergence | proved | 0 |  |
+| L16222 | [entropy of the odd multiplier](theory/g2_divergence/L16222_entropy_of_the_odd_multiplier/_index.md) | g2_divergence | proved | 0 |  |
+| L16223 | [two block heights through depth 86](theory/models_computation/L16223_two_block_heights_through_depth_86/_index.md) | models_computation | proved | 0 |  |
+| L16224 | [successive extensions of a parity barrier](theory/models_computation/tao_power_rate/L16224_successive_extensions_of_a_parity_barrier/_index.md) | models_computation | proved | 0 |  |
+| L16225 | [waiting for a corrected logarithm to decrease](theory/g2_divergence/L16225_waiting_for_a_corrected_logarithm_to_decrease/_index.md) | g2_divergence | proved | 0 |  |
+| L16226 | [paired sites on a short odd interval](theory/g0_cycles/L16226_paired_sites_on_a_short_odd_interval/_index.md) | g0_cycles | proved | 0 |  |
+| L16227 | [integer spacing and the mean reciprocal](theory/g0_cycles/L16227_integer_spacing_and_the_mean_reciprocal/_index.md) | g0_cycles | proved | 0 |  |
+| L16228 | [doubling the stopped column order](theory/g2_divergence/L16228_doubling_the_stopped_column_order/_index.md) | g2_divergence | proved | 0 |  |
+| L16229 | [cost moments on first change faces](theory/g2_divergence/L16229_cost_moments_on_first_change_faces/_index.md) | g2_divergence | proved | 0 |  |
+| L16230 | [octal continuations of binary faces](theory/g2_divergence/L16230_octal_continuations_of_binary_faces/_index.md) | g2_divergence | proved | 0 |  |
+| L16231 | [sharp denominators for primitive critical products](theory/g0_cycles/L16231_sharp_denominators_for_primitive_critical_products/_index.md) | g0_cycles | proved | 0 |  |

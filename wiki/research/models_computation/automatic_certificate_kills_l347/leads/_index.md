@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/leads
@@ -23,9 +23,8 @@ updated: 2026-12-09T05:58:09Z
 words (cycles excluded by Cor C.1). Since q is margin-independent,
 g0_cycles's divisor chapter (L73 rank-2 lattice, L74 forced prime
 classes, L79 conditional window rays) transports to the depth-unbounded
-fooling census -- an arithmetic skeleton for
-register-avoidance/modulo-base doors and L73 mod-p^2's first external
-consumer.
+fooling census -- an arithmetic skeleton for the register-avoidance
+door and L73 mod-p^2's first external consumer.
 
 ***
 

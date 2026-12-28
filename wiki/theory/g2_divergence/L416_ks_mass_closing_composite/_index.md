@@ -54,7 +54,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite
@@ -167,7 +167,7 @@ honest gaps are this claim's doors:
 (G1 -- also the same orbit-run-decomposition object the kernel program's spine
 needs),
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail/_index|up_window_tail]]
-(G2 -- the sharpest single purchase left on the face),
+(G2 -- the count holds by L14637, the charge per window remains),
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/lemma_st_scope/_index|lemma_st_scope]]
 (G3), and
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/threshold_pinning/_index|threshold_pinning]]
@@ -203,10 +203,11 @@ without re-verification.
 
 **Next:**
 
-1. up_window_tail (G2) -- the sharpest single purchase left on the
-   DIV face: extend the exact far-band certificate past
-   j = 100000, or prove the analytic ~2^{0.9502 j} law as a
-   theorem.
+1. up_window_tail (G2) -- bound the charge of one up-exit window at
+   all large levels. The number of these windows is bounded at every
+   level by
+   [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+   (tier 0).
 2. composed_write_up (G1) -- write the window-to-run-to-mass
    bookkeeping as ONE verified argument, filing the financing
    inputs it consumes as claims; it is also the

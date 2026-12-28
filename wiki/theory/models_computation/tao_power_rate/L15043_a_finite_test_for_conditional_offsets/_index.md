@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L14301, L15032]
 created: 2026-12-24T21:17:15Z
-updated: 2026-12-24T21:17:15Z
+updated: 2026-12-26T10:10:56Z
 ---
 
 # theory/models_computation/tao_power_rate/L15043_a_finite_test_for_conditional_offsets
@@ -67,6 +67,22 @@ primitive root of order $3^h$. If there is no mark above
 $H$, almost surely the conditional density is constant on
 each ball of depth $H$. Otherwise the conditional law is
 almost surely singular.
+
+## What it says
+
+Suppose the sets partition all words and $D$ labels a uniform
+word $U$. With entropy in bits, put $h=\mathcal H(D)/t$ and
+$\gamma=1-(\log_2 3)/2$. Since
+$\mathbb E\log_2 N_D=\mathcal H(U\mid D)=t(1-h)$ and
+$\mathbb E r_D=t/2$, one has $\mathbb E\log_2 R_D=t(h-\gamma)$.
+Under the rational Subspace Theorem at infinity, two and three,
+[[theory/models_computation/tao_power_rate/L15378_capacity_of_a_parity_observation/_index|L15378(a,d)]]
+uses the same sign for matching these labels on the $3x+1$
+shortcut orbit of a uniform start in $[1,2^v]$ to fair labels
+through the fair block stopping date. Fix the partition and
+let the cutoff tend to infinity with size $o(v)$. Optimal
+success tends to one for a negative sign and to zero for a
+positive sign.
 
 ## Standing
 

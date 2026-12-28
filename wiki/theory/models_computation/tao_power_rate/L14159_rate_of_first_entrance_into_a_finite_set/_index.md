@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L14130]
 created: 2026-12-22T05:53:30Z
-updated: 2026-12-22T07:43:19Z
+updated: 2026-12-26T10:16:07Z
 ---
 
 # theory/models_computation/tao_power_rate/L14159_rate_of_first_entrance_into_a_finite_set
@@ -157,3 +157,11 @@ $k\theta$ against the denominator in the two-logarithm bound.
 ## Roadmap
 
 The two bounds, the power criterion and the explicit exponents are proved.
+
+For each $\tau\ge1$, the same positive infimum characterizes
+an $O((\ln X)^{-1/\tau})$ error in
+[[theory/models_computation/tao_power_rate/L15380_resonances_of_integer_stopping_sums/_index|L15380(c) for a fixed unmarked landing moment]].
+The cutoff is $n^\gamma$ for each odd start $n$, with
+$\theta/2<\gamma<1$, and the clock counts odd returns.
+Taking $\tau=103/25$ gives the exponent $25/103$ for that moment.
+This gives no lower bound for a fixed finite target.

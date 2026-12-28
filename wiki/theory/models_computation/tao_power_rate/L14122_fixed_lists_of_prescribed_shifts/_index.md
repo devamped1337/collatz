@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13778, L13814, L14102, L14121]
 created: 2026-12-19T15:34:33Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # theory/models_computation/tao_power_rate/L14122_fixed_lists_of_prescribed_shifts
@@ -72,6 +72,8 @@ For a component indicator this implies (U) of L14121 at
 $s=3$ by density. The extra functions needed are products of
 two centered indicators at $n$ and $3^d n$ with $d$ allowed
 to vary. Section 1 of the proof checks the edge condition.
+Estimate (S) holds for centered component indicators by
+[[theory/models_computation/tao_power_rate/L14621_three_sites_under_the_subspace_theorem_alone/_index|L14621]]; (V) remains a hypothesis.
 
 ## Statement
 

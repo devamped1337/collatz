@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: ["L7721"]
 created: "2026-10-28T00:40:00Z"
-updated: 2026-10-28T00:48:33Z
+updated: 2026-12-26T07:43:21Z
 ---
 
 # Finite opposed-pair tests miss a three-way return cycle
@@ -32,5 +32,7 @@ witnesses and controls. It does not independently certify a general theorem.
 ## Roadmap
 
 The stated result has no remaining proof obligation at author standing.
-[[research/models_computation/automatic_order_compatibility/return_compatibility/_index|The all-input comparison construction]] remains open; this result
+[[research/models_computation/automatic_order_compatibility/return_compatibility/_index|The all-input comparison construction]] is excluded for synchronous
+regular relations in numeric alignment. By [[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+none that is irreflexive and transitive contains every edge. This result
 does not settle the Collatz conjecture.

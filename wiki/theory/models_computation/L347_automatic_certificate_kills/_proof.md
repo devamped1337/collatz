@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-12-09T08:21:53Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills/_proof
@@ -295,9 +295,15 @@ lives at the
 door.
 
 These are all-threshold statements obtained from finite compute: no choice of
-threshold, however large, admits a P1 certificate with at most 4 states. The
-frontier N = 5 (window [40, 100), sixty residues) is open and compute-bound —
-see the
+threshold, however large, admits a P1 certificate with at most 4 states. For
+every larger number of states the same is proved by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0). By Corollary 0.3 it also follows from part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0). For T the theorem `thm_run_pair_cycles` (b) of
+`paper/parts/p06_certificates/automatic_relations.tex` also gives it. None of
+these uses the N = 5 window ([40, 100), sixty residues), whose finite systems
+remain undecided — see the
 [[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window]]
 door.
 

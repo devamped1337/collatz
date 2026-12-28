@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-24T21:21:56Z
-updated: 2026-12-24T21:21:56Z
+updated: 2026-12-26T09:31:04Z
 ---
 
 # Detecting escape from counts and short parity words
@@ -424,6 +424,16 @@ starts with probability tending to one. In the last test the two
 block dates may be required to differ in absolute value by more
 than any prescribed $o(\sqrt m)$, measured from the original starts.
 The count up to $h$ still takes order $m$ steps.
+
+For the two individual fates one can instead use
+[[theory/models_computation/tao_power_rate/L15361_independent_samples_from_one_progression/_index|L15361(c)'s prefix counts on one parity word]].
+In its random progression with a fixed number $\ell$ of lifts,
+the counts identify escape and missing one at the $\ell$ earlier
+starts with vanishing error. The pairs of tests become
+independent across levels. In probability over the coefficients,
+the chances of detecting at least one escape and at least one
+miss tend to $1-(1-e)^\ell$ and $1-d_1^\ell$, respectively.
+These two limits alone do not distinguish escaping components.
 
 ### Passage and recovery
 

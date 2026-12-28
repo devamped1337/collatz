@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors
@@ -38,12 +38,11 @@ functions are unpinned; the composed write-up must pin one variant,
 the exact functions and one convention and carry them consistently
 through every leg.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2, L565's hypothesis (3)): beyond j = 100000 the
-beyond-threshold UP-exit windows ride only L538's analytic
-~2^{0.9502 j} law at author-recorded standing. Any finite
-extension of the exact range leaves the same gap; discharging it
-needs an all-levels bound -- the analytic law proved as a theorem
-at any exponent c < 1, or one certificate covering every level.
+[[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|up_window_tail/]]: Open door (gap G2, L565's hypothesis (3)): the charged mass of the
+beyond-threshold UP-exit windows at all large levels. L14637 bounds
+their number at every level, with exponent 0.94995... < 1 and at
+most 2^j/j^4 from j = 862. The charge of one up-exit window is the
+half of the hypothesis that remains.
 
 ***
 
@@ -56,9 +55,11 @@ import is dead as posed and the door closes only by minting ST --
 stating and proving the per-window dwell charge on the census class
 (the
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]
-lead). G2 and G3 are the legs that need new mathematics: G2 an
-all-levels bound (the analytic law as a theorem, or one certificate
-covering every level), G3 the mint. L565 records that G2--G4 financed
+lead). G2 and G3 are the legs that need new mathematics: G2 a bound on
+the charge of one up-exit window at all large levels, the all-levels
+bound on their number being
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0), and G3 the mint. L565 records that G2--G4 financed
 only its ledger conclusion, which
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]]
 targets without them, and that this retirement is not of record until

@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-24T21:53:40Z
-updated: 2026-12-24T21:53:40Z
+updated: 2026-12-26T05:27:19Z
 ---
 
 # theory/g2_divergence/L15045_fourier_decay_of_legal_logarithms
@@ -98,6 +98,12 @@ uv run --no-sync python wiki/theory/g2_divergence/L15045_fourier_decay_of_legal_
 ```
 
 ## Roadmap
+
+[[theory/g2_divergence/L15357_delayed_lifts_and_packet_tails/_index|L15357]]
+gives exponent $1/135$ with prefactor $7/5$ by delaying the
+choice of one lift. The packet cutoff at $2^{1.24n}$ follows
+already with the exponent here. The stronger decay advances
+the explicit threshold for the tail norm.
 
 The remaining estimate in item 10 concerns cancellation between
 prefixes and the actual small targets. A bound that uses only the

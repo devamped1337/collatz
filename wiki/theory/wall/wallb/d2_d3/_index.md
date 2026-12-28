@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-12-23T01:03:31Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -23,6 +23,17 @@ through a deadline beyond the binary length. The counting exponent
 is sharp as a guarantee over all such ranks.
 This rules out the one-hop score of L247 without deciding its
 chain supply hypothesis.
+
+[[theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index|L14622_supercritical_price_at_every_margin_event/]]: At every margin event of the steered backstep the price
+3^(j+1) < 2^(j+D_j+2) holds, for heads of either parity.
+This is the hypothesis H2 of L644, so its epoch corridor (K)
+holds with no hypothesis.
+
+[[theory/wall/wallb/d2_d3/L16075_returns_with_leading_digits/_index|L16075_returns_with_leading_digits/]]: Expanding and contracting returns with the same residue
+and leading binary digits exist at every large length.
+They rule out strict and amortized descent for scores
+reading exact valuations, residues, and leading digits
+at fixed fractions of the binary logarithm.
 
 [[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): fresh exact evaluator (exact window increments,
 s1/s2/s2a schedules, symbolic a + b log2(3) arithmetic) matches the

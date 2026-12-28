@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T05:18:01Z
-updated: 2026-11-25T05:18:01Z
+updated: 2026-12-25T05:36:10Z
 ---
 
 # Theorem B: an automatic word forces a transcendental constant
@@ -53,5 +53,11 @@ constant K of the orbit from x_0 = ⌊α⌋, but the theorem constrains the
 arithmetic nature of K, not the size of its fractional parts {K(3/2)^n}, and
 settles no instance of
 [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's
-question]]. Cautions: the conclusion is conditional on automaticity, which is
-expected to fail; the manuscript is unrefereed.
+question]]. Cautions: the conclusion is conditional on automaticity, which
+fails for every x_0 ≥ 1 by
+[[../wiki/theory/g2_divergence/L15089_factors_of_rational_paths_up_to_complement/_index|L15089]]
+at p/q = 3/2, since an automatic word has at most linearly many factors of
+each length, and by
+[[../wiki/theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(6)]],
+results that assume the finite-place Subspace Theorem and are proved at
+tier 0, unreviewed; the manuscript is unrefereed.

@@ -13,7 +13,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-24T16:36:51Z
+updated: 2026-12-28T02:49:54Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -86,6 +86,9 @@ concerns the arrangement of parities. It excludes all mixed
 products of lower Christoffel words with slopes on the same side
 of $\log_3 2$, and likewise for upper words. It applies to both
 signs, regardless of the number of local minima.
+His [[problems/collatz/no_nontrivial_cycles/claims/2026_12_27_subbarao|classification with both orientations]]
+allows independent reversal of each block. For a single slope
+the possible returns repeat one short block.
 On negative integers,
 [[problems/collatz/no_nontrivial_cycles/claims/2026_09_21_cochin|Cochin's
 unrefereed preprint claims that the 3n − 1 map, the shortcut map on the

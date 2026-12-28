@@ -75,7 +75,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor
@@ -316,6 +316,9 @@ The exponent moves from `0.96928` to `0.9654`.
 - [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) lowers the exponent of clause (d) to `0.96446`]],
   with clauses (b) and (c) here at the horizon `171/100`, the moments
   of blocks of 8, 14 and 16 letters, and a finer clock.
+- [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) lowers it to `2407/2500 = 0.9628`]],
+  with clause (2) of L14538 as the local count in place of clause (c)
+  here.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]]
   needs an exponent below `21/64 = 0.328125`, and
   [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) needs only one below `1/2`]].

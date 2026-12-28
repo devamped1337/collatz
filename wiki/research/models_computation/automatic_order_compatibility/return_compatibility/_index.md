@@ -5,7 +5,7 @@ desc: "Literal return conflicts, a sparse min-plus construction and a sparse-del
 tags: []
 sources: []
 created: "2026-10-28T00:40:00Z"
-updated: 2026-10-28T00:48:33Z
+updated: 2026-12-26T07:43:21Z
 ---
 
 # Compatible returns, missing paths and ordinal limits
@@ -23,9 +23,11 @@ updated: 2026-10-28T00:48:33Z
 ***
 
 The target is convergence to one of every ordinary positive integer
-under the halted shortcut Collatz map. The finite comparison and the
-guarded min-plus constructions remain open. The arguments below do not
-prove or refute that target.
+under the halted shortcut Collatz map. By
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+no irreflexive, transitive, synchronous regular relation in numeric
+alignment contains every edge. The guarded min-plus constructions
+remain open. The arguments below do not decide convergence.
 
 1. A synchronous binary relation containing every halted edge, irreflexive,
    transitive and satisfying
@@ -37,12 +39,15 @@ prove or refute that target.
 2. [[theory/models_computation/L7721_diagonal_return_separation/_index|Same-positive-top transfer and eighteen compulsory states]]
    constrain any such comparison. **Gap A1:** construct a finite diagonal
    right congruence compatible with every actual return, or prove an
-   unbounded obstruction. The finite lower bound does neither.
+   unbounded obstruction. The finite lower bound does neither, and L9486
+   does not decide this gap on its own. Since the comparison does not
+   exist, such a congruence cannot lead to one.
 3. [[theory/models_computation/L7722_return_cycle_compatibility/_index|A three-way return cycle]]
-   defeats the sufficiency of the retained pair tests. **Gap A2:** construct
-   compatible top relations, including all finite cycles, infinite chains,
-   cross-level composition and one-empty-track endings, then check all four
-   comparison obligations. A1 alone is necessary, not sufficient.
+   shows that the retained pair tests do not suffice. **Gap A2** asks for
+   compatible top relations that handle all finite cycles, infinite chains,
+   cross-level composition, and one-empty-track endings and satisfy all four
+   comparison obligations. L9486 rules out such a construction. A1 alone
+   gives only a necessary condition.
 4. The alternative native ternary word construction retains the source and
    its exact quotient by two. For odd source \(n=2a+1\), its target is
    \(3a+2\), the quotient word with trit two appended. For even sources
@@ -88,4 +93,6 @@ The construction work is a continuation of the
 [[research/models_computation/automatic_order_compatibility/joint_word_costs/_index|missing-boundary alternative left by the finite sequential obstructions]].
 Those exclusions retain their exact hypotheses; neither the present finite
 failures nor the sparse-deletion theorem excludes arbitrary synchronous
-relations or every nonlinear paired guard.
+relations or every nonlinear paired guard. L9486 excludes the simultaneous
+requirements of regularity in numeric alignment, irreflexivity, transitivity,
+and coverage of every edge.

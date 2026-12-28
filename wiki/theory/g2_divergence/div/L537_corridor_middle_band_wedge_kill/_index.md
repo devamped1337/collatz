@@ -35,7 +35,7 @@ depends_on:
   - L325
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill
@@ -70,12 +70,16 @@ mechanism is not proved in this repository. Any argument using
 only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
-**Standing and provenance.** Open, because the tree holds its statement
-and no proof of it. The statement is quoted from the
+**Standing and provenance.** Open, because the tree holds no proof of the
+whole statement.
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves both displayed bounds on the count at every level
+\(j\ge862\), hence on the whole range \(j\ge2311\), and what remains is
+the exact-integer closure, which no page defines, and the sentence that the
+residual reduces to the far band alone. The statement is quoted from the
 spray_chain_pinning door's “Recorded
 frontier” paragraph at author-recorded standing (L565 names it as a
-financing leg without restating it); no proof of the wedge kill is
-filed in this repository and no independent adversarial pass has
+financing leg without restating it); no independent adversarial pass has
 touched it. `evidence/main.py` proves by exact rational arithmetic that
 the bare exponent satisfies \(2^{0.94996j}<2^j/j^4\) for every integer
 \(j\ge2311\), a consistency check of the two displayed shapes that
@@ -99,8 +103,9 @@ specifies those objects.
 
 - [x] The quoted wedge kill and its consumer relation are filed with the
   no-proof-here fence explicit.
-- [ ] Independently recover the hidden \(O(\log j)\) constant and rerun
-  the exact-integer closure through the stated threshold.
+- [ ] Define the exact-integer closure and rerun it through the stated
+  threshold. The count does not need it: L14637 has \(4.13\) in place of
+  the \(O(\log j)\) term.
 - [ ] Audit that the lifetime census covers every corridor middle-band
   window under [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]'s exact convention.
 

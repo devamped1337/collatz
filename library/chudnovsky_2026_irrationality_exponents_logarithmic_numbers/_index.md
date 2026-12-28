@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-11-25T05:14:34Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-26T09:04:43Z
 ---
 
 # Chudnovsky (2026): irrationality exponents of logarithmic numbers
@@ -177,4 +177,8 @@ derived here.
 [[../wiki/research/g1_tower/rhin87_effective_measure_l328/leads/holonomy_icm_installment/_index|The
 holonomy watch lead, which gauges new methods by the effective bounds they
 print]], finds here, as in the pi paper, an exponent without a constant, not a
-figure of the kind it counts. No corpus page consumes this paper.
+figure of the kind it counts. For positive cycles,
+[[../wiki/theory/g0_cycles/L15500_odd_spread_near_four/_index|L15500]]
+uses the two-logarithm estimate of Corollary 11.5 as an explicit
+hypothesis for an eventual bound on the spread of the odd sites.
+It gives no starting period.

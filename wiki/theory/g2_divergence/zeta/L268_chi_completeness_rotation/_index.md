@@ -22,7 +22,7 @@ statement: |
   W is realized by a positive cycle of T_c (some positive odd
   integer x has T_c-trajectory with exact valuations a_1, ..., a_r
   and T_c^r(x) = x) if and only if sign(d(W)) = sign(c) and |d(W)|
-  divides |c| R(W). Under that divisibility every rotation value
+  divides |c| R(W). Under both conditions every rotation value
   x_j = c R(sigma^j W)/d(W) is a positive odd integer, the orbit of
   x_0 = c R(W)/d(W) follows W letter by letter with exact 2-adic
   valuations, and closes after r steps -- driven by the rotation
@@ -35,15 +35,15 @@ statement: |
   of any depth-R* object built on the census is structural (atoms
   with r > R* absent), never arithmetic; (ii) quantitatively,
   conditional on the external adelic-rigidity input P1 (quoted in
-  the body), misses overshoot by the certified relative factor
-  2^r - 1 at every cell, both twins c = +1 and c = -1: there are no
-  near-cycles. [map: Syracuse-form T_c on odd integers; words are
-  tuples of per-step 2-adic valuations]
+  the body), after the sign test, divisibility misses overshoot
+  by the certified relative factor 2^r - 1 at every cell, for
+  either twin c = +1 or c = -1. [map: Syracuse-form T_c on odd
+  integers; words are tuples of per-step 2-adic valuations]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T19:27:41Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # theory/g2_divergence/zeta/L268_chi_completeness_rotation
@@ -82,21 +82,25 @@ theme (see the [[theory/g2_divergence/zeta/_index|theme chapter]]).
 
 **External input for part (b)(ii) only.** The quantitative
 no-near-cycle margin quotes, as a named external input, the
-adelic-rigidity dichotomy **P1**, an author-recorded (tier-0-grade)
-result of a records lane not yet filed in this corpus: *fix (K, N)
+adelic-rigidity dichotomy **P1**, which is
+[[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218]] of this
+corpus: *fix (K, N)
 with K >= 1 and a pointed word w with Delta = 2^N - 3^K != 0; the
 residue rhat_w is computable by modular arithmetic alone, and
 exactly one of (1) |rhat_w| <= B: then the cycle equation closes
 exactly and T has a genuine cycle through rhat_w with word w; or
 (2) |rhat_w| > B: then no cycle has word w, and in fact
 |rhat_w| > (2^K - 1) B -- the interval (B, (2^K - 1) B) contains no
-|rhat_w| for any word whatsoever.* Under the frame dictionary
-(K, N) = (r, E), S_w = R(W), Delta = d(W), statements transport
-verbatim, giving the relative slack factor 2^r - 1. Honesty:
+|rhat_w| for any word whatsoever.* For the signed shortcut use
+$(K,N)=(r,E)$, odd positions $s_i=A_i$ for $0\le i<r$, $S_w=R(W)$,
+and $\Delta=d(W)$. For a specified positive twin, first test
+$\operatorname{sign}d(W)=\operatorname{sign}c$. Only a failure of
+divisibility in that sector invokes the margin. For example, $(1,1)$
+gives $d=-5$, $R=5$, and the signed cycle value $-1$. It fails the
+positive $c=+1$ test but closes at $1$ for $c=-1$.
 (b)(i) and all of (a) stand alone and are proved here; (b)(ii)
 inherits the external input's standing, and nothing downstream in
-this theme builds on (b)(ii). When the input is filed as a claim in
-this corpus, this paragraph should convert to a dependency edge.
+this theme builds on (b)(ii).
 
 **What the census certifies (recorded data, not part of the claim).**
 Running the part-(a) criterion exhaustively gives certified
@@ -178,15 +182,13 @@ retained in this repository.
   report of an independent fresh-context refutation review naming
   its subject date, paths and verdict, graded by a separate
   grader, and stating how it treats part (b)(ii), which rides the
-  unfiled external input P1. The review described in Standing left
-  only its harness there.
+  external input P1, which is [[theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218]].
+  The review described in Standing left only its harness there.
 - [ ] Part (b)(ii) rides the quoted external input P1
-  (author-recorded, not filed in this corpus) and is quarantined --
-  no sibling claim consumes it.
+  (which is L218) and is quarantined -- no sibling claim consumes it.
 
 **Next:**
 
-1. File P1 as a claim of this corpus and convert the (b)(ii)
-   quotation into a `depends_on` edge, as the external-input
-   paragraph itself directs -- the only move that lifts the
-   quarantine.
+1. Rest (b)(ii) on L218 by a `depends_on` edge, through the frame
+   dictionary of the external-input paragraph -- the only move that
+   lifts the quarantine.

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-12-25T01:52:17Z
-updated: 2026-12-25T03:00:55Z
+updated: 2026-12-26T09:55:51Z
 ---
 
 # Uniform exact-depth limits and sharp parity laws in pruned 3x+1 trees
@@ -48,3 +48,13 @@ See also [[bobcik_2026_exact_depth_asymptotics/_index|the results on individual 
 for the same choice of weights at almost every root.
 The article treats other weights and longer records
 in §26, with exceptions of Haar measure zero.
+
+## Use in the corpus
+
+[[../wiki/theory/models_computation/tao_power_rate/L15505_sharp_range_for_parity_continuations/_index|L15505]]
+uses the [[bobcik_2026_uniform_exact_depth_limits/histories|signed estimate]]
+at block size $2^{60}$ through
+[[../wiki/theory/models_computation/tao_power_rate/L15075_leaf_residues_given_the_history_of_counts/_index|L15075]].
+It enters the exact maximum for parity continuations on
+a binary interval and on an octave. The relative estimate
+at fixed fractions below the cutoff is independent of it.

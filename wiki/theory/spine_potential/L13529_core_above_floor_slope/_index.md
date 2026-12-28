@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: [L13523, L13528, L5432, L13522]
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-24T21:21:40Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope
@@ -121,6 +121,8 @@ most `7/16` of a gap per term.
   to `0.9739`, and
   [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 lowers it to `0.96446`]]:
   `d_(1/2) <= 0.96446`.
+  [[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) lowers it to `2407/2500 = 0.9628`]];
+  like L13537 it uses the finite-place Subspace Theorem.
 
 The first term of the bound in (b) is conditional on
 [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432]]
@@ -266,8 +268,8 @@ core above their own floor: at least `2^((21/32)(1 - tau) h)` of them.
 **What must not be concluded.**
 
 - **L527 is not proved.** The hypothesis of clause (a) is open, and so
-  is every bound for `d_tau` below `1 - I tau`, and below the `0.96446`
-  of L13537 at the half floor.
+  is every bound for `d_tau` below `1 - I tau`, and below the `0.9628`
+  of L14646 at the half floor.
 - **The zero counts decide nothing.** `D_tau(h) = 0` for every
   `h <= 40` because no start below `2^40` has 16 odd terms per bit
   before its first 1. The claim concerns starts with more.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T21:16:46Z
+updated: 2026-12-24T21:59:57Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/plus_side_linear_cone_occupancy
@@ -58,6 +58,9 @@ plus-side in-strip finiteness follows from:
 
 > **NO-PERSISTENT-DENSITY**: no divergent T-orbit occupies a positive
 > fraction of a dyadic block at infinitely many scales.
+
+[[theory/g2_divergence/L14636_level_counts_below_the_entropy_rate/_index|L14636]]
+(tier 0) proves this statement.
 
 Implication direction: NO-PERSISTENT-DENSITY implies plus-side in-strip
 finiteness (bridge = the cone plus the L325(c) consumption; a one-page

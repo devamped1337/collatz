@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/h2_conditioned_spray_dock
@@ -70,7 +70,9 @@ the H2 hypothesis must enter through a non-budget channel.
    (tier 1, on the acceptance record under its card's
    `evidence/verify/refutation_review_4/`): the hover channel is
    closed and the floor reduces to the SPRAY residual — capping
-   block-entry counts R_j at O(2^j/(j^2 (log j)^{1+eps})).
+   block-entry counts R_j at O(2^j/(j^2 (log j)^{1+eps})), a cap that
+   [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+   (tier 0) proves on every orbit with distinct values, with no H2 input.
 6. GAP — the H2-conditioned spray cap (owner: this program, jointly with
    the floor program's spray terrain). On germs with H2-at-V the
    anchors carry a FINITE type alphabet (sigma, rho) with
@@ -80,8 +82,8 @@ the H2 hypothesis must enter through a non-budget channel.
    usable input. The question: does conditioning block-entry chains on
    the recurring anchor type contract joint entry-pair class counts
    strictly below the product of single counts? A conditioned
-   contraction gives the spray cap on H2 germs, and by 4–5 the DIV
-   face dies. This is where the
+   contraction would give the spray cap on H2 germs, which entry 5
+   has without it; the contraction question itself stays open. This is where the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/reset_chain_transience/_index|reset
    route]]'s SP2 pose and the floor program MEET.
 

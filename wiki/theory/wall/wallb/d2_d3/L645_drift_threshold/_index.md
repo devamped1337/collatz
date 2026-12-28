@@ -227,7 +227,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-10-07T21:01:36Z
+updated: 2026-12-24T11:44:19Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold
@@ -372,7 +372,9 @@ python3 wiki/theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/event_pair_ma
   PROVED but too weak: it fires at only 26 of 303 first-event
   openers because D_j outruns b; sharpening it needs a prefix-wise
   bound A_j - A_{k+1} <= (j-k) log2 3 + beta_j - c for every k,
-  which is a statement of H2's family (L644(K) is conditional on H2)
+  which is a statement of H2's family (H2 itself, at the event
+  epoch, is proved in
+  [[theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index|L14622]])
   and is not a theorem in this tree. Recorded as a failed approach
   with that obstruction.
 - [ ] OPEN: negative-arm strictness in T4 (|eta| = 1 is permitted by

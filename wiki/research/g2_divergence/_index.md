@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-24T21:23:21Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # research/g2_divergence
@@ -156,8 +156,8 @@ spend -- the DIV-CLOSE equivalence package, crash tables and basin
 absorption, the mod-3 sieved packing cap, occupancy capacity,
 run-count laws, dwell caps and in-block dwell rigidity, the
 supercritical count escape. The floor holds through the Garcia-Tal
-import (L683); the internal floor program's residual is the spray
-count.
+import (L683). L14637 bounds the spray count, the residual of the
+internal floor program.
 
 [[research/g2_divergence/exact_factorization_l393/_index|exact_factorization_l393/]]: Approaches around L393, which factors FLOOR as kill(DIV) and
 kill(FD) and, conditionally on the L535 weld, reduces kill(FD) to
@@ -168,13 +168,10 @@ Family-N band sub-family unrealizable by divergent orbits, and give
 a conditional S-unit exclusion at bounded-depth checkpoints,
 run-count bridge missing.
 
-[[research/g2_divergence/gf/_index|gf/]]: The gf family, the orbit generating-function line: a divergent orbit
-forces an irrational generating function (L172: rational generating
-functions force eventual periodicity, Bell-Lagarias resolution), and
-L180's pinning package records why transcendence-grade upgrades stall at
-convergence radii; research situates L172 in literature and holds L180's
-open doors. Open: an analytic input separating divergent from convergent
-orbit series.
+[[research/g2_divergence/gf/_index|gf/]]: Generating functions of orbits. L172 connects rationality
+with periodicity. L180 and L15478 constrain attempts to use
+the radii across all places. The arithmetic progression
+question concerns the value-set indicator.
 
 [[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984: no positive shortcut orbit has upper odd density one,
 the growth ceiling below log(3/2). This page has the target and its

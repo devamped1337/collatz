@@ -70,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L9971]
 created: 2026-12-08T14:46:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-26T20:17:45Z
 ---
 
 # theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance
@@ -95,10 +95,10 @@ scan for dim_H > 5/6.
 
 ***
 
-**Delivers the unconditional zero-import sub-`0.32` counting record
-`N(X) << X^(31984/100000)` for `{110, 101}^infty` (`L9960`), pushes the
-folded-superdigit tapered record to `N(X) << X^(277809/10^6)` while
-proving an architecture floor `> 2775/10000`, determines the exact
+**For `{110, 101}^infty` (`L9960`), this gives
+`N(X) << X^(31984/100000)` without imports and
+`N(X) << X^(277809/10^6)` using Schlickewei (1977). It
+proves an architecture floor `> 2775/10000`, determines the exact
 physical additive energy `E_k(l) = (2^k + 2)^l`, proves zero-import
 power-law centered exceedance `||theta (9/8)^n|| > B_D + eps n^(-C_*)`
 (`C_* < 1/11`), and tightens the uncountability bracket to
@@ -154,11 +154,18 @@ Clause (b) pushes the Subspace-Theorem folded-superdigit method to
 `L = 6` (`int64`-exact via channel-norm bounds) and unequal terminal
 weights to hit `0.277809`, while simultaneously proving that the
 disjoint tapered-terminal folded-majorant/Holder architecture hits an
-intrinsic wall above `0.2775` (within `0.00031` of the achieved record).
+intrinsic wall above `0.2775` (within `0.00031` of this bound).
 
 Clause (c) computes the exact physical additive energy `(2^k + 2)^l`
 and shows that real-order two-group projection models cannot beat
 `11/40 = 0.275` even under grid pricing `c = 1`.
+At order two, subtracting two pair sums gives digits in
+$[-2,2]$, which reduction modulo eight distinguishes. For the
+strict Mahler language at $3/2$,
+[[theory/models_computation/L15362_terminal_collisions_for_mahler_words/_index|L15362(d)]]
+gives equal exponential rates for the two counts even though
+reduction modulo $2^n$ gives extra collisions at every length
+$n\ge1$.
 
 Clause (d) proves power-law exceedance above the Dubickas/Thue-Morse
 threshold `B_D` with exponent `C_* < 1/11` via an integer Hankel
@@ -229,6 +236,16 @@ complete under ten seconds.
 
 ## Roadmap
 
+[[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+retains the four terminal weights and sums the Fourier weights
+modulo powers of nine in the middle and powers of eight at
+the end. With a direct separation proof it gives exponent
+$0.277801$ even for a finite test in translated intervals.
+The joint weights of
+[[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+give $0.262768$ for infinite followers outside the class
+covered by (b)(ii).
+
 - [ ] Independent fresh-context adversarial verification (tier 1)
-- [ ] Break past the `0.2775` disjoint tapered-terminal architecture
+- [x] Break past the `0.2775` disjoint tapered-terminal architecture
       barrier by coupling blocks across projections

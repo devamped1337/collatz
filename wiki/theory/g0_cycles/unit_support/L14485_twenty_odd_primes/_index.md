@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L13889, L14036]
 created: 2026-12-23T04:48:40Z
-updated: 2026-12-23T04:56:43Z
+updated: 2026-12-24T04:33:47Z
 ---
 
 # theory/g0_cycles/unit_support/L14485_twenty_odd_primes
@@ -133,7 +133,10 @@ octave and the finite arithmetic.
 
 ## Roadmap
 
-The count allows the same omitted primes to serve different
-indices for one radicand. Their actual first indices are
-unique. Accounting for that constraint could further limit
-the supports of size twenty.
+The [[research/g0_cycles/odd_prime_support/six_sites|six-site argument]]
+uses disjoint pairs of first prime occurrences at each fixed
+radicand to rule out supports of size twenty and twenty-one.
+The [[research/g0_cycles/odd_prime_support/squarefree_parts|return calculation modulo 25]]
+excludes the exceptional subgroup even when only primes occurring
+to odd exponent at some site are used. Both arguments allow
+larger supports.

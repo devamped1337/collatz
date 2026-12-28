@@ -15,7 +15,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:11:25Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/leads/two_binade_calculus
@@ -92,9 +92,11 @@ residual class -- cycles meeting two or more binades, the exclusion front
 beyond the W92* crown -- is exactly what the multi_block_cycles door works. On
 the divergence face, a global corridor-complexity bound is the counting input
 of the corridor-closure door on the G2' front, squeezing the spray residual --
-the sole open remainder of the run-mass decomposition, carried on
+the remainder of the run-mass decomposition, carried on
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325, the
-reciprocal-sum floor program both extension doors feed]]. That decomposition is
+reciprocal-sum floor program both extension doors feed]]. Its count is bounded by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) without that input. That decomposition is
 an alternative route, not a requirement: L325's card records the floor itself
 as supplied by
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0). One

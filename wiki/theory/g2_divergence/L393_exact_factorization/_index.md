@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -268,10 +268,13 @@ awaits its non-author fidelity audit.
 factorization names the two cells, and their emptiness comes from the post-L683
 reading above (L683 at tier 0, kernel-checked, with L325(e) at tier 1, and
 with (a)), not from this row's own warrant. It does not assert the two-band
-closure (which no filed row asserts:
+closure, only the reduction TO it. The count shape of that closure holds for
+both bands by
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0), which bounds the runs of level j by 2^j/j^3 for every j >= 642;
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], refuted
-as stated and re-scoped in place, is a conditional cashing lemma), only the
-reduction TO it. The obstruction inventory for the two-band
+as stated and re-scoped in place, is a conditional cashing lemma. The
+obstruction inventory for the two-band
 route to kill(FD) lives on the
 [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
 door.
@@ -286,8 +289,8 @@ door.
   regardless.
 - [ ]
   [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
-  -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
-  obstruction inventory.
+  -- the 2^j/j^{2+eps} count shape of the two bands holds by L14637; what
+  (d) still needs is the reduction of L535.
 - [x] Clauses (a)+(b) received an independent fresh-context
   adversarial verification (the isolated fresh-context pass reporting on
   2026-07-30T06:48:14Z): refuted-as-stated on the exactness-attribution

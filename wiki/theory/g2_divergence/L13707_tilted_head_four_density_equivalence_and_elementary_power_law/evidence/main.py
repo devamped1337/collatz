@@ -7,7 +7,8 @@ Verifies:
      prefix ratios.
   2. Clause (b): 1/ln 2 bounds, Pade order/determinant/Lucas divisibility,
      complete 4-D Pade cell certificate (1,874 vertices, 873 cells), exact
-     depth-12 binary H_3(f), archived C Base-3 cubic gap operator (48372880 at
+     depth-12 binary H_3(f), five-block agreement and cubic graph bound,
+     archived C Base-3 cubic gap operator (48372880 at
      depth 8; depth 6 under --quick), and exact 32-term rational log saving
      > 0.056032 (> 15,980x Nashida).
   3. Clause (c): exact binomial entropy and irrationality-measure escape
@@ -355,6 +356,100 @@ def check_h3_identity_and_depth12() -> bool:
     return q.bit_length() == 19
 
 
+def check_five_block_graph() -> bool:
+    """Test actual equal-Z triples, good-cut spacing and the cubic graph bound."""
+
+    def follow(x: int, n: int, d: int) -> tuple[int, int]:
+        word = 0
+        for k in range(n):
+            word |= (x & 1) << k
+            x = (3 * x + d) // 2 if x & 1 else x // 2
+        return word, x
+
+    def offset(word: int) -> int:
+        c = 0
+        for j in range(word.bit_length()):
+            if (word >> j) & 1:
+                c = 3 * c + (1 << j)
+        return c
+
+    def triples(words: dict[int, int]) -> Counter[tuple[int, int]]:
+        # Distinct words can contribute at the same integer.
+        xs = words.values()
+        return Counter((y - x, z - x) for x in xs for y in xs for z in xs)
+
+    def check_cut(t: int, h: int, i: int, d: int) -> bool:
+        modulus = 1 << (h + t - i)
+        bound, lifts = 1 << (t - 4), 1 << (h - i + 1)
+        mask = (1 << t) - 1
+        groups: dict[tuple[int, ...], dict[int, list[tuple[int, ...]]]] = {}
+        for x in range(1 << (h - 1), 1 << h):
+            word, _ = follow(x, h + t, d)
+            a, b = word & mask, (word >> t) % (1 << (i - t))
+            y = (word >> i) & mask
+            mid, z = (word >> (i + t)) % (1 << (h - i - t)), word >> h
+            # Maximize 3^(suffix count) / 2^(suffix length), including empty.
+            _, split = max((3 ** (y >> j).bit_count() << j, j) for j in range(t + 1))
+            suffix = (y >> split).bit_count()
+            key = (a.bit_count(), b, y.bit_count(), split, suffix, mid, z.bit_count())
+            u, r = divmod(x, 1 << i)
+            v, anchor = divmod(follow(r, i, d)[1], 3 ** b.bit_count())
+            if ((anchor << (i - t)) - d * offset(b)) % 3 ** b.bit_count():
+                return False
+            row = (a, y, v, d * offset(y), u)
+            groups.setdefault(key, {}).setdefault(z, []).append(row)
+
+        branching = distinct = False
+        for (na, b, ny, *_), buckets in groups.items():
+            slope = 3 ** (b.bit_count() + ny)
+            # Test positive w and both signs of m by inverting the odd multiplier.
+            inverse = pow(slope * 3**na, -1, modulus)
+            good = all(
+                lifts < inverse * w % modulus < modulus - lifts
+                for w in range(1, bound + 1)
+            )
+            left, right = {}, {}
+            edges: dict[int, set[int]] = {}
+            observed: Counter[tuple[tuple[int, int], tuple[int, int]]] = Counter()
+            for rows in buckets.values():
+                for a, y, v, w, u in rows:
+                    left[a], right[y] = v, w
+                    for _, _, v1, w1, u1 in rows:
+                        dv, dw = v1 - v, w1 - w
+                        if (slope * (dv + 3**na * (u1 - u)) + dw) % modulus:
+                            return False
+                        edges.setdefault(dv, set()).add(dw)
+                        for _, _, v2, w2, _ in rows:
+                            observed[(dv, v2 - v), (dw, w2 - w)] += 1
+            if good:
+                for values in edges.values():
+                    if any(0 < x - y <= bound for x in values for y in values):
+                        return False
+                    branching |= len(values) > 1
+                distinct |= any(
+                    len({0, s, r}) == len({0, u, v}) == 3 for (s, r), (u, v) in observed
+                )
+
+            # Fixed counts make all word weights equal on each side. Cancel them.
+            f, g = triples(left), triples(right)
+            if any(n > f[p] * g[q] for (p, q), n in observed.items()):
+                return False
+            deg_v = max(map(len, edges.values()))
+            deg_w = max(Counter(w for row in edges.values() for w in row).values())
+            energy = sum(n * n for n in f.values()) * sum(n * n for n in g.values())
+            total = sum(len(rows) ** 3 for rows in buckets.values())
+            if observed.total() != total or total**2 > (deg_v * deg_w) ** 2 * energy:
+                return False
+        return branching and distinct
+
+    return all(
+        check_cut(t, h, i, d)
+        for t, h in ((6, 13), (6, 14))
+        for i in range(t, h - t + 1)
+        for d in (1, -1, 5)
+    )
+
+
 def run_archived_base3_c(depth: int) -> int | None:
     """Compile and run util/base3_cubic_cert.c at the requested depth (returns None if cc absent)."""
     cc = shutil.which('cc')
@@ -411,18 +506,19 @@ def check_scalar_056032(lam3: int) -> bool:
     p_lo = Fraction(63092975, 10**8)
     p_hi = Fraction(63092976, 10**8)
     alpha_val = log2_32(Fraction(3, 1))
-    if not (p_lo < 1 / alpha_val < p_hi):
+    pad = Fraction(1, 10**14)
+    if not (p_lo * (alpha_val + pad) < 1 < p_hi * (alpha_val - pad)):
         return False
 
-    v_up = (
-        log2_32(z0 * y / (1 - y)) + Fraction(1, 2) * log2_32(lam) + Fraction(1, 10**14)
-    )
-    if not (v_up + alpha_val / 3 < 0):
+    v = log2_32(z0 * y / (1 - y)) + Fraction(1, 2) * log2_32(lam)
+    v_lo, v_up = v - pad, v + pad
+    if not (v_lo > -1 and v_up + (alpha_val + pad) / 3 < 0):
         return False
-    c0_up = -log2_32(y * (1 + z0)) + p_lo * v_up + Fraction(1, 10**14)
-    if not (c0_up > Fraction(-1994, 6000)):
+    c0_lo = -log2_32(y * (1 + z0)) + p_hi * v_lo - pad
+    c0_up = -log2_32(y * (1 + z0)) + p_lo * v_up + pad
+    if not (c0_lo > Fraction(-1994, 6000)):
         return False
-    e0_up = log2_32(1 + z0) - p_lo * log2_32(z0) + Fraction(1, 10**14)
+    e0_up = log2_32(1 + z0) - p_lo * log2_32(z0) + pad
     saving_lo = (
         1
         - e0_up
@@ -437,12 +533,14 @@ def check_scalar_056032(lam3: int) -> bool:
         math.floor(saving_lo * scale),
     )
     nashida_hi = Fraction(350614, 10**11)
-    sav1 = Fraction(18, 100) ** 2 / (4 * p_lo * (1 - p_lo) * a2)
-    sav2 = Fraction(41, 1000) * log2_32(p_lo / (1 - p_hi))
+    sav1 = 4 * Fraction(9, 100) ** 2 / (a2 + tail_ln)
+    sav2 = Fraction(41, 1000) * (log2_32(p_lo / (1 - p_lo)) - pad)
+    exceptional = 1 - e0_up + Fraction(30, 1000) / Fraction(37, 8) - Fraction(2, 2**50)
     return (
         got == (-528704823041, -330528299253, 949964598940, 56032561249)
         and saving_lo > Fraction(56032, 10**6)
         and saving_lo > 15980 * nashida_hi
+        and exceptional > Fraction(56032, 10**6)
         and sav1 > Fraction(30, 1000)
         and sav2 > Fraction(30, 1000)
     )
@@ -617,17 +715,24 @@ def main(argv: list[str] | None = None) -> int:
         and check_h3_identity_and_depth12(),
     )
 
+    chk.check(
+        'Clause (b) five blocks: agreement on Z, good-cut spacing and the cubic graph bound',
+        check_five_block_graph(),
+    )
+
     # 3. Clause (b): archived zero-float C Base-3 cubic operator + exact 32-term rational log saving
     if quick:
         lam6 = run_archived_base3_c(6)
-        b3_ok = (lam6 == 48842236) if lam6 is not None else True
+        b3_ok = lam6 == 48842236
         lam3_for_scalar = 48372880
     else:
         lam8 = run_archived_base3_c(8)
         b3_ok = lam8 == 48372880
         lam3_for_scalar = lam8 if lam8 is not None else 0
     chk.check(
-        'Clause (b) Base-3 cubic cert & scalar saving: Lambda = 48372880/10^8, exact 32-term log saving > 0.056032',
+        'Clause (b) Base-3 cubic cert (depth 6, saved depth-8 rate for the scalar check)'
+        if quick
+        else 'Clause (b) Base-3 cubic cert (depth 8) and exact 32-term log saving > 0.056032',
         b3_ok and check_scalar_056032(lam3_for_scalar),
     )
 

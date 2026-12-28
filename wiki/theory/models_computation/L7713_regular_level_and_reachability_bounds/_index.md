@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T17:43:54Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # Automata bounds for odd-step levels and exact reachability
@@ -30,5 +30,9 @@ The [proof](_proof.md) gives the argument. The shared
 
 ## Roadmap
 
-These scoped statements are closed at author standing. The
-[[research/models_computation/automatic_order_compatibility/invariants_and_budgets/_index|global comparison construction]] remains open.
+These scoped statements are closed at author standing. No synchronous relation supplies the global comparison:
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]] excludes an irreflexive transitive one that contains every edge, and
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430]] a well-founded one that contains every halted orbit pair, transitive or not.
+A finite separator does not exist at any size, by [[theory/models_computation/L14156_synchronous_comparisons_along_halted_orbits/_index|L14156]]
+and by part 2 of [[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]], so the bound of 170 states concerns an empty class. The
+[[research/models_computation/automatic_order_compatibility/invariants_and_budgets/_index|global comparison construction]] remains open only outside the synchronous relations.

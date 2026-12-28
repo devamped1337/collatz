@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T19:32:00Z
+updated: 2026-12-26T08:45:17Z
 ---
 
 # Theorem 4: the exponential-sum bound 3P^{1−γ/r²} at prime-power moduli
@@ -85,3 +85,9 @@ reading of the bound and the threshold remark, not a printed statement.
 prime_power_conductor_frontier lead]] prices the theorem as
 equidistribution in the p = 3, k → ∞ regime, citing it through
 Shparlinski's 2016 survey.
+
+[[../wiki/theory/models_computation/tao_power_rate/L15493_descent_in_geometric_progressions/windows|The local parity proof for L15493]]
+assumes Theorem 4 in §3 with $p=2$, $P=\lfloor\sqrt N\rfloor$,
+and $q\equiv3,5\bmod8$. Formula (7) gives $\beta=3,2$ respectively.
+The resulting bound controls middle digits of powers, including at
+dates selected from the orbit.

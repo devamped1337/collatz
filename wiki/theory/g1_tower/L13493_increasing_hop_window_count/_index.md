@@ -33,7 +33,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T09:40:00Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-26T09:34:15Z
 ---
 
 # theory/g1_tower/L13493_increasing_hop_window_count
@@ -231,6 +231,17 @@ limits are on record:
   smaller count may hold; the claim does not assert one.
 - [ ] [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports on the chain determinant has the inequality of sizes that goes with step (I) of the proof, its ceiling of about `d^(3/2)` bits on consecutive anchors, a form of the valuation with no convexity, and windows on which the determinant is zero for every start]];
   none of it is derived or reviewed.
+
+For comparison,
+[[theory/models_computation/tao_power_rate/L15365_simultaneous_sparse_scales/_index|L15365]]
+gives a polynomial count of sufficiently large, widely separated
+scales with rational ratios under a product bound at the same
+three places. It requires a lower bound on the size of every
+nonzero integral relation within each vector. Here increasing
+hops give independence of any `n` window vectors. The test by
+separated binary valuations in L15365 does not apply directly
+to the vector in section 3 of the proof, since its first two
+coordinates are both odd.
 
 On the third limit,
 [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|the page of the log-depth family has two reports, under "Counting exceptional subspaces", on what a count of subspaces cannot give for windows cut from one orbit]]:

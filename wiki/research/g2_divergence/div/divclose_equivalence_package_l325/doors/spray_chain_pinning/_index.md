@@ -1,18 +1,18 @@
 ---
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning
 desc: |
-  The live program door: cap the block-run entry counts R_j at the
-  summable log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps)))
-  suffices) via chain pinning -- consecutive j-runs of one orbit are
-  deterministically chained, a two-run joint pin is already priced
-  by the return-gap pin 2^(E+1) > 3^g, and the OPEN contraction
-  question is whether joint entry-pair class counts grow strictly
-  slower than the product of the single counts.
+  Program door on chain pinning. The cap on the block-run entry
+  counts R_j at the summable shape O(2^j/(j^2 (log j)^(1+eps)))
+  holds by L14637: R_j <= 2^j/j^3 from j = 642. Consecutive j-runs
+  of one orbit are chained, a two-run joint pin is priced by the
+  return-gap pin 2^(E+1) > 3^g, and the OPEN contraction question
+  is whether joint entry-pair class counts grow strictly slower
+  than the product of the single counts.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning
@@ -21,8 +21,8 @@ updated: 2026-10-07T22:12:08Z
 
 ***
 
-**Target.** The SPRAY residual -- the sole surviving obstruction of
-the reciprocal-sum floor program. In the run reformulation (the run-mass
+**Target.** The SPRAY residual of the reciprocal-sum floor program. In the run
+reformulation (the run-mass
 identity of sibling claim
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]),
 the floor is equivalent to run-mass convergence; with the
@@ -30,8 +30,11 @@ hover residual closed on distinct-values orbits by the dwell-cap
 theorem [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]],
 what remains is a cap on the NUMBER R_j of block-j runs. Sufficient shape:
 R_j = O(2^j/(j^2 (log j)^{1+eps})) -- a log-weighted summable density,
-strictly below the block-capacity order 2^j that counting arguments
-deliver.
+strictly below the block-capacity order 2^j.
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) proves this cap, with R_j <= 2^j/j^3 for every j >= 642, by
+counting the visits of the orbit to the block. It does not go through
+chain pinning, and the contraction question below stays open.
 
 **The mechanism this door names.** Consecutive j-runs of one orbit
 are deterministically chained: the entry of run n+1 is a function of
@@ -92,10 +95,11 @@ zero-switching-entropy stratum
 pointwise and j-free, leaving the switching entropy of the
 window-word stream as that route's named residual. Composed, these
 make the spray kill candidate-complete at recorded standing --
-the surviving demand on this door is the COMPOSITION of the two band
-caps into a minted entry-count cap (see the both-bands quantifier on
-L330's capacity_composition_lp door) and the contraction question
-below, which none of the recorded rows answers.
+L14637 proves the counts of L537 and of L538 (i), (ii) from levels 642
+and 862 and bounds all runs of level j together, so both bands (see the
+both-bands quantifier on
+L330's capacity_composition_lp door). The surviving demand on this door is
+the contraction question above, which none of the recorded rows answers.
 
 **Starting material.** Lemma T (Terras pinning, restated as the forced-word
 rigidity of sibling claim

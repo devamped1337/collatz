@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:10:00Z
-updated: 2026-10-07T22:10:36Z
+updated: 2026-12-26T05:00:01Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/board_composition_path
@@ -153,14 +153,17 @@ entry 1.
    Entrance-band package with Lemma ST; the wedge kill (≤ 2^j/j^4, j ≥ 2311,
    exact-integer closure); the far-band cap (≤ 2^j/j^3 exact on
    j ∈ [994, 100000]; analytic ~2^{0.9502j} beyond); the chain-suffix visit
-   cap on its exact import cone.
+   cap on its exact import cone. The counts of the wedge kill and of the
+   far-band cap are proved, at every level from 862 and 642, by
+   [[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+   (tier 0).
 7. **GAP g1 — the composed write-up (owner: L565's `composed_write_up`
    door).** The window-to-run-to-mass bookkeeping as one argument; until it
    lands, kill(S) stands at recorded strength only.
 8. **GAP g2 — the up-window tail past j = 100000 (owner: L565's
-   `up_window_tail` door).** The only financing segment with no
-   exact-integer certificate; any exponent c < 1 with polynomial headroom
-   suffices. The sharpest single DIV target.
+   `up_window_tail` door).** L14637(a) bounds the number of these windows at
+   every level with an exponent below 1; the charge of one up-exit window
+   remains.
 9. **GAP g3 — the Lemma ST candidate mint (owner: L565's `lemma_st_scope`
    door, re-scoped).** The import act is DEAD as posed: no reachable ST
    statement exists in repo, git history, or the published record, and the
@@ -171,17 +174,16 @@ entry 1.
    definable IN-TREE as the census capacity crossing and the gap converts
    to a MINT: state and prove the ST candidate on the census class,
    quantifier explicit — until the mint lands the composite consumes ST as
-   a named hypothesis on its pinned priority class. The ST-free complement is now split exactly on the
-   registered chain count: LOW (`100c<=66j+100`) carries an O(j^2) charge
-   on a filed row (L343(a) plus the class definition), but its j^-4 count
-   and HIGH's weighted count `sum c=O(2^j/j^3)` are BOTH uncarried
-   hypotheses — the graved-leg section on that route proves the L341(iii)
-   census can supply neither count shape on this class. The exhaustive
-   census (j through 30) exposes HIGH at every level 16-30 and shows both
-   normalized count coefficients rising throughout the enumerable range
-   (no onset of the hypothesized decay), proving no asymptotic either
-   way; the live replacement object is (DECAY)/the exit-side confinement
-   estimate. Two unverified candidates now ride this seam
+   a named hypothesis on its pinned priority class. Split the complement
+   by the registered chain count. LOW ($100c\le66j+100$) has a charge
+   $O(j^2)$ by L343(a) and the definition. L14637 gives the lifetime
+   count $O(2^j/j^4)$. For HIGH, L14637(e) gives the weighted count
+   $\sum c=O(2^j/j^3)$ for down-windows on one distinct orbit, counting
+   segments strictly after the exit through the return. Neither estimate
+   applies to the separate census over all possible exits. That census
+   finds HIGH at every even level from 16 to 30. Neither the samples nor
+   summation of L341(iii) decides the proposed asymptotic estimate
+   (DECAY) for the census. Two unverified candidates remain
    (provisional premises; dependent conclusions inherit their unresolved
    verification standing): the
    Terras-partition transfer posing the LOW j^-4 count closed AS WRITTEN

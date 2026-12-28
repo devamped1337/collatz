@@ -5,12 +5,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/g1_tower/pointwise_slack
 
 [[theory/g1_tower/_index|..]]
+
+[[theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index|L14618_fixed_depth_premise_from_evertse/]]: Evertse's Theorem 2 supplies the fixed-depth premise of
+L8846 exactly, with a constant depending only on the depth.
+Under that theorem the lower-profile supplier is equivalent
+to path exclusion with no other premise. Exclusion itself
+stays open.
 
 [[theory/g1_tower/pointwise_slack/L15004_commuting_tails_without_subspace_premise/_index|L15004_commuting_tails_without_subspace_premise/]]: The commuting-tail exclusion of L8872 holds without its
 Subspace Theorem premise, and already when clocks of at least 74
@@ -23,6 +29,19 @@ every fixed lower bound on the clocks would refute L8833
 and L8843. Thus L10771 contradicts both. A seven-edge cycle
 refutes L8843 at every cutoff k0<=99. None of the three
 open statements follows, and L3797 and L527 remain open.
+
+[[theory/g1_tower/pointwise_slack/L15212_common_repetition_shadow_of_slack_suppliers/_index|L15212_common_repetition_shadow_of_slack_suppliers/]]: Repeating a floor cycle turns each open supplier L8833, L8843,
+L8859 and L8864 into an inequality on floor cycles. With cutoffs
+and constants existential, each of the four is equivalent to one
+open statement: some cutoff admits no floor cycle. Such a cutoff is
+at least 117. Floor cycles at every cutoff would refute these four
+and L3789 at once. It proves none of them and says nothing about
+their path content.
+
+[[theory/g1_tower/pointwise_slack/L16074_unit_terms_and_clock_thresholds/_index|L16074_unit_terms_and_clock_thresholds/]]: Matching powers of two modulo powers of three builds
+short unit sums at each large height and long ordered
+paths with toll one. The paths force lower bounds on the
+dyadic cutoff in uniform finite-path inequalities.
 
 [[theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack/_index|L8833_uniform_pointwise_slack/]]: An open finite-prefix price bound sufficient to exclude the specified infinite paths.
 

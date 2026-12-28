@@ -6,15 +6,14 @@ desc: |-
   words (cycles excluded by Cor C.1). Since q is margin-independent,
   g0_cycles's divisor chapter (L73 rank-2 lattice, L74 forced prime
   classes, L79 conditional window rays) transports to the depth-unbounded
-  fooling census -- an arithmetic skeleton for
-  register-avoidance/modulo-base doors and L73 mod-p^2's first external
-  consumer.
+  fooling census -- an arithmetic skeleton for the register-avoidance
+  door and L73 mod-p^2's first external consumer.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport
@@ -89,9 +88,9 @@ and the live sign/range/domain emptiness target, posed over blind
 per-q enumeration]], and
 [[research/models_computation/automatic_certificate_kills_l347/doors/third_obligation_class/_index|the
 third_obligation_class door names the fooling web as one of the two
-known enemy populations, both collapsing at high thresholds, past
-which any uniform impossibility proof must find a third obligation
-class]].
+known enemy populations, both collapsing at high thresholds; the
+obligation class beyond them, which a uniform impossibility proof
+needs, is supplied by the forced orbit pairs of L15203]].
 One dormant door gains its first out-of-area consumer:
 [[research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|L73's
 mod_p2_lifting door records the mod-p^2 lattice refinement as
@@ -100,21 +99,21 @@ dormant precisely because no band consumer needs global p^2-density]]
 consumer.
 
 **What it buys.** An arithmetic skeleton where the census has
-blind enumeration, chaining toward G0 through L347's own doors. The
-register-avoidance program's live target -- register residues
-systematically missing the divisibility windows mod q -- inherits
-L73's subgroup arithmetic per prime of q (orders, lattice slice) and
-L74's forced classes instead of treating each q as an opaque
-modulus; the
-[[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|n5_window
-frontier]] and the third-obligation-class hunt would read the same
-structured population wherever fooling obligations enter their
-instances; and
-[[research/models_computation/automatic_certificate_kills_l347/doors/modulo_base_architecture/_index|the
-modulo_base_architecture search -- where a surviving candidate would
-be a G0 proof -- would price its searched tail against a census with
-a skeleton rather than an enumerated one]]. Navigation only: nothing
-here moves standing on either endpoint.
+blind enumeration. The register-avoidance program's live target --
+register residues systematically missing the divisibility windows
+mod q -- inherits L73's subgroup arithmetic per prime of q (orders,
+lattice slice) and L74's forced classes instead of treating each q
+as an opaque modulus; the
+[[research/models_computation/automatic_certificate_kills_l347/doors/n5_window/_index|finite
+N = 5 systems of n5_window]] would read the same structured
+population wherever fooling obligations enter their instances. The
+skeleton serves these finite questions and not a search for a
+certificate: no P1 certificate exists with any number of states, by
+[[theory/models_computation/L15204_no_p1_certificate_of_any_size/_index|L15204]]
+(tier 0) and by part 2 of
+[[theory/models_computation/L15203_no_synchronous_separator_of_orbit_pairs/_index|L15203]]
+(tier 0). Navigation only: nothing here moves standing on either
+endpoint.
 
 **Upgrade condition.** Two steps, either sufficient for promotion to
 route. (1) File the zero-margin identification as a checked

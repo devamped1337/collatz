@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:48:31Z
+updated: 2026-12-24T12:01:56Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/realizability_miss_rate
@@ -48,8 +48,10 @@ on distinct-values orbits off eventual periodicity), which routes through
 residue/suffix composition and fires criterion (f) directly. With (H)
 discharged, this door is sharpening-only: a miss-rate theorem would
 sharpen the dwell-cap constant and provide an independent second route to the
-same kill, but it does not gate the program. The live program residual is the
-spray count, carried on
+same kill, but it does not gate the program. The program's other residual is the
+spray count, which
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds and whose chain-pinning question is carried on
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 -- note (c) here is structurally blind to it (dwell-1 runs carry an empty word,
 E_min(1) = 0).

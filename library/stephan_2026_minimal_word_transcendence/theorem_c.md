@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T05:18:01Z
-updated: 2026-11-25T05:18:01Z
+updated: 2026-12-25T05:36:10Z
 ---
 
 # Theorem C: superlinear complexity or an irrational constant
@@ -46,10 +46,15 @@ Corvaja–Zannier Main Theorem and the repaired Nair–Kumar–Rout pair theorem
 both derived in the paper's Lean development from the cited subspace theorem;
 nothing was built here.
 
-Use: context only, like Theorem B. The two horns are each open: the first
-would improve Dubickas's linear floor for this word, the second is a
-conditional irrationality statement for K(3) at x_0 = 1 (Remark 5.10).
-Neither touches the condition {K(3/2)^n} < 1/2 that would make K a Z-number,
-so the theorem settles no instance of
+Use: context only, like Theorem B. The first horn holds for every x_0 ≥ 1, as
+the limit P(w, m)/m → ∞, by
+[[../wiki/theory/g2_divergence/L15089_factors_of_rational_paths_up_to_complement/_index|L15089]]
+at p/q = 3/2 and by
+[[../wiki/theory/g2_divergence/L15201_superlinear_complexity_for_the_two_three_class/_index|L15201(4)]],
+which assume the finite-place Subspace Theorem and are proved at tier 0,
+unreviewed. This improves Dubickas's linear floor for this word. The second
+horn is open, a conditional irrationality statement for K(3) at x_0 = 1
+(Remark 5.10). Neither touches the condition {K(3/2)^n} < 1/2 that would make
+K a Z-number, so the theorem settles no instance of
 [[../wiki/problems/diophantine/mahler_three_halves_problem/_index|Mahler's
 question]]. The manuscript is unrefereed.

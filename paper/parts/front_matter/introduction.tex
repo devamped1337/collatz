@@ -610,7 +610,30 @@ minimum classes of positive mass. To address the support question
 in \cite[\S12]{lyapunovweaver2026terminal}, observe that
 $u\mapsto-\log_2 u$ is bi-Lipschitz on the support of the correction
 measure. The closed support of the logarithmic correction at $1$
-therefore has length zero.
+therefore has length zero. How fast does its neighborhood shrink?
+For a fixed odd target Burda \cite[Theorem~2]{burda2026} gives
+an upper bound. For every fixed $y$ prime to three we obtain
+\[
+ \bigl|\{v:\operatorname{dist}(v,\operatorname{supp}\mu_y)
+                    \le\epsilon\}\bigr|
+         \asymp_y \frac{1}{\sqrt{\ln(1/\epsilon)}} .
+\]
+The same order holds for the logarithmic correction and for the
+closure of all first-visit corrections. \Cref{mark_neighborhoods}
+gives bounds in terms of $\mu_y(I)$ inside each interval $I$,
+with absolute constants and uniform additive errors.
+
+We can discard both endpoints. Take all errors
+$\mathcal E_n(x)=\log_2(2^n T^nx/(3^{J_n(x)}x))$
+for $x\ge1$ and $n\ge0$. Let $\mathcal D$ be their closure modulo
+$d=\log_2(4/3)$, the error of one lap of the cycle $1,2$.
+For a closed set $F$ on this circle, let $B(F)$ consist of the
+points where, in every open arc about the point, the length
+within $\epsilon$ of $F$ times $\sqrt{\ln(1/\epsilon)}$ tends
+to infinity. By \cref{error_core}, every start reaches one
+exactly when $B(\mathcal D)=\{0\}$. An extra cycle gives the
+whole circle. In the absence of extra cycles, escape gives a
+null set of Hausdorff dimension one.
 
 \medskip
 \noindent\textit{Changing the clock.}
@@ -1773,6 +1796,13 @@ at least $2^{cm}$ integers $x\in[2^m,2^{m+1})$ satisfy
 \end{enumerate}
 \end{maintheorem}
 
+The exponent in \textup{(2)} persists if we time descent of
+a function $V(x)=\ln(x+1)+o(\ln x)$, as in Subbarao
+\cite[Proposition~2.1]{subbarao2026companion}. For fixed
+$a<1.77251467$ with $a\ge0$, at least $X^{1-a\eta-o(1)}$
+starts $x\le X$ have $V(T^i x)>V(x)$ at every positive time
+$i\le a\log_2 X$. See \cref{rate_corrected}.
+
 For infinite stopping time, a slightly longer deadline improves
 the upper exponent in \textup{(2)}. Uniformly in $z\ge0$,
 \[
@@ -1875,6 +1905,13 @@ For each $\delta>0$, all but a fraction $O_\delta(X^{-c_\delta})$
 of these starts have $H(x)$, $\theta B(x)$ and $\tdown(x)$ finite
 and within $\delta\log_2 X$ of $N$, for some $c_\delta>0$
 (\cref{thm_rate_contact}).
+
+In an example of Muralidhara Subbarao
+\cite[\S22.4]{subbarao2026companion}, we find $109$ smaller
+odd starts at the first shared site. They all reach the same
+maximum odd value on the way there. Only one takes the fewest
+odd steps. The entire list of paths persists on a set of
+positive density (\cref{cor_rate_rises}).
 
 \smallskip
 \noindent\emph{How much does part of a parity word tell us?}
@@ -2624,13 +2661,13 @@ the odd rule by $(3x+d)/2$ allows an integer return with a
 prescribed word $w$ exactly when the reduced denominator of
 $N(w)/D(w)$ divides $d$ (\cref{lem_cycles_cycle_equation}).
 
-Write $q(w)$ for this reduced denominator. Subbarao
-\cite[Theorem~1.1]{subbarao2026cycles} removes the neighbor
-condition for the exclusion. Let $w$ be a product of lower
-Christoffel words or a product of upper words, the reversals of
-the lower ones. Suppose at least two distinct slopes $k/l$ occur,
-all below $\log_3 2$ or all above it. If $L$ is the greatest block
-length, then
+Subbarao \cite[Theorem~1.1]{subbarao2026cycles}
+removes the neighbor condition for the exclusion. His
+classification \cite[Theorem~5.5]{subbarao2026companion}
+also allows each block to be reversed independently. Let $w$
+be such a product with at least two distinct slopes, all below
+$\log_3 2$ or all above it. For the reduced denominator $q(w)$
+and the greatest block length $L$ we have
 \[
               q(w)\ge5,\qquad q(w)\gg 2^{L/2}L^{-5.12}.
 \]
@@ -2647,11 +2684,16 @@ At this weight, suppose $w$ satisfies the hypotheses of
 \cref{theorem_h_cycles} and is \emph{primitive}, meaning that
 no shorter word repeats to give $w$. Then
 \[
- \log_2 q(w)\gg\sqrt n\,\ln n.
+ \log_2 q(w)\gg\sqrt n\,\frac{(\ln n)^3}{(\ln\ln n)^2}.
 \]
-The exponent $1/2$ is sharp. For infinitely many $n$ there are
-primitive products of this form with $\log_2 q(w)=n^{1/2+o(1)}$
-(\cref{thm_cycles_critical_products}). The examples can be chosen
+This order is sharp along an unbounded sequence of lengths
+(\cref{thm_cycles_critical_products}). The lower bound uses
+signed combinations of rotations following rbajaj5
+\cite{rbajaj2026products}. The same bound holds for primitive
+products of two balanced blocks of distinct slopes, even on
+opposite sides of $\lambda$, if the sum of
+$\bigl||v|\lambda-|v|_1\bigr|$ over all block occurrences $v$
+is bounded (\cref{cyc_two_spectra}). The examples can be chosen
 so that
 \[
  \log_2\gcd\bigl(N(w),D(w)\bigr)\sim\log_2 D(w)\sim n.
@@ -3511,6 +3553,47 @@ on the scale $\sqrt n$ about $n$, see
 \cref{mass_windows,mass_cutoff,mass_cutoff_rate}.
 
 \smallskip
+\noindent\emph{Time to a cycle and the first unresolved unit.}
+There is also a test on a single ternary period. For positive
+odd $y$ let $\Pi_m(y)$ be $3^m$ times the probability of the
+Syracuse offset class $y\bmod3^m$ as in \cref{sec:inverse_mass}.
+Put
+\[
+          Q_m=\sum_{\substack{y\le3^m\\y\ {\rm odd}}}
+                           \frac{\Pi_m(y)-1}{y}.
+\]
+Then $Q_m=o(m)$ precisely when every start enters a cycle.
+A subsequence bounded above requires in addition finitely
+many cycles and $\sum_{z\in\heads}t(z)/z<\infty$, where
+$t(z)$ counts odd steps from the head $z$ to cycle entry.
+These conditions suffice for a finite limit.
+
+We use Subbarao's entrance weights
+\cite[Chapters~15--17]{subbarao2026companion}.
+In the odd interval through $X$ group starts by the last
+odd site before exit or by the cycle reached without exit.
+Outside the class of one let $A$ be the least start prime
+to three and $m_X(0)$ the largest initial mass of any class.
+For $X\ge27$ we obtain
+\[
+                 c/A\le m_X(0)\le C A^{-0.0917}.
+\]
+See \cref{mass_label_entrance,mass_cycle_entry,mass_first_unresolved}.
+The constants are ineffective.
+
+At $X=3^N$ write $A_N=A$. Subbarao
+\cite[Theorem~18.3]{subbarao2026companion} proves that
+$A_N/2^N$ has lower limit zero. In fact every interval $I$
+of $H$ consecutive indices $N\ge3$ satisfies, for large $H$,
+\[
+ \frac1H\sum_{N\in I}
+       \left(\frac{2^N}{A_N+1}\right)^{\log_2 3}\gg H^{1/64}.
+\]
+\Cref{mass_delay} also gives a lower bound on the wait,
+possibly infinite, before the path of $A_N$ meets that
+of a smaller odd unit.
+
+\smallskip
 \begin{samepage}
 \noindent\emph{Testing both obstructions without the site labels.}
 Include the target $1$ and give each positive odd $x\le8^n$ mass
@@ -3667,6 +3750,7 @@ to the statements.
 \begin{tabular}{@{}p{.894\linewidth}r@{}}
 \testgroup{Every positive integer reaches one}
 \testrow{The density $\rho$ of visitors is one.}{misses_dichotomy}
+\testrow{Only zero belongs to $B(\mathcal D)$ for the errors modulo one lap.}{error_core}
 \testrow{For $x$ uniform up to $X$, the probability that
 $T^{\lfloor(\log_2 X)/\gamma\rfloor}x$ is odd has lower limit $1/2$.}{terminal_bit}
 \testrow{For $x$ uniform up to $(4/3)^m$, the probability that
@@ -3699,6 +3783,7 @@ threshold counts is one.}{mass_count_tests}
 \testrow{The series $\sum_{n\in V}z^n$ of the visitors
 is D-finite.}{tracks_translations}
 \testgroup{No extra cycle}
+\testrow{The errors $\mathcal E_n(x)$ modulo $\log_2(4/3)$ miss an open arc.}{error_lap}
 \testrow{$R^4\mathcal V\subseteq\mathcal V$.}{theorem_profile_shifts}
 \testrow{$\inf_y a_n(y)/m(y)\to1$ as $n\to\infty$.}{theorem_n_inverse_duration}
 \testrow{The set of real frequencies $\xi$ with $B(\xi)\ne0$ is bounded.}{frequency_cycles}

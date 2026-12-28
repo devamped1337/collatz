@@ -55,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L172]
 created: 2026-07-23T22:45:00Z
-updated: 2026-10-07T22:41:14Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # theory/g2_divergence/gf/L180_pinning_package
@@ -78,48 +78,32 @@ and mutation controls. Exact arithmetic; exit 0 = green.
 
 ***
 
-**Significance.** By
+**Significance.**
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]]
-(the dependency: its C2 makes irrationality of F_n the divergence
-signature this package constrains, and its Lemma A anchors the
-door-(d) crossing shape below), a divergent orbit has irrational
-F_n; the natural upgrade path is to force MORE than irrationality --
-transcendence-grade exclusions via adelic
-rationality/algebraization criteria (Borel-Dwork, Polya-Bertrandias,
-Cantor, Bezivin-Robba, Andre, Bost-Charles). The pinning package is
-the exact, unconditional reason that path stalls at the level of
-convergence radii: every non-archimedean convergence radius of F_n
-is pinned at exactly 1 (Lemma R), so a D2 orbit's adelic product is
-1/lambda < 1 by the D2 hypothesis itself; no finite-window Z-linear
-transform escapes at p = 2 (Prop W), the canonical faithful proxy
-escapes at no prime (Prop W'), and no radii-only criterion below
-radius 1 is even true (family C). Every statement is a wall theorem:
-it closes doors and sharpens the named open target, and the walls
-are proved, not conjectured.
+shows that a divergent orbit has an irrational generating function.
+For $k=\pm1$ Lemma R pins every finite-prime convergence radius at
+one, so on a D2 orbit the product is $1/\lambda<1$. Prop W keeps
+the 2-adic radius at one under fixed nonzero integer windows.
+Prop W' pins the canonical window at all primes for these shifts,
+and shows that each nonzero window preserves rationality in both
+directions. Family C rules out a rationality criterion based solely
+on the stated radii.
 
-**Fence (honesty).** Nothing here claims or approaches D2-exclusion. The package
-is map-blind by design -- every statement holds verbatim on 5x+1 (and is
-machine-checked there), so radii cannot carry a 3-versus-5 distinction; any
-future positive criterion's discriminant must live in the one-step ratio-set
-data ({1/2} u (a, a+1] at C-norm for k = 1; margins 3 < 2^2 < 5), exactly as
-family C's remark pins down. The open program that would use these walls -- a
-Polya-Carlson/Szego analog below radius 1, and the two residual routes it
-leaves -- is recorded on the doors, not claimed:
-[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
-(the named theorem target, four proven constraints, and the sharpened odd-prime
-valuation-growth crossing shape) and
-[[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|ap_dichotomy_indicator]]
-(the one place Polya-Carlson genuinely applies at radius 1 to a forward-orbit
-object, with its unresolved AP branch).
+**Limits.** These four assertions hold for $5x+1$ as well and do
+not exclude D2. The
+[[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|discussion of the ratio criterion]]
+gives a separate counterexample for the stated interval of ratios,
+and distinguishes it from genuine orbit series. For the latter
+[[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|L15478]]
+rules out a larger centered meromorphic disc at every prime,
+including for fixed windows. The
+[[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|arithmetic progression question]]
+concerns a different series, the indicator of the value set.
 
-**Statement provenance.** The statement is faithful to the frozen
-statement of record: the four theorems ARE the claim, and all four
-are proved on this page -- the claim files as proved. (The
-surrounding hunt program that commissioned the package remains open
-and lives on the doors; its standing is not the claim's.) Prop W'(iii)
-holds for EVERY nonzero window transform, not one distinguished
-transform: each is a faithful rationality proxy, and this generality
-is what sharpens the door-(d) crossing shape.
+**Statement provenance.** The claim consists of the four theorems
+in the statement. In particular Prop W'(iii) holds for every nonzero
+window transform. The obstructions for odd primes and meromorphic
+extensions discussed on the research page are separate results.
 
 **How to verify.** [_proof.md](_proof.md) proves all four theorems
 self-containedly (Sub-lemma P, the word-to-orbit periodicity step,
@@ -196,25 +180,14 @@ review of this claim is retained in this repository.
   date and paths, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the retained reviewer harness there is a leg, not a report.
-- [ ]
-  [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
-  -- the named theorem target the package fences, with its four proven
-  constraints and two residual routes.
-- [ ]
-  [[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|ap_dichotomy_indicator]]
-  -- the unresolved AP branch of the Remark-I dichotomy.
-
-**Next:**
-
-1. mt1's route (d): the odd-prime valuation-growth crossing shape
-   (classical Borel-Dwork + window faithfulness + L172), with the
-   5x+1 kill-test duty attached -- the p = 2 side is closed by
-   L174.
-2. mt1's route (e): genuine p-adic meromorphic continuation --
-   poles allowed, no known mechanism; rank it below (d).
-3. ap_dichotomy_indicator -- resolve the AP branch; note the card's
-   own caveat that even a resolution yields no D2 leverage as
-   stated.
+- [x] [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|The MT1 discussion]]
+  gives the ratio-set counterexample. L15478 excludes the
+  odd-prime valuation increase and the larger centered meromorphic
+  discs proposed there for fixed windows of states.
+- [ ] Resolve the
+  [[research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/_index|arithmetic progression branch]]
+  of the Remark-I dichotomy. The indicator forgets the order of
+  the orbit, so this alone would not exclude D2.
 
 ## Research
 

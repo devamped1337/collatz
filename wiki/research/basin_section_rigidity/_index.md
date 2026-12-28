@@ -4,7 +4,7 @@ desc: An exact Boolean-section route to Collatz convergence, with its unresolved
 tags: []
 sources: []
 created: 2026-10-26T06:45:18Z
-updated: 2026-12-24T10:15:17Z
+updated: 2026-12-26T01:44:11Z
 ---
 
 # research/basin_section_rigidity
@@ -59,6 +59,8 @@ published theorem is recorded in the library as claims checked, proof not
 verified; its deep proof is not reconstructed here. The final consumer is
 [[theory/models_computation/L5052_periodic_affine_invariant_conductor/_index|L5052's
 periodic invariant theorem]].
+[[theory/models_computation/L14630_generating_series_of_invariants_are_not_mahler/_index|L14630 (tier 0, under Cobham's theorem and a theorem of Adamczewski, Bell and Smertnig) shows that an equation in one base, 2 or 3, already forces $b=0$]],
+so step 3 needs only one of its two equations.
 
 For this actual $b$, the missing finite-span assertion is equivalent to
 the target: its forward implication is the displayed argument, while
@@ -85,12 +87,22 @@ Under the same theorem, for a nonconstant real invariant,
 [[theory/models_computation/tao_power_rate/L14562_independence_of_affine_sections/_index|L14562]] gives linear independence over $\mathbb R(n)$ for
 all distinct reduced labels, even allowing
 $o(X/\sqrt{\log X})$ exceptions through $X$. This concerns
-linear relations. It does not exclude arbitrary Boolean relations. The
+linear relations. It does not exclude arbitrary Boolean relations. For
+every invariant $f$ and every $v\ge1$,
+$f(3v+1)=f(v)$ or $f(3v+1)=f(9v+4)$, since $T(3v+1)$ is $T(v)$ for odd
+$v$ and $T(9v+4)$ for even $v$. Under the Subspace Theorem,
+[[theory/models_computation/tao_power_rate/L14653_no_mahler_equation_in_base_two_or_three/_index|L14653
+(tier 0) shows that the generating series of a nonconstant real
+invariant satisfies no linear Mahler equation in base two or in base
+three]]. The
 [[research/basin_section_rigidity/kernel_geometry|page on the geometry of
 the kernel]] gives the size of the set where two sections differ. The
 [[research/basin_section_rigidity/elimination_limits|finite Boolean
-elimination lemma]] states the narrower consequence that is held without
-that theorem.
+elimination lemma]] states the consequence for finite equality graphs that
+is held without that theorem. Without it
+[[theory/models_computation/tao_power_rate/L14672_sections_of_low_level_are_distinct/_index|L14672
+(tier 0)]] also shows that the 40 labels above give distinct functions for
+a nonconstant invariant.
 
 ## Controls and integrality
 
@@ -99,7 +111,15 @@ cycles for $5x+1$. Each has a nonzero Boolean indicator vanishing at 1.
 Every control obeys its own native coefficient equations. By L5052 its
 generating function is nonrational, so it cannot have a finite joint
 section span in two independent bases. This conclusion uses the
-simultaneous-base consumer, not a finite rank experiment.
+simultaneous-base consumer, not a finite rank experiment. One base is
+enough to exclude a finite set of sections:
+[[theory/models_computation/L15207_one_kernel_rigidity_in_base_m/_index|L15207 (tier 0) shows, given Cobham's theorem, that each of these indicators has infinitely many sections in base 2 alone, and in base 3 alone for $3x-1$ or base 5 alone for $5x+1$]].
+
+Under
+Cobham's theorem each control also has an infinite kernel in base 2, by
+[[theory/models_computation/L14629_binary_automatic_invariants_are_constant/_index|L14629]],
+and in the base of its multiplier, by
+[[theory/models_computation/L14628_odd_base_automatic_invariants_are_constant/_index|L14628]].
 
 The following entries are certified indices at which the proposed identity
 fails. All involved trajectories close in known finite cycles; unknown

@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L14135, L14158]
 created: 2026-12-22T07:24:20Z
-updated: 2026-12-22T07:43:19Z
+updated: 2026-12-27T03:23:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L14174_reading_a_first_visit_backwards
@@ -111,6 +111,15 @@ The closed supports in (1) may intersect. Recovery uses an exact
 observation in the limit. There is no finite stopping rule here,
 and the exceptional set may depend on $P$. The result places
 no condition on the future orbit of the target.
+
+Under the finite-place rational Subspace Theorem,
+[[theory/models_computation/tao_power_rate/L15783_first_visits_at_matching_scales/_index|L15783(b)]]
+compares first visits to odd $y,z$ prime to three with
+disjoint visitor sets. For starts through $2^N$ with
+deadlines $5N,6N$ and $N\ge 2\log_2 y$, one multiplier
+matches at most a fraction $O(y/\sqrt N)$ of the strict
+first list, even allowing powers of $4/3$ and relative
+tolerance $2^{-N}/N^2$.
 
 ## What was on file and what is new
 

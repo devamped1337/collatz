@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:04:08Z
-updated: 2026-10-07T20:30:51Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate
@@ -144,7 +144,11 @@ same theorem) want a LOWER bound — supply, many digit-constrained
 survivors — the hard direction, the one the full circle method
 exists for. This lead wants an UPPER bound — few digit-restricted
 words land in the fiber — the major-arc/easy half of the same
-decomposition. One estimate, obtained once, used three times; the
+decomposition. One estimate, obtained once, used three times. What
+the two doors need it for, an upper bound below capacity on the lifetime
+window counts of one orbit, is proved by another argument in
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0), so this lead is the consumer that still needs the estimate; the
 statement is self-contained and independent of every Collatz fence.
 
 **The literature home.** Identification by titles and abstracts only

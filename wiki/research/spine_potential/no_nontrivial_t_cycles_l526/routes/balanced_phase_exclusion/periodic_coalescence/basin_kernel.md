@@ -8,7 +8,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-21T22:52:30Z
-updated: 2026-10-21T22:52:30Z
+updated: 2026-12-24T21:24:06Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/periodic_coalescence/basin_kernel
@@ -90,7 +90,9 @@ representatives are, respectively,
  \end{aligned}                                                   \tag{4}
 \]
 
-They are formal representatives, not certified distinct basin functions.
+They are formal representatives. Different pairs in (4) give different
+basin functions unless the basin contains every positive integer, by
+[[theory/models_computation/tao_power_rate/L14672_sections_of_low_level_are_distinct/_index|L14672 (tier 0), which covers all representatives with multiplier at most 27]].
 
 ## The transfer that does hold
 

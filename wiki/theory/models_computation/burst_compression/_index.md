@@ -5,7 +5,7 @@ desc: "Fixed-dimensional Subspace Theorem budgets, exact complete-burst products
 tags: []
 sources: []
 created: 2026-10-27T16:43:58Z
-updated: 2026-12-23T04:56:43Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # Burst compression and arithmetic source costs
@@ -192,6 +192,13 @@ via Phi_b(9,8) and Theta(L^(1+1/j)).
 The content times the first n−2 minima has binary logarithm
 −(log₂ 3)n² + O(n log n). This limits how far the uniform
 lower bound in L12757 can be strengthened.
+
+[[theory/models_computation/burst_compression/L16140_stable_ideals_for_binary_followers/_index|L16140_stable_ideals_for_binary_followers/]]: The binary 9/8 operator acts nilpotently on every finite
+polynomial quotient by a stable ideal. For general digit
+sets a local order formula classifies the stable ideals.
+The two ends of the binomial expansion of finite survival
+give the least surviving start and an explicit upper index.
+Escape of the lower index remains open.
 
 [[theory/models_computation/burst_compression/L4460_distinguished_subsum_budget/_index|L4460_distinguished_subsum_budget/]]: A coordinate-basis exchange argument excludes all small-product exceptional subspaces unless a zero subsum contains the source.
 

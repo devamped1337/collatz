@@ -108,7 +108,7 @@ tier: 0
 depends_on:
   - L13709
 created: 2026-12-10T01:17:45Z
-updated: 2026-12-10T01:17:45Z
+updated: 2026-12-26T09:46:27Z
 ---
 
 # theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws
@@ -312,6 +312,13 @@ matched blocks `(E4)`–`(E5)` without multiplying upper density bounds, and use
 a maximal Hoeffding martingale bound plus reverse-gap anti-concentration
 `(E6)`–`(E8)` to cancel the $\sqrt{\log M}$ crossing-time window.
 
+[[theory/models_computation/tao_power_rate/L15366_joint_syracuse_decay/_index|L15366 (A)]]
+strengthens the digit estimate `(E2)` while retaining $L_j$. For
+fixed $0<\delta<1$ and $0\le u\le j^{1-\delta}$ the error is at most
+$\exp(-c_\delta(\ln q)^{9/4}/(\ln\ln q)^{1/4})$ for all large $q$.
+Taking no extra digits and summing over the total gives the same
+bound in `(E3)` with $m$ in place of $q$.
+
 On the exact 96-row four-map census ($k \in \{14, 16, 18, 20, 22\}$,
 $M \in \{k^2, k^3, 64, 256, 1024\}$), the cubic-pool collision ratios
 $|I_M|\sum_z \mu(z)^2$ (truncated down to three decimals) are:
@@ -347,6 +354,10 @@ $U = M\sum_{r < \sigma_M} 1/T^r(n)$ over positive timed entries are:
 - Does not prove the unweighted cofinal band hypothesis
   $|S_{k_i}|/|I_{M_{k_i}}| \to 0$ for $3x+1$, which remains open and equivalent
   to universal $1$-hitting relative to `L13709(c1)`.
+  [[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133]]
+  (tier 0) gives the equivalence of Clause (c2) for eventual
+  $1$-hitting without `L13709`: a nonempty set of starts missing $1$ has a
+  positive natural density, and its share of $I_M$ tends to that density.
 
 ## What was on file and what is new
 

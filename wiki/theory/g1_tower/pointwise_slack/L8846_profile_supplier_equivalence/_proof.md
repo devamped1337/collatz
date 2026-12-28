@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T08:41:36Z
-updated: 2026-10-28T08:47:00Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # theory/g1_tower/pointwise_slack/L8846_profile_supplier_equivalence/_proof
@@ -34,6 +34,8 @@ interface needed here. The positive-sum application of the published
 Evertse theorem is one proposed source of that interface; this claim is
 conditional on the interface itself and does not reexamine or promote a
 source proof. In particular no uniform-dimensional conclusion is imported.
+[[theory/g1_tower/pointwise_slack/L14618_fixed_depth_premise_from_evertse/_index|L14618]] derives the interface from that theorem, with c_r
+depending only on r.
 
 ## Tree equivalence
 

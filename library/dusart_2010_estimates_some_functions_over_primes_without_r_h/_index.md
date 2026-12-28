@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
-updated: 2026-11-30T02:57:01Z
+updated: 2026-12-26T09:51:43Z
 ---
 
 # Dusart (2010): Estimates of some functions over primes without R.H.
@@ -159,3 +159,9 @@ consumes
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_5_1|Proposition 5.1]]
 as stated, to bound least common multiples; its card says that the
 proposition's proof is not verified in the corpus.
+[[../wiki/theory/g0_cycles/L15499_fixed_distance_bounds_for_odd_spread/height|L15499]]
+uses the same proposition in its explicit estimate for the
+linear form in the logarithms of two and three.
+[[../wiki/theory/g0_cycles/L15504_adaptive_slices_for_odd_spread/height|L15504]]
+uses the bound with coefficient $1+1/36260$ in a logarithm
+estimate with exponent $4.12$ for the spread of integer cycles.

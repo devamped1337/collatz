@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L14301, L14506, L15032]
 created: 2026-12-24T19:06:43Z
-updated: 2026-12-24T19:06:43Z
+updated: 2026-12-26T08:29:50Z
 ---
 
 # theory/models_computation/tao_power_rate/L15033_integrable_powers_of_geometric_offsets
@@ -52,8 +52,12 @@ moment criterion even with one partition at a single length.
 [[../library/freund_2026_ordinary_collatz_trajectories/sharp|Freund, SHARP]] gives the unconditional criterion.
 The statement on classes extends the count conditioning.
 For $p\ge1/2$, failure at two also rules out all larger
-orders. For $p<1/2$, no converse above two is claimed beyond
-the local gain furnished by L14506.
+orders. For $p<1/2$, this argument gives the local gain
+of L14506. For the converse at higher orders, apply
+[[theory/models_computation/tao_power_rate/L15435_conditional_moments_of_ternary_offsets/_index|L15435]]
+to single bits with Bernoulli weights. Its strict criterion
+for the independent law applies at every finite real order
+above one.
 
 ## How to verify
 

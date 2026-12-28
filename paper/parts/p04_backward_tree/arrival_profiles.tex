@@ -1978,3 +1978,494 @@ zero and upper limit one. The first site has no limiting
 law, and the indicator of a red first visit has defects
 only in $A$.
 \end{proof}
+
+\subsection{How much of an interval lies near a terminal mark?}
+\label{sec:mark_neighborhoods}
+
+A mark chosen from the first visits need not lie in the support of
+their limiting law. Yet at small positive resolution the same law
+controls the space occupied by all the marks. Write $E_\epsilon$ for
+the closed $\epsilon$-neighborhood of $E$ and $|E|$ for length.
+
+\begin{theorem}[Neighborhoods of terminal marks]\label{mark_neighborhoods}
+Put $H=\ln(1/\epsilon)$. There are absolute constants $c,C>0$ such
+that, as $\epsilon\downarrow0$, uniformly over all positive integers
+$y$ and all intervals $I$,
+\[
+ c\mu_y(I)-o(1)
+ \ \le\ \sqrt H\,|I\cap(K'_y)_\epsilon|
+ \ \le\ \sqrt H\,|I\cap(K_y)_\epsilon|
+ \ \le\ C\mu_y(I)+o(1).
+\]
+In particular, if $3\nmid y$, the two lengths for fixed $y$ and any
+fixed interval meeting $K'_y$ in its interior have order $H^{-1/2}$.
+\end{theorem}
+
+Burda \cite[Theorem~2]{burda2026} bounds the length for a fixed odd
+target by $O_y((\ln H)/\sqrt H)$. His additive correction is
+$y(1-D_x^{(y)})$ and his logarithmic error is $-\log_2D_x^{(y)}$.
+His lower bound in \cite[\S6.1]{burda2026} assumes a count of
+odd starts. The count follows from \cref{first_arrivals_at_one}
+by subtracting the even starts. We give the local form below.
+We follow Burda in tracking the residual along one path. He
+credits the synchronized cover and the logarithmic telescope to
+\cite[\S\S2 and 4]{lyapunovweaver2026terminal}. For the upper bound
+we count a positive fraction of the dates in a block at a single scale.
+
+\begin{proof}
+Write $D(z)=D_z^{(y)}$ and $a(z)=D(z)/z$ on $P(y)$.
+Thus $a(z)$ is the multiplier up to the first visit divided by $y$.
+
+\smallskip
+\noindent\emph{A local cover.}
+Fix $L\ge1$. For each $p\ge1$ take
+\[
+ U_p=\bigcup_z [D(z)-La(z),D(z)],
+\]
+where $z\le Q$ is odd and first reaches $y$ with $p$ odd departures.
+We claim that as $Q\to\infty$, uniformly in $I$ and $y$,
+\begin{equation}\label{mark_local_cover}
+ \sum_{p\ge1}|I\cap U_p|
+   \ll L\sqrt{\ln Q}\,\bigl(\mu_y(I)+o(1)\bigr).
+\end{equation}
+Here and below $L$ will be an absolute constant.
+
+At a covered point of $I\cap U_p$ choose a witness of shortest
+duration. For $2^h\le z<2^{h+1}$ let $k=\lfloor\delta h\rfloor$
+with $\delta>0$ small. At most $O(2^k)$ sites $z$ have $z$ or
+$z+1$ reaching $y$ by time $k$, by counting inverse words.
+For all other witnesses we must have
+\[
+             Z_k(z)\ne Z_k(z+1).
+\]
+Indeed, equality gives the same first visit time and odd count.
+Deleting the initial $j=\nu_2(z+1)\ge1$ halvings from $z+1$ gives
+an odd start at most $z$ with interval
+\[
+ [D(z)+(1-2^jL)a(z),D(z)+a(z)]
+       \supseteq [D(z)-La(z),D(z)].
+\]
+This contradicts minimality. This argument adapts
+\cite[Lemma~4]{burda2026} to first visits.
+
+Failure of equality is determined by $z\bmod 2^k$ and occurs in
+a fraction $O(h^{-1/2})$ of the classes by \cref{neighbours_coalesce}.
+In each class the fraction of its $2^{h-k}$ starts in the octave
+that visit $y$ with $D(z)\in I$ is $\mu_y(I)+o(1)$, uniformly
+in the class, $y$, and $I$. To see this,
+let $j$ be the odd count of the class. Its images at time $k$ form a
+progression of step $3^j$ in an interval of $3^j2^{h-k}$ consecutive
+integers starting at its first image. The first image is
+\[
+  3^j2^{h-k}+O(3^j),
+\]
+by the affine formula, since the offset is at most $3^j$.
+Put $l=\lfloor h/4\rfloor$. By \cref{eng_residue_lemma} the law
+of the site after $l$ more steps differs by $o(1)$ in total variation
+from that for a uniform start on the interval. Indeed
+$3^j\le2^{\epsilon_*(1)l}$ for small enough $\delta$ and large $h$.
+In both samples the fraction reaching $y$ in the discarded steps
+is $O(2^{k+l}/2^{h-k})$, again by counting inverse words. All sites
+in these steps are at least $2^{h-k-l}$, so discarding the steps
+changes a visitor's mark by $O(h2^{-h+k+l})$. Apply
+\cref{first_visit_series} at both ends of the interval. Its uniform
+interval bound absorbs the changes of the marks.
+
+A witness has $D(z)$ within $L2^{-h}$ of $I$. The same interval
+bound therefore applies with an extra $o(1)$. Counting the whole
+octave even when $Q$ cuts it short, we obtain a contribution at most
+\[
+ O(L2^{k-h})+O(Lh^{-1/2})\bigl(\mu_y(I)+o(1)\bigr),
+\]
+since each witness has just one first visit. Summing gives
+\eqref{mark_local_cover}.
+
+\smallskip
+\noindent\emph{Many bounded inputs in one block.}
+Follow $m$ fair, independent bits $e_i$ from a real input $v_0$
+by $v_{i+1}=(3^{e_i}v_i+e_i)/2$. There are absolute $b,c_0>0$
+and $L\ge1$ such that, starting at $V=\exp(bm)$, except with
+probability $O(\exp(-c_0m))$,
+\[
+ N=\#\{0\le i<m:e_i=1,\ v_i\le L\}\ge bm .
+\]
+Indeed, for small $s>0$ the mean multiplier of $(1+v)^s$ tends
+as $v\to\infty$ to $(1+3^s)/2^{1+s}<1$. For $v\le L$ weight
+a step with $e_i=1$ by $\exp(-1)$. The mean weighted multiplier
+there is at most $(1+\exp(-1)(3/2)^s)/2<1$. Choosing $L$ large
+gives a common upper bound $\rho<1$, whence
+\[
+ \mathbb E\bigl[e^{-N}(1+v_m)^s\bigr]\le\rho^m(1+V)^s .
+\]
+Choose $b$ with $e^{b(1+s)}\rho<1$.
+
+In the octave $[2^h,2^{h+1})$ take $m=\lfloor h/2\rfloor$.
+Call a visitor bad if it reaches $y$ in fewer than $m$ steps or
+its first $m$ bits fail the block estimate. There are
+$O(2^h e^{-c_1h})$ bad sites for an absolute $c_1>0$, by counting
+inverse words and using \cref{lemma_parity_bijection}.
+
+\smallskip
+\noindent\emph{Applying the block on a single path.}
+Translate $I\cap(K_y)_\epsilon$ by $-3\epsilon$. At every resulting
+point $r$ choose a first visit $z_0,\ldots,z_n=y$ with
+\[
+                 \epsilon<D(z_0)-r<5\epsilon .
+\]
+We have $r>0$ for small $\epsilon$ by \eqref{first_arrivals_uniform_size}.
+Put $u_i=(D(z_i)-r)/a(z_i)$. As in \cite[(3.2)]{burda2026},
+\[
+ u_{i+1}=\frac{3^{e_i}u_i+e_i}{2},\qquad
+ \ln\frac{D(z_{i+1})-r}{D(z_i)-r}=e_i g(u_i),\qquad
+ g(u)=\ln(1+1/(3u)),
+\]
+where $e_i$ is the parity of $z_i$. The sum of the increments
+is at most $H$. Discard the interval $[1-\sqrt\epsilon,1]$ and
+all $[D(z)-\sqrt\epsilon,D(z)]$ for visitors $z\le\epsilon^{-1/4}$,
+at cost $O(\epsilon^{1/4})$. Up to the first crossing of
+$\sqrt\epsilon$ by $D(z_i)-r$, the increments sum to at least
+$H/2-\ln5$ and every contributing site exceeds $\epsilon^{-1/4}$.
+
+The sum from bad sites before this crossing has a common majorant
+of integral $O(e^{-c_2 H})$ for some absolute $c_2>0$. Indeed,
+sum over all such bad sites above the cutoff, using distinctness
+on a first visit and
+\[
+ \int_0^{D(z)} g\left(\frac{D(z)-r}{a(z)}\right)\,dr
+     =a(z)\int_0^z g(v)\,dv\ll(1+\ln z)/z .
+\]
+Discard points where the majorant exceeds one.
+
+For a remaining good site $z_i$ in octave $h$ with $u_i>V$,
+choose one of the $N$ dates in its block, say $j$ on the path.
+The affine update from $i$ to $j$ has nonnegative intercept, so
+$u_j\le Lu_i/V$. Thus
+\[
+       \frac{g(u_i)}{g(u_j)}
+       \le\frac{3u_j+1}{3u_i}\le\frac{L+1}{V}.
+\]
+For each $h$ a given $j$ serves at most $m$ indices $i$. These
+large inputs therefore contribute at most
+\[
+ (L+1)H\sum_{h\ge H/(4\ln2)-1}m e^{-bm}=o(1).
+\]
+Here the destinations may lie beyond the crossing, since we used
+the sum on the entire path.
+
+Some good site before the crossing must have $u_i\le V$. By
+monotonicity its block supplies at least $bm\gg H$ odd departures
+with $u_j\le L$. Each has $z_j\le L/\epsilon$ since
+$\epsilon<D(z_j)-r=a(z_j)u_j$. Their remaining odd counts are
+distinct. Apply \eqref{mark_local_cover} with $Q=L/\epsilon$ and
+interval $I-3\epsilon$, then divide by the multiplicity $\gg H$.
+The uniform interval bound of \cref{first_visit_series} absorbs
+the translation. This proves the upper bound.
+
+\smallskip
+\noindent\emph{Separated marks.}
+First fix $y$ prime to three. Choose $q$ least with
+$\ell=(3/4)^q/y\le\epsilon$. By \cref{first_arrivals_uniform_row}
+with test $u\ind_J(u)$, the number of first visits with
+$(t,j)=(2q,q)$ and mark in $J$ is
+\[
+ \frac{1}{\ell\sqrt{\pi q}}
+      \left(\kappa\int_J u\,d\mu_y(u)+o(1)\right)
+\]
+uniformly in intervals $J$. For even starts use $(2q-1,q)$ after
+one halving. This halves the main term with the same error order,
+since all these starts and their halves exceed $y$ for large $q$.
+The odd starts $x$ have marks spaced by at least $2\ell$. The
+next sites $(3x+1)/2$ are prime to three and have marks larger by
+$\ell/3$, hence in $K'_y$ by \cref{arrival_support}(a).
+Trim $2\epsilon$ from each end of $I$ to form $J$. The intervals
+of radius $\ell$ about the new marks lie in $I$ and have disjoint
+interiors. Since $u\ge D_*$ on the support and
+$H/q\to\ln(4/3)$, this proves the lower bound with an absolute
+constant and an error tending to zero uniformly in $I$ for fixed $y$.
+
+\smallskip
+\noindent\emph{Moving the target.}
+Fix an integer $R\ge1$. By \cref{first_visit_minima,first_visit_series}
+the part of $\mu_y$ from paths missing $[1,R]$ through the first
+visit has mass $O(R^{-\eta})$ uniformly in $y$. Indeed, their cut
+sites exceed $R$ and each summand has mass $O(1/z)$ at cut site $z$.
+In particular, if no start up to $R$ reaches $y$, then
+$\mu_y(\R)\ll R^{-\eta}$.
+Only finitely many periodic targets can be reached from $[1,R]$.
+For a nonperiodic $y$ reached from this interval let
+$F=P(y)\cap[1,R]$. On the orbit of $\min F$ take the first site
+$w$ reached by all members of $F$. There are only finitely many
+choices of $w$ for fixed $R$, and $w$ reaches $y$. Every visitor
+to $w$ first reaches $y$ via $w$, since $y$ is nonperiodic. This
+includes all the paths that meet $[1,R]$ through their first visit
+to $y$. With $\lambda=D(w)\in[D_*,1]$ it follows that
+\[
+ \lambda K'_w\subseteq K'_y,\qquad
+ 0\le\mu_y(I)-\mu_w(I/\lambda)\ll R^{-\eta}.
+\]
+Apply the fixed-target result at $w$ with radius $\epsilon$ and
+scale the resulting intervals by $\lambda$. A multiple of three
+has zero limiting mass, so its lower bound is automatic. Let
+$\epsilon\downarrow0$ for fixed $R$ and then $R\to\infty$.
+\end{proof}
+
+\subsection{Errors modulo one lap}
+
+A lap of the cycle $1,2$ contributes $d=2-\log_2 3$ to
+$\mathcal E_n(x)$ in \cref{def_state_offset_correction}.
+Write $\pi$ for projection onto $\R/d\Z$, with arc distance and
+arc length. Consider the closed sets
+\[
+ \mathcal S=\overline{\{\pi\mathcal E_n(x):
+          x,Tx,\ldots,T^nx\text{ distinct}\}},\qquad
+ \mathcal D=\overline{\{\pi\mathcal E_n(x):x\ge1,\ n\ge0\}},
+\]
+where the starts are positive integers. Burda
+\cite[Theorem~1]{burda2026} proves that before projection the
+unrestricted errors miss an open interval in $(0,\infty)$ exactly when there are
+only finitely many positive cycles. After projection a single
+additional cycle suffices for density.
+
+\begin{corollary}[Errors modulo one lap]\label{error_lap}
+The set $\mathcal S$ has length zero, but
+\[
+ \sqrt{\ln(1/\epsilon)}\,|\mathcal S_\epsilon|
+                    \longrightarrow\infty .
+\]
+If $1,2$ is the only positive cycle, then $\mathcal D=\mathcal S$.
+Otherwise $\mathcal D=\R/d\Z$.
+\end{corollary}
+
+\begin{proof}
+We recall Burda's split at the least site $y$ of a segment with
+distinct sites. The error up to $y$ belongs to $-\log_2 K_y$.
+The remaining errors come from prefixes starting at $y$ without
+repeated sites, a bounded nondecreasing list with countable closure. The bound
+follows from \cref{lemma_reciprocal_bound_distinct_sites}, which
+also shows that the whole error tends to zero if $y\to\infty$.
+Thus $\mathcal S$ lies in a countable union of translates of
+the compact null sets $\pi(-\log_2 K_y)$.
+
+Deleting full laps of $1,2$ does not change a phase. On any
+other cycle of length $a$ with $p$ odd departures,
+\[
+ 0<a-p\log_2 3<pd,
+\]
+since each odd departure is above one. The ratio of the lap error
+to $d$ is irrational. Otherwise the irrationality of $\log_2 3$
+would give $a=2p$. Repeated laps therefore give a dense set.
+
+For the neighborhood lower bound take all $y>1$ prime to six
+that reach one. They satisfy
+\[
+                            \sum_y d(y)=\infty .
+\]
+Indeed, for the inverse path $(X_k)$ at one in
+\cref{theorem_inverse_reading}, we have $\Pr(X_k=y)=d(y)/d(1)$
+whenever $k=t_1(y)$ is sufficiently large. Almost every path has infinitely many
+odd sites, since an eventually even path would give one of countably
+many limiting marks, a null event.
+
+Let $\rho_y$ be the image of $\mu_y$ under $u\mapsto\pi(-\log_2 u)$.
+These measures, supported on $\mathcal S$, are pairwise mutually
+singular. In fact, multiplying the marks at $y$ by $D_y^{(1)}$ gives
+a submeasure of $\mu_1$, by appending the path to one.
+For distinct $y,z$ the ratio $D_y^{(1)}/D_z^{(1)}$ cannot be an
+integer power of $4/3$, by unique factorization and coprimality to six.
+Hence every pair of lifts of the two measures into a common
+period is mutually singular by \cref{theorem_inverse_reading}(1).
+Only boundedly many lifts are needed since $u\in[D_*,1]$.
+
+For any finite set of these targets take pairwise disjoint finite
+unions of open arcs $G_y$ with $\rho_y(G_y)>d(y)/2$, using
+regularity. By \cref{mark_neighborhoods},
+\[
+ \liminf_{\epsilon\downarrow0}
+   \sqrt{\ln(1/\epsilon)}\,|\mathcal S_\epsilon\cap G_y|
+                      \gg \rho_y(G_y)
+\]
+with an absolute constant. Indeed, pull back the arcs to
+$[D_*,1]$, use a fixed small multiple of $\epsilon$ there, and
+apply the logarithm and projection. Distortion and multiplicity
+are bounded, and trimming the endpoints costs no limiting mass.
+Sum over the targets and use divergence.
+\end{proof}
+
+\begin{corollary}[A test at each endpoint]\label{error_endpoint}
+Let $E(y)$ be the closure of $\pi\mathcal E_n(x)$ over all $x\ge1$
+and $n\ge0$ with $T^nx=y$, allowing repeated visits. Put
+\[
+ w(y)=\limsup_{\epsilon\downarrow0}
+          \sqrt{\ln(1/\epsilon)}\,|E(y)_\epsilon| .
+\]
+On a cycle other than $1,2$, we have $w(y)=\infty$. At all other
+sites $w(y)\asymp d(y)$ with absolute constants. Every positive
+integer reaches one if and only if $w$ is finite everywhere and
+$w(y)\to0$ as $y\to\infty$.
+\end{corollary}
+
+\begin{proof}
+On an extra cycle the laps alone fill the circle in the limit.
+Elsewhere $E(y)=\pi(-\log_2 K_y)$, since any returns to $y$
+have phase zero. The logarithm on $[D_*,1]$ is bi-Lipschitz with
+absolute constants. Its image meets at most
+$2+|\log_2 D_*|/d$ periods. Hence \cref{mark_neighborhoods} on
+the whole line bounds $w(y)$ above and below by absolute multiples
+of $\mu_y(\R)=d(y)$.
+
+On an escaping orbit take a site $v$ prime to three after an
+odd departure. Every later site $y$ has $d(y)\ge d(v)>0$.
+Conversely, if no orbit escapes, the forward orbits from $[1,R]$
+form a finite set for each $R$. Outside this set the cut estimate
+in the proof of \cref{mark_neighborhoods} gives
+$d(y)\ll R^{-\eta}$. Let $R$ tend to infinity.
+\end{proof}
+
+\subsection{Detecting escape without the endpoints}
+
+We now keep only the set of phases. To locate the divergence in
+\cref{error_lap}, let $B(F)$ consist of the points $s$ of the
+circle such that for every open arc $I$ containing $s$,
+\[
+       \sqrt{\ln(1/\epsilon)}\,|F_\epsilon\cap I|
+                       \longrightarrow\infty .
+\]
+This is a closed set. For an escaping start $x$ write
+$e(x)=\lim_n\mathcal E_n(x)$, finite by
+\cref{lemma_reciprocal_bound_distinct_sites}.
+
+\begin{theorem}[Local divergence of the error spectrum]\label{error_core}
+For simple segments,
+\[
+ B(\mathcal S)=\{0\}\cup
+    \overline{\{\pi e(x):x\text{ an escaping unit}\}} .
+\]
+Every point outside this set has an open neighborhood on which
+the displayed lengths after normalization stay bounded. If any
+orbit escapes, $B(\mathcal S)$ is a perfect null set of Hausdorff
+dimension one. Moreover, for absolute $c,C>0$,
+\[
+ c\delta_e-o(1)
+ \ \le\ \sqrt{\ln(1/\epsilon)}\,|B(\mathcal S)_\epsilon|
+ \ \le\ C\delta_e+o(1).
+\]
+Every positive integer reaches one if and only if
+$B(\mathcal D)=\{0\}$.
+\end{theorem}
+
+\begin{proof}
+\emph{Points of divergence.}
+In the proof of \cref{error_lap}, the supports of the measures
+$\rho_y$ used there eventually lie in any given arc about zero.
+Indeed, among the paths ending at such $y$, only finitely many
+targets can be reached through $[1,R]$ for fixed $R$. Each
+site of $[1,R]$ that reaches one has a finite forward orbit.
+The other paths have uniformly small error for large $R$ by
+\cref{lemma_reciprocal_bound_distinct_sites}. The same disjoint
+arc argument therefore gives $0\in B(\mathcal S)$.
+
+Take an escaping unit $v$. Every first visit to $v$ extends
+without repetition along its entire orbit. Thus $\mathcal S$
+contains the supports of the translates of $\rho_v$ by
+$\pi\mathcal E_n(v)$. Take $n$ at successive odd sites.
+The shifts approach $\pi e(v)$ through eventually distinct values.
+The translates are mutually singular by
+\cref{theorem_inverse_reading}(1) on the lifts. Every open arc
+meeting
+\begin{equation}\label{error_translate}
+                    \pi e(v)+\operatorname{supp}\rho_v
+\end{equation}
+receives mass bounded below by a positive constant from all
+sufficiently late translates, by taking a smaller arc first.
+For each finite subfamily retain half of each measure's mass
+in the original arc on disjoint compact subsets of that arc.
+The disjoint arc argument now puts \eqref{error_translate}
+in $B(\mathcal S)$.
+It contains $\pi e(v)$ since $1\in K'_v$.
+
+\smallskip
+\noindent\emph{Bounded lengths elsewhere.}
+Let $J$ be a closed arc disjoint from zero and the closure of
+all the $\pi e(v)$ above. Simple segments starting at units
+with phase in $J$ have only finitely many possible endpoints.
+Otherwise take endpoints tending to infinity. The reciprocal
+bound forces an odd departure in a fixed finite interval, so
+on a subsequence there is one common site. It escapes and the
+lengths after this site tend to infinity. The errors still to
+come tend to zero. The original phases thus approach the set of
+limiting phases of escaping units, a contradiction.
+
+Take a smaller open arc whose closure lies in the interior of
+$J$. Remove initial halvings. If the first odd site is a large
+multiple of three, remove its departure and any following
+halvings up to the next odd site or the endpoint. The lost
+error tends to zero. Unless the whole phase was close to zero,
+a unit start remains with phase in $J$. Thus the original
+segments still have only finitely many endpoints, apart from
+finitely many choices of the first odd site. For each endpoint
+use \cref{mark_neighborhoods}, since simple segments are first
+visits. For each exceptional odd start, split its increasing
+list of simple prefix errors at departures from sites at most
+$R$. There are at most $R$ splits. The remaining increments
+sum to $O(R^{-\beta})$ for some $\beta>0$ by the reciprocal
+bound. The neighborhood length is $O((R+1)\epsilon+R^{-\beta})$,
+negligible for $R=\epsilon^{-1/2}$. Shrinking the arc once more
+allows for closure and neighborhoods.
+
+This proves the identity. By \cref{arrival_support}(a),
+\eqref{error_translate} is the closure of the limiting phases
+of unit visitors to $v$. It is perfect and has dimension one
+by \cref{arrival_support}(b) and the finitely many logarithmic
+charts. If there is escape, zero is a limit of the phases of
+successive odd sites on an escaping orbit. The identity then
+gives perfectness and dimension one, and $B(\mathcal S)\subseteq
+\mathcal S$ gives nullity. The test with $\mathcal D$ now follows
+from \cref{error_lap}, since an extra cycle gives the whole circle.
+
+\smallskip
+\noindent\emph{Measuring the divergence set.}
+For the lower bound fix $R$. In each escaping component meeting
+$[1,R]$ take one unit $v$ after the orbits from this finite
+interval in that component have joined. The sum of the $d(v)$
+approaches $\delta_e$ as $R\to\infty$, since the visitor sets
+are disjoint and the tilted minimum has a tight law by
+\cref{landing_law}(b). The measures in \eqref{error_translate}
+from different components are mutually singular by
+\cref{decode_separation}, again on the lifts.
+Apply the disjoint arc argument to this finite family and then
+let $R$ tend to infinity.
+
+For the upper bound put $D(z)=2^{-e(z)}$ on escaping starts.
+It suffices to bound the neighborhood length of the closure
+of these marks as in \cref{mark_neighborhoods}, since the
+logarithm has bounded distortion and the point zero contributes
+at most $2\epsilon$. We give the changes needed for infinite
+paths.
+
+In \eqref{mark_local_cover} group the escaping odd sites $z\le Q$
+by $\log_2 a(z)$ modulo one, where $a(z)=D(z)/z$. Minimize
+$z$ among witnesses of each covered point in a group.
+Synchronization of $z,z+1$ would give $a(z+1)=a(z)$ by
+cancellation of the common tail. Removing initial halvings
+from $z+1$ multiplies $a$ by a power of two. Thus we obtain
+a smaller witness in the same group, since $z>1$.
+In the octave estimate we now require
+only escape. Its fraction conditional on each low binary class
+is $\delta_e+o(1)$ by the same residue comparison and
+\cref{landing_law}(e), since escape is invariant.
+Thus the sum of lengths over the groups is
+$O(L\sqrt{\ln Q})(\delta_e+o(1))$.
+
+Finally $D(z_i)$ increases weakly to one along an escaping
+path. The residual recurrence is unchanged, and the logarithmic
+increments on every finite prefix still sum to at most $H$.
+After the same exclusions $1-r>\sqrt\epsilon$, so the crossing
+occurs in finite time. For transfers take a finite prefix
+containing all blocks begun before the crossing.
+The bad-site integral applies by distinctness.
+The label changes by $-\log_2 3$ modulo one
+at each odd departure and is unchanged at even sites.
+Hence the block of bounded inputs supplies $\gg H$ distinct
+labels by irrationality. Dividing the cover bound by this
+multiplicity proves the assertion.
+\end{proof}

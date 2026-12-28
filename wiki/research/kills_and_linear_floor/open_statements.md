@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-24T11:12:54Z
+updated: 2026-12-26T20:17:45Z
 ---
 
 # Open statements near the kills that are not the linear floor
@@ -1038,8 +1038,15 @@ implication from Theorem A to L527 is known.
   and
   [[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_index|L13723 (tier 0)]]
   push `L9960` counting to zero-import `N(X) << X^(31984/100000)` and
-  tapered `N(X) << X^(277809/10^6)` (against architecture floor
-  `2775/10000`), prove power-law centered exceedance above `B_D`
+  tapered `N(X) << X^(277809/10^6)` using Schlickewei (1977)
+  for the latter (against architecture floor `2775/10000`).
+  [[theory/models_computation/L15363_two_confined_power_counts/_index|L15363(b)]]
+  derives the separation directly and gives exponent $0.277801$
+  at a finite deadline with odd endpoint.
+  [[theory/models_computation/L15576_weighted_counts_for_two_parity_blocks/_index|L15576]]
+  gives $0.264721$ at that deadline and $0.262768$ for infinite
+  followers. A fixed positive survivor is still possible.
+  `L13722` and `L13723` also prove power-law centered exceedance above `B_D`
   (`n^(-C_*)`, `C_* < 1/11`), exclude joint-limit `d, e -> infinity`
   linear-complexity / exponentially growing morphic tapes (`(a)(1)`),
   exclude fixed-macro `8 h_(i+1) = 9 h_i + s_i` linear-complexity and
@@ -1174,8 +1181,9 @@ reach 1, and b its indicator. A start n is a boundary when `b(n)` and
   first-entrance laws on `3x + 1`, `3x - 1`, `3x + 5` (all `D > 0`) and timed
   `5x + 1`, pointwise ceilings `k^2/M` and `k^2/[M(log k)^B]`, ternary
   `O_A(k^(-A))` descent, quinary `e^(-c_0 k)` nonentry, a 96-row four-map
-  census, cofinal half-annulus equivalence via `L13709(c1)`, and timed converse
-  via Tao Proposition 1.11;
+  census, cofinal half-annulus equivalence via `L13709(c1)` (without it by
+  [[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133 (tier 0)]]),
+  and timed converse via Tao Proposition 1.11;
   [[theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index|L13757 (tier 0)]]
   proves the corpus-only universal odd-residue-class full-Collatz reduction
   (untimed and clocked `c > (2 - log_2 3)^(-1)`), zero-import exact rational

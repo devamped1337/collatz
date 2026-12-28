@@ -4,7 +4,7 @@ desc: "Balanced and single-interval depth-one profile arguments with exact norm 
 tags: []
 sources: []
 created: 2026-10-28T04:00:00Z
-updated: 2026-10-28T04:00:00Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/selected_contexts/boundary_profiles
@@ -45,7 +45,7 @@ would not establish this lift.
 
 [[theory/g0_cycles/L2972_single_interval_profile_exclusion/_index|L2972]] treats a nonempty interval I=[a,b] at gap-free totals. Positive exponents are equivalent to b<A-K. The boundary polynomial is 1-theta^(b+1-a)+theta^(b+1); its second moment is less than 28/5 for K>5. Together with the expressly assumed bound m<(2^18433/3)K^(17/3), this gives N<D for K>=65536, contradicting ordinary divisibility. The exact finite reduction exhausts 35 records below that cutoff and four small exceptions. The full proof, including all constants, is on the claim.
 
-The quantitative premise is the same-minimum bound in [[theory/g0_cycles/L2921_uniform_sector_cycle_minimum/_index|L2921]], at that claim's author standing and source qualifications. The conditional profile theorem does not independently certify this input and supplies neither a maximum bound nor a bound on K. No full-target conclusion follows from excluding this class.
+The quantitative premise is the same-minimum bound in [[theory/g0_cycles/L2921_uniform_sector_cycle_minimum/_index|L2921]], at that claim's author standing and source qualifications. The conditional profile theorem does not independently certify this input and supplies neither a maximum bound nor a bound on K. No full-target conclusion follows from excluding this class. Clause (b) of [[theory/g0_cycles/L14603_unconditional_profile_exclusions/_index|L14603]] supplies the premise from the cycle consequence of L2921, so the single-interval class is excluded with no height premise.
 
 ## Two intervals: paid first filter repair
 

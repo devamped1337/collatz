@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor
@@ -108,7 +108,7 @@ Lean declaration covers the claim. The proof is elementary and
 effective. It uses no published theorem and no other claim of the
 corpus.
 
-**It is the best floor proved for the even steps of an orbit.**
+**Comparison with other even-step bounds.**
 
 - [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives about `(ln t)(ln ln t)/530` runs]],
   and so even steps, on an orbit that is at least half odd steps. The
@@ -116,7 +116,7 @@ corpus.
   For the number of runs, L13501 stays the best on file: this claim
   counts even steps, which can outnumber the runs.
 - [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0), clause (b), gives `A ln t - C_A (1 + ln(n + 2))` for every A]],
-  with constants that are not effective.
+  with no effective constants from its game argument.
 - [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983 (tier 0) gives `E_t / log t -> infinity` with no rate]],
   and a law on clusters of runs that this claim does not give.
 
@@ -315,12 +315,14 @@ uv run --no-sync python wiki/theory/g2_divergence/L13534_squared_log_even_step_f
 
 ## Roadmap
 
-To raise the standing: an independent review of the proof page under
-the corpus's rules. To lower the threshold `2^1000` or raise the
-constant `1/400`: other choices of the mesh and of the two orders; the
-method cannot pass a multiple of `(log2 t)^2`. A floor that is a power
-of t needs an argument that reads more than a logarithm of even steps
-in a window.
+An independent review of the proof page under the corpus's rules
+remains to be filed.
+[[theory/g2_divergence/L16071_even_steps_in_clusters/_index|L16071]]
+raises the fixed-start lower bound in (d) to `1/(16 log2 6)`.
+Its local bound starts at `N >= 2^100` with `log2 n <= N/7`.
+Clause (b) here allows `5 (1 + b(n)) <= N` at `N >= 2^1000`.
+Both arguments sum logarithmic counts over geometrically spaced
+windows. A power of t remains open.
 
 *Computed in an earlier work, not rerun here: the constant of clause
 (a) at small sizes.* The program is not in the repository. In fifteen

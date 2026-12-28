@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L15013]
 created: 2026-12-24T11:34:59Z
-updated: 2026-12-24T11:35:06Z
+updated: 2026-12-24T23:38:08Z
 ---
 
 # theory/g0_cycles/L15014_two_units_of_displacement
@@ -97,7 +97,9 @@ Changing the odd rule from $3x+1$ to $3x-1$ negates the states.
 The formal test allows zero and negative gaps. Its five
 exceptions have a zero gap. Neither the finite classification
 nor the denominator bound in part (iii) covers arbitrary lists
-of three changes.
+of three changes. The classification does not extend to them:
+[[theory/g0_cycles/L15215_vanishing_lifted_sum_for_seven_unit_displacements/_index|L15215 (iv), tier 0, gives three unit changes at $(7,11)$ with positive gaps and $q=1$]],
+the cycle of $3x+1$ through $-17$.
 
 ## What was on file and what is new
 
@@ -131,3 +133,10 @@ of the numerator.
 - [ ] Determine which further formal lists allow the lifted sum
   to vanish. The argument for positive primitive gaps alone does
   not decide this.
+  [[theory/g0_cycles/L15215_vanishing_lifted_sum_for_seven_unit_displacements/_index|L15215, proved at tier 0, answers this in part]]:
+  for every $n\ge1$ a list of $5+2n$ unit displacements at
+  $(8+3n,13+5n)$ makes the sum vanish at the unique largest
+  distance between marks. It lists every case with displacements
+  in $\{-1,0,1\}$ for $3\le k\le18$, and finds none with exactly
+  three unit changes for $3\le k\le30$. The general classification
+  is open.

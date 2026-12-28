@@ -4,7 +4,7 @@ desc: "Ordered loop concatenations escape the single-loop numerator bound while 
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T21:34:55Z
+updated: 2026-12-24T11:32:21Z
 ---
 
 # research/g0_cycles/nonaffine_words/antiperiod_admission/mixed_loops
@@ -28,6 +28,7 @@ does not extend to these lists. A different
 conditionally excludes coprime Christoffel lists of types (0,0,4) and
 (0,0,8). That construction does not cover arbitrary orders or the
 four-type control below.
+[[theory/g0_cycles/L14607_antiperiod_and_interval_families_are_not_cycles/_index|L14607]] holds the exclusion of those two-type lists with no hypothesis.
 
 ## Exact controls
 

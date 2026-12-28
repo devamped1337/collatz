@@ -111,7 +111,7 @@ tier: 0
 depends_on:
   - L13756
 created: 2026-12-10T01:35:00Z
-updated: 2026-12-10T01:35:00Z
+updated: 2026-12-26T09:46:27Z
 ---
 
 # theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance
@@ -381,6 +381,15 @@ uv run --no-sync python -O \
 ```
 
 ## Roadmap
+
+At $p=3$ and $3\nmid v$, conditioning on all the pair totals
+and any final singleton leaves independent uniform compositions.
+Thus $B_{m,2}(v)$ is the mean modulus of the conditional phase
+average in [[theory/models_computation/tao_power_rate/L15366_joint_syracuse_decay/_index|L15366 (B)]]
+at $n=m$, $t=0$ and frequency $cv$. At full depth this gives
+$\overline{M}_{m,2}\le\exp(-b(\ln m)^{9/4}/(\ln\ln m)^{1/4})$
+for some $b>0$ and all large $m$. Exponential decay in $m$
+remains open.
 
 - [ ] Commission independent adversarial verification of Clauses (a)–(b) for
   tier-1 promotion.

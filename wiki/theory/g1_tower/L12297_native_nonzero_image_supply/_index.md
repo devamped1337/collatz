@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L11053, L12288, L12290]
 created: 2026-10-29T17:24:00Z
-updated: 2026-10-29T17:28:23Z
+updated: 2026-12-26T05:10:50Z
 ---
 
 # Short native contacts supply nonzero original images
@@ -57,3 +57,7 @@ independent-vector or kernel-basis version of Siegel's lemma.
 The stated supply result is established at author standing. Selecting a
 nonroot among inexpensive original images remains the open link in
 [[research/spine_potential/g1_tower_kill_l527/native_image_fibers|the complete native-image argument]].
+In [[theory/g1_tower/L15355_ordered_blocks_with_gaps/_index|the branching construction at 445]]
+the box count still works with exponentially growing real
+prefix sums. Ordered blocks with gaps do not suffice to make
+a cheap nonzero image a nonroot.

@@ -1,15 +1,15 @@
 ---
 name: evertse_ferretti_2013_quantitative_subspace/theorem_2_2
-title: "Theorem 2.2: printed small-parameter count and conditional union bound"
-desc: "The printed single-space conclusion is contradicted; a separate conditional union bound avoids the defective final count simplification."
+title: "Theorem 2.2 on the small-parameter count and union bounds"
+desc: "The single-space conclusion is contradicted. A separate determinant partition proves the printed count for a union over the ground field."
 tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-12-09T06:13:11Z
+updated: 2026-12-26T08:26:46Z
 ---
 
-# Theorem 2.2: printed small-parameter count and conditional union bound
+# Theorem 2.2 on the small-parameter count and union bounds
 
 [[evertse_ferretti_2013_quantitative_subspace/_index|Source and edition]]
 
@@ -76,10 +76,15 @@ $$
 2+4\cdot160^2\cdot\frac12-180^2=18802>0.
 $$
 
-This refutes the displayed simplification, not a finite-union assertion
-with the printed count: an excessive upper estimate is not a lower bound
-on the number of spaces needed. The same-count union assertion remains
-unresolved here. It is separate from the refuted single-space quantifier.
+This calculation refutes the displayed simplification. A separate
+[[../wiki/theory/models_computation/L15446_projective_determinant_cover/_index|author-recorded result, L15446]],
+part 3, proves that the printed $t_1$ bound suffices for a union
+covering all the ground-field points over $1\le Q<C_0$.
+The [[../wiki/theory/models_computation/L15446_projective_determinant_cover/small|direct partition and count]]
+uses at most $(17n)^{nd}$ classes on each lower interval. It does
+not assume Lemma 4.3. Each class spans a proper space, so the
+selected space can vary from point to point at the same $Q$.
+The printed single-space assertion remains false.
 
 ## A separate conditional finite-union bound
 
@@ -211,9 +216,10 @@ to arbitrary algebraic points or subexponential dimension control.
 
 ## Coverage and dependencies
 
-**Read status: printed statement checked; single-space conclusion refuted,
-same-count union unresolved; replacement bound conditional and
-author-recorded. Source proof not verified.** The journal statement p 521
+**Read status: printed statement checked. The single-space conclusion
+is refuted. L15446 proves the printed count for a union at author
+standing. The distinct bound using Lemma 4.3 is conditional.
+Source proof not verified.** The journal statement p 521
 (file 9), definitions (2.1)–(2.15) on pp 518–520 (files 6–8), the gap and
 class arguments on pp 525–528 (files 13–16), and the proof of Theorem 2.2
 on pp 529–530 (files 17–18) were compared on images at those scopes.

@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T21:25:48Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/shared_rotation_engine
@@ -68,12 +68,14 @@ Success chains toward both kill fronts at once. On the cycle face, cycles
 meeting two or more binades are the entire residual class beyond the
 one-block exclusion -- L368's own scope fence. On the divergence face, a
 global corridor-complexity bound is the counting currency against the spray
-residual, the sole remaining residual of the DIV face under
+residual, the one residual of the DIV face under
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343, whose part (c)
 reduces the reciprocal-sum floor program to that one residual]], displayed in
 enemy form by
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534, whose
 part (b) is the contrapositive of that single-residual reduction]].
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) bounds the count in that residual without a complexity bound.
 
 **What it rests on.** The displayed statements and proofs of the two cards
 alone. The load-bearing part of the observation is the identification of the

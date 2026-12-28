@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L14148]
 created: 2026-12-24T21:52:55Z
-updated: 2026-12-24T21:52:55Z
+updated: 2026-12-27T03:23:47Z
 ---
 
 # theory/models_computation/tao_power_rate/L15051_parities_and_ternary_digits_at_fixed_count
@@ -74,6 +74,12 @@ The positive constants can depend on the compact interval,
 $k$ and $\epsilon$. For the first or last $\ell$ positions
 the answers are $(sf(p)-a\ell)_+$ and $(s-\ell)f(p)$,
 respectively.
+
+For $p\ge p_0>p_*$, $h=j$ and no bits given or only
+bit zero fixed to one,
+[[theory/models_computation/tao_power_rate/L15780_inverse_gap_classes/_index|L15780]]
+bounds the upper tail of the log class size at a
+sublinear scale without a Subspace Theorem hypothesis.
 
 ## Standing
 

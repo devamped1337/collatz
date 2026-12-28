@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L13779]
 created: 2026-12-24T21:53:40Z
-updated: 2026-12-24T21:53:40Z
+updated: 2026-12-27T07:08:27Z
 ---
 
 # theory/models_computation/tao_power_rate/L15049_harmonic_sampling_and_reflection
@@ -105,3 +105,7 @@ the order of summation over the gaps.
 
 The positive sampling question in item 9 requires information
 about the specific positive arguments of the density.
+[[theory/models_computation/tao_power_rate/L14723_lifetime_form_of_the_harmonic_increments/_index|L14723 rewrites the increments at offset one as sums over starts]]:
+the first $m$ of them sum to $m\ln(4/3)/2$ minus the harmonic mass
+of the starts killed within $m$ steps of the discounted walk, so
+an upper bound for $G(R_m)$ is a lower bound for that mass.

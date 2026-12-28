@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T18:57:10Z
+updated: 2026-12-26T08:16:35Z
 ---
 
 # OpenAI (2026): Weighted dilation graphs, smooth shifted primes and totient fibers
@@ -267,7 +267,7 @@ computed.
 
 ## Bears on
 
-**Bears on.** Weak context, not a consumed result. The order of 2 modulo a
+**Bears on.** The order of 2 modulo a
 prime $p$ divides $p-1$, so the factorization of $p-1$ limits the orders that
 can occur. The held
 [[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-root preprint]]
@@ -288,5 +288,8 @@ library,
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/_index|Plasma AI (2026)]]
 carries the graph estimates here into its rectangle estimate, and its
 formalization vendors a Lean proof of the weighted-dilation-graph results that
-this card has not examined. The claims are unverified here, and no claim or
-lead consumes the manuscript.
+this card has not examined. The claims are unverified here.
+[[../wiki/theory/g0_cycles/L15421_exceptional_horizons_and_all_critical_mixtures/_index|L15421]]
+records what Theorem 1.2 would give for exceptional horizons.
+Its prime count would allow an arbitrarily small fixed positive
+smoothness exponent in that argument.

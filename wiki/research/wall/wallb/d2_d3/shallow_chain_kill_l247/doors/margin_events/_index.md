@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T02:37:50Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events
@@ -258,14 +258,19 @@ class, which (ii) already settles.
 **The location form.** The carry identity
 3^j x_j = 2^(S_j+j) x_0 - c_j plus the event threshold force the
 supercritical price 3^(j+1) < 2^(j+D+2) at every margin event,
-either margin sign; with D <= j an in-window l = 1 event needs both
+either margin sign, which
+[[theory/wall/wallb/d2_d3/L14622_supercritical_price_at_every_margin_event/_index|L14622]]
+proves for heads of either parity; with D <= j an in-window l = 1
+event, at offset d <= 2, needs both
 
-    bitlen(h)/2 <= j < (bitlen(h)+2)/log2 3 - 1,
-    D/j in [log2 3 - 1, 1],
+    (bitlen(h)+d-2)/2 <= j < (bitlen(h)+2)/log2 3 - 1,
+    D/j > (log2 3 - 1) - (2 - log2 3)/j,
 
-a band of relative width ~ 0.13 bitlen(h) in the first-mismatch
-epoch, with the deep word held above the critical density
-log2 3 - 1 = 0.58496 over the whole prefix. The measured minimum
+at d = 2 a band of relative width ~ 0.13 bitlen(h) in the
+first-mismatch epoch (no lower bound on d is proved, so the lower end
+is bitlen(h)/2 only at d = 2), with the deep word held above the
+critical density log2 3 - 1 = 0.58496 up to the stated 1/j term over
+the whole prefix. The measured minimum
 of j/bitlen(h) over every exhaustively found first mismatch is
 0.7143 (h < 2^18), 0.7000 (< 2^22), 0.6923 (< 2^26) — above the
 ceiling 1/log2 3 = 0.63093 and decreasing with the domain — and

@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L15043]
 created: 2026-12-24T21:17:15Z
-updated: 2026-12-24T21:17:15Z
+updated: 2026-12-26T08:29:50Z
 ---
 
 # theory/models_computation/tao_power_rate/L15044_offsets_of_independent_binary_words
@@ -87,5 +87,8 @@ The examples there use `_composition_counts` in
 
 ## Roadmap
 
-The upper restriction $q\le2$ is for sufficiency in the
-strict case.
+The proof here establishes sufficiency in the strict case
+through $q=2$. The single-label case of
+[[theory/models_computation/tao_power_rate/L15435_conditional_moments_of_ternary_offsets/_index|L15435]]
+extends strict sufficiency to every finite real $q>1$ under
+its stated inputs.

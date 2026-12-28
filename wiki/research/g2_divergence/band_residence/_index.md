@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T01:38:50Z
-updated: 2026-12-09T08:56:14Z
+updated: 2026-12-26T08:37:50Z
 ---
 
 # Residence in bands and below a ceiling
@@ -41,6 +41,11 @@ via L13632 (beta = 9219/10000) on tier-0 card L13635 to omega =
 50000/2556127 = 0.0195608434... . The finite facts, primitive
 (B_12, B_17) factorization, exhaustive uniqueness, and 120-site vs
 121-site counts of reports (b)-(c) are certified on L13618.
+
+[[research/g2_divergence/band_residence/four_term_stays_below_three|four_term_stays_below_three]]: A research report on consecutive odd sites in a band of any
+fixed ratio below three and above two, and in a band shrinking
+away from three by X^(-0.0045). The stay estimate allows
+repetitions. It assumes Wu and Wang's logarithm estimate.
 
 [[research/g2_divergence/band_residence/h1_and_depth_one_visits|h1_and_depth_one_visits]]: Pointers to the claim L13569 for three statements on bands of width
 eight: logarithmic residence under H1, two counts of the integers in

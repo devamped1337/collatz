@@ -6,8 +6,8 @@ desc: |
   seed: for every A > 0, E_t(n) >= A ln t - C_A (1 + ln(n + 2)) for all
   n >= 1 and t >= 2. The floor of L983 with a constant that is uniform
   in the seed. It comes from a bound for the paid-move game of L13506:
-  ln ln M_k = o(k). The constants are not effective, and L984 stays
-  open.
+  ln ln M_k = o(k). The game argument gives no effective constants.
+  L984 stays open.
 tags: []
 sources: []
 id: L13512
@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L13511, L13506, L982]
 created: 2026-11-30T21:33:00Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-27T07:50:44Z
 ---
 
 # theory/g2_divergence/L13512_uniform_seed_even_step_floor
@@ -68,7 +68,8 @@ divides x. A paid move takes x to any positive integer y with
 state reached from 1 by a finite sequence of moves of which at most k
 are paid.
 
-**Claim.** Each constant below exists and is not effective.
+**Claim.** The proof through the game gives no effective values for
+the constants below.
 
 - **(a), the maximum of the game.** For every `alpha > 0` there is
   `B_alpha` such that `ln(2 + M_k) <= B_alpha e^(alpha k)` for every
@@ -124,7 +125,7 @@ before its first even one.
   makes the dependence on the seed explicit: one constant `C_A` serves
   every seed. It does not give L983 (i) or L983's statement on run
   starts.
-- [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives orbits the best floor proved]]:
+- [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives an explicit bound for orbits]]
   `E_t(n) >= (log2 t)^2/800 - (1000 + log2(2 + b(n)))^2/400 - 1/100`
   for every seed and time, with every constant explicit. It concerns
   orbits and says nothing about the game, so clause (a) is not implied
@@ -151,8 +152,9 @@ before its first even one.
 - **Not L984,** and no bound on the density of odd steps.
 - **Not `M_k <= A^(k+1)`.** Assertion (iii) of L13506 (d) stays open.
 - **No power of t.** The floor is `A ln t` for every A, not `t^c`.
-- **No effective constant.** Nothing can be computed from clause (a)
-  or (b) for a given seed and time.
+- **Effectivity.** This argument gives no effective constant in
+  either clause. The orbit bound in (b) also follows by a separate
+  effective argument below.
 - **Nothing for seeds that are not positive integers.**
 
 **How to verify.** Read the [proof page](_proof.md), which is short,
@@ -173,8 +175,16 @@ cannot show.
 
 No mathematical gap is known in the proof as written. The claim stands
 at tier 0 until an independent review of the proof page, read together
-with L13511's, is filed. What stays open:
+with L13511's, is filed.
 
-- an effective form of either clause;
-- a bound `ln M_k <= C (k + 1)^D`, which would give a floor `t^c`;
-- `M_k <= A^(k+1)`, which would give the explicit form of L984.
+- [x] An effective form of (b) follows from
+  [[theory/g2_divergence/L16071_even_steps_in_clusters/_index|L16071]]
+  with `q = 1`. Put `r = log2(n + 1) >= 1`, `l = log2 6` and
+  `h = A ln 2`. Its cutoff has `U <= 2^98 r`, so
+  `log2 U <= 98 + log2 r <= 100 sqrt(r)`. Thus
+  `(log2 U)^2/(16 l) <= 625 ln(n + 2)`. Completing the square gives
+  `max(log2 t - l, 0)^2/(16 l) >= A ln t - l h - 4 l h^2`.
+  Hence `C_A = 625 + 3 A + 12 A^2` suffices.
+- [ ] An effective form of the game bound (a).
+- [ ] A bound `ln M_k <= C (k + 1)^D`, which would give a floor `t^c`.
+- [ ] `M_k <= A^(k+1)`, which would give the explicit form of L984.

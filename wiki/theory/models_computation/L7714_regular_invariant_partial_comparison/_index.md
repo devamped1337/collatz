@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: ["L7713"]
 created: 2026-10-27T17:43:54Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-26T07:43:21Z
 ---
 
 # A regular invariant and its partial well-founded comparison
@@ -37,5 +37,7 @@ The [proof](_proof.md) gives the argument. The shared
 
 ## Roadmap
 
-These scoped statements are closed at author standing. The
-[[research/models_computation/automatic_order_compatibility/invariants_and_budgets/_index|global comparison construction]] remains open.
+These scoped statements are closed at author standing. No synchronous
+regular relation in numeric alignment completes the partial comparison.
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]] excludes every irreflexive transitive one that contains every edge. The
+[[research/models_computation/automatic_order_compatibility/invariants_and_budgets/_index|global comparison construction]] remains open only for a comparison that leaves the hypotheses of L9486.

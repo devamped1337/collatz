@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:10:29Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
@@ -38,7 +38,9 @@ beyond-threshold windows through
 its five financing hypotheses yield finite charged-window mass, then
 finite run mass and the reciprocal-sum floor through the run-mass ledger.
 The four gaps remain recorded; the composed write-up must supply exhaustive
-allocation, and the up-window tail is the original route's sharpest step.
+allocation, and of the up-window tail
+[[theory/g2_divergence/div/L14637_lifetime_window_counts_of_both_exit_types/_index|L14637]]
+(tier 0) supplies the count at every level but no charge per window.
 The intended two-band closure through
 [[theory/g2_divergence/L393_exact_factorization/_index|L393's exact factorization]]
 also targets kill(FD), through clause (d), which has no independent
@@ -52,7 +54,8 @@ change that standing.
 the earlier unconditional composite was refuted as stated. Its five
 hypotheses remain obligations; L536--L539 are open rows, quoted with no
 proof in this tree: they retain source provenance, inherit no source
-standing, and do not supply those hypotheses.
+standing, and do not supply those hypotheses. L14637 supplies only the counts
+in (2)(i), (2)(ii) and (3).
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565's independent-target-discharge ruling]]
 and [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651's conservative-restatement standing]]
 qualify the ledger conclusion supplied by L651 at tier 0: financing

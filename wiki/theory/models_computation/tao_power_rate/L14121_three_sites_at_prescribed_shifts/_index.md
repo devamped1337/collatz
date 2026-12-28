@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L13744, L13778, L14102]
 created: 2026-12-19T14:52:13Z
-updated: 2026-12-19T22:09:17Z
+updated: 2026-12-24T21:35:30Z
 ---
 
 # theory/models_computation/tao_power_rate/L14121_three_sites_at_prescribed_shifts
@@ -124,7 +124,8 @@ other two counts remain close. In §5 only a third-order
 cube estimate on the distinguished factor is needed.
 
 The implication is proved at tier 0, recorded by Plasma AI.
-Its two analytic hypotheses are working inputs. Estimate
+Its two analytic hypotheses hold for every centered
+component indicator by [[theory/models_computation/tao_power_rate/L14621_three_sites_under_the_subspace_theorem_alone/_index|L14621]]. Estimate
 (S) is the case used here of *Joint component laws for
 polynomial samples of the Collatz map*, Proposition 6.1.
 Estimate (U) uses the order-three instance of *All fixed

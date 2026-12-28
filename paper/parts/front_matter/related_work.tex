@@ -1158,6 +1158,15 @@ times $v$, \eqref{floor_barrier} gives every exponent above
 $0.9082961851\ldots=s_0$. A start that misses $1$ could still
 descend below its initial value.
 
+Subbarao \cite[Proposition~2.1]{subbarao2026companion}
+considers descent of a function differing from the logarithm
+by a term of smaller order. By following the odd run from
+$2^j-1$, he proves that a rule giving descent at every large
+start must sometimes take at least $(1-o(1))\log_2 x$ steps.
+\Cref{rate_corrected} gives the same finite survival exponent
+as for the logarithm through $142v/95$ and a lower estimate
+on a longer range.
+
 Lagarias and Weiss \cite[(1.5) and Conjecture~3]{lagarias1992}
 give the lower bound $\theta$ for the maximum-excursion exponent
 using $2^k-1$ and conjecture the value two. Theorem~E(4) exceeds
@@ -1777,6 +1786,34 @@ We give his argument in \cref{mass_windows}. In
 \cref{fair_walk_coupling} to determine how many starting values
 these averages require.
 
+In his companion, Subbarao
+\cite[\S15.2 and Proposition~16.1]{subbarao2026companion}
+characterizes the existence of a subsequence of harmonic
+sums bounded above by a condition on discounted returns.
+He also represents the
+incoming mass of a finite set by subtracting the contributions
+of internal parents. In \cref{mass_label_entrance,mass_cycle_entry}
+we stop at the first tilted minimum. This identifies the entrance
+law by a natural mean and separates cycle entry from the loss
+on the cycle. Subbarao's (17.1) compares the least unresolved
+unit with the largest unresolved mass in a finite interval.
+For the initial mass, \cref{mass_first_unresolved} removes
+the additive errors and increases the upper exponent. Our
+later dates depend on the ratio of the ceiling to the
+first unresolved unit. Subbarao's estimate at four times
+the binary logarithm of the ceiling applies independently
+of that ratio.
+
+In the proof of \cite[Theorem~18.3]{subbarao2026companion},
+Subbarao chooses $q$ in an arithmetic progression so that
+$15\cdot2^q-1$ has two runs of rises. For each fixed $h$,
+the least unresolved unit waits more than $h$ steps after
+its first break to meet a smaller unit's path on a set of
+ceiling indices of positive lower density.
+In \cref{mass_delay} we vary the odd multiplier.
+An entropy estimate bounds the number of distinct successful
+indices from below in every interval of a prescribed length.
+
 \subsection{Segments without repetitions}
 
 The entropy bound of Lagarias \cite[(2.32)]{lagarias1985} applies
@@ -1925,6 +1962,21 @@ errors stays bounded. It also gives a lower bound on errors when
 both the state count and the logarithm of the initial height
 grow sublinearly in the sample size.
 
+Subbarao \cite[\S\S7 and~9]{subbarao2026companion} counts
+admissible starts and groups them by their earliest
+predecessor. We reproduce his statistics through depth $73$
+and continue the count through $86$ in \eqref{ratio_heights}.
+For every ratio, \cref{ratio_chain} gives the eventual
+length of the longest such chain if an infinite path exists.
+The rank comparisons of r0c0y \cite{r0c0y2026columns}
+motivate \cref{ratio_rank}. We use one starting width and
+allow a sparse set of exceptions for the exclusion.
+A second approach of r0c0y \cite{r0c0y2026faces} uses
+moments to test whether the least representatives of
+nonconstant binary prefixes all acquire a forbidden digit.
+The fourth moment can certify this at lengths where the
+variance test fails.
+
 \subsection{Cycles}
 
 B\"ohm and Sontacchi \cite[Propositions~4--5]{bohm1978} give
@@ -1982,14 +2034,47 @@ $D(a)D(b)>0$, this gives the reduced-denominator bound of Theorem~H
 for either sign and every ordering that uses both blocks. The
 exclusion concerns a complete return.
 
-For arbitrary slopes on one side of $\lambda$, Subbarao
-\cite[Theorems~1.1, 4.1 and~6.1]{subbarao2026cycles} first bounds
-the number of ones in every factor. He extends the rising-block
-argument to negative cycles by starting at the site of greatest
-magnitude. He also bounds the height of a rational return to obtain
-an elementary denominator estimate. In \cref{cycles_longest_tile},
-\cref{lem_irrationality_log3_2} makes the height bound independent
-of the denominator and improves the exponential rate.
+For primitive products at the critical weight, rbajaj5
+\cite{rbajaj2026products} uses signed sums at several cuts
+and a count of Fourier frequencies to obtain
+\[
+             \log_2 q(w)\gg\sqrt n\,(\ln n)^{3/2}/\ln\ln n .
+\]
+In \cref{cyc_two_spectra} we shift each sum before
+combining the cuts. Comparing the frequencies for the two
+blocks gives the order attained by the periodic exchanges
+in \cref{thm_cycles_critical_products}. A separate count by
+rbajaj5 \cite{rbajaj2026denominators} concerns products with
+two coprime periods. It estimates the proportion of rotation
+classes with no cancellation beyond a prescribed divisor.
+For a fixed site on a positive integer cycle, rbajaj5
+\cite{rbajaj2026ray} also applies the predecessor local
+limit after removing whole laps. This gives simultaneous
+lower bounds in growing residue classes at a common
+number of odd departures.
+
+Subbarao \cite[Theorems~1.1, 4.1, and~6.1]{subbarao2026cycles}
+extends the rising-block argument to negative cycles. For slopes
+on one side of $\lambda$ he bounds the height of the return
+for a common orientation \cite[Theorem~5.3]{subbarao2026companion}.
+His classification allowing changes of orientation
+\cite[Theorem~5.5]{subbarao2026companion} uses an estimate
+for two logarithms. Our elementary proof compares three blocks
+when the slopes differ and corresponding ones when they agree.
+In \cref{cycles_longest_tile} we use
+\cref{lem_irrationality_log3_2} to improve the exponential rate.
+
+Subbarao also uses the spacing between integer sites with
+the same preceding gaps in two ways
+\cite[Proposition~12.2 and Theorem~12.4]{subbarao2026companion}.
+For a pair $x,8x+1$ his count of two gap histories gives
+a lower bound on $M-9m-2$. In \cref{cyc_pairs} five forward
+steps improve the spacing factor from $12$ to $96$.
+His count of paths with two prescribed endpoint levels
+bounds the least odd site in terms of the period and
+the odd count. We bound the mean reciprocal along any
+segment of distinct odd sites under a growth hypothesis
+on its lower endpoint (\cref{cyc_reciprocal}).
 
 The rank rotation and the factor two for valuations in $\{1,2\}$
 appear in the online preprint of u/lyapunov\_weaver, u/cassian\_mahler

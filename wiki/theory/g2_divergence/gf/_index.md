@@ -8,12 +8,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:18:42Z
+updated: 2026-12-26T08:27:50Z
 ---
 
 # theory/g2_divergence/gf
 
 [[theory/g2_divergence/_index|..]]
+
+[[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|L15478_centered_meromorphic_radii/]]: On a nonrepeating integer orbit, each nonzero fixed window of
+states has centered meromorphic radius one at every finite prime.
+This holds on both full clocks and at odd returns. The centered
+radius products for the states and two prefix series are at most
+one. This gives no exclusion of escape.
+
+[[theory/g2_divergence/gf/L15484_even_times_at_oscillating_density/_index|L15484_even_times_at_oscillating_density/]]: The generating series of the even times on a nonrepeating
+positive shortcut orbit has a complex natural boundary and
+satisfies no implicit first-order algebraic differential
+equation, whether or not the even density exists.
 
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172_rational_genfun_periodicity/]]: L172 (rational genfun periodicity, Lemma A): a rational
 forward-orbit generating function forces an eventually periodic
@@ -46,10 +57,12 @@ radii-only rationality criteria below 1 are false. Proved.
 
 The gf family carries the generating-function attack: divergence
 forces an irrational orbit generating function (Lemma A and its
-biconditional corollaries). The natural next step, upgrading
-irrationality to transcendence-grade exclusions, is walled: the
-pinning package proves that every p-adic radius of the orbit
-generating function, p not dividing k, is pinned at 1 and that radii-only
-criteria below radius 1 are false, and the Hankel first-order cap
-records why the 2-adic determinant route cannot supply the missing
-criterion.
+biconditional corollaries). The pinning package excludes
+rationality tests using only convergence radii below one. The Hankel
+first-order cap gives a separate 2-adic determinant obstruction.
+[[theory/g2_divergence/gf/L15478_centered_meromorphic_radii/_index|L15478]]
+rules out the strict product inequality even allowing poles for
+fixed windows of states.
+[[theory/g2_divergence/gf/L15484_even_times_at_oscillating_density/_index|L15484]]
+treats even-time series and excludes implicit first-order algebraic
+differential equations without assuming a density for the even times.

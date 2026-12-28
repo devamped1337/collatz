@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T02:52:10Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-26T12:30:53Z
 ---
 
 # theory/g0_cycles/L13505_cycle_spread_five_halves
@@ -229,7 +229,11 @@ on record. The claim stands at tier 0 until an independent review of
 this text is filed. It imports two published results whose proofs the
 corpus has not verified. And the proof stops at the factor `5/2`: a
 cycle whose odd elements lie in `[z, 4z)` is not excluded, and whether
-this method can pass about 2.5056 is open.
+this method can pass about 2.5056 is open. The proof of clause (a)
+carries to the map `3x - 1`, where the statement has the two exceptions
+`{1}` and `{5, 7, 10}`:
+[[theory/g0_cycles/L14721_three_x_minus_one_cycle_spread_five_halves/_index|L14721]]
+(tier 0).
 
 **Reports on the band `[z, 4z)` and on one octave.** *Reports, not
 derived here.* None is part of the claim, and none changes what the

@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L14134, L14562]
 created: 2026-12-24T09:48:43Z
-updated: 2026-12-24T10:15:17Z
+updated: 2026-12-24T11:25:33Z
 ---
 
 # theory/models_computation/tao_power_rate/L14565_translations_and_recurrences_of_a_mark
@@ -101,3 +101,4 @@ Count the visits to three to check sharpness.
 
 The [[theory/models_computation/tao_power_rate/L14562_independence_of_affine_sections/_index|affine criterion]] includes dilations by powers of three.
 The visit indicator for three distinguishes the two criteria.
+[[theory/models_computation/L14630_generating_series_of_invariants_are_not_mahler/_index|L14630 treats functional equations in $z\mapsto z^2$ or $z\mapsto z^3$: under two published theorems the series of a nonconstant $3x+1$ or $3x-1$ invariant with finitely many values satisfies none in either base]].

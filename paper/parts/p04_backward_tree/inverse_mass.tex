@@ -1003,6 +1003,725 @@ follows from \cref{mass_cutoff} and the asymptotic on any
 subsequence with bounded $t_n/\sqrt{\ln n}$.
 \end{proof}
 
+\subsection{Entrance weights at the first tilted minimum}
+\label{sec:mass_entrance}
+
+Consider the finite harmonic sum
+\[
+ Q_m=\sum_{\substack{y\le3^m\\ y\ {\rm odd}}}
+                   \frac{\Pi_m(y)-1}{y}.
+\]
+A large value can have two causes. Mass may take a long time
+to reach a cycle, or it may lose very little on each lap of
+the cycle. To distinguish them we need positive starting
+weights. We use Muralidhara Subbarao's subtraction of internal
+parents \cite[(16.2), Propositions~15.2 and~16.1]{subbarao2026companion}.
+We stop the mass at the first tilted minimum. For this choice
+the resulting measure has a direct interpretation in terms
+of a uniform random start.
+
+As above, $h(x)=1/x$ and $\alpha(x)=3x/(3x+1)$. For $s\ge0$
+write $A_s p=L_0(\alpha^s p)$, so $A_1=W$. Put
+\[
+ \begin{aligned}
+ u_i&=W^ih=\Pi_i h,& J(y)&=\lceil\log_3 y\rceil,&
+ j(y)&=\max(0,J(y)-1),\\
+ w(y)&=\mathsf U(y)=u_{J(y)}(y),&
+ c(x)&=\alpha(x)u_{j(Sx)}(x).
+ \end{aligned}
+\]
+All parents of $y$ use the same row in $c$. Thus $L_0c=w$,
+also at $y=1$ since $\Pi_1(1)=1$. For a finite set $D$ of
+positive odd sites Subbarao's incoming mass at $y\in D$ is
+\begin{equation}\label{mass_exterior}
+ f_D(y)=w(y)-\sum_{\substack{x\in D\\ Sx=y}} c(x)
+        =\sum_{\substack{x\notin D\\ Sx=y}} c(x).
+\end{equation}
+Extend it by zero. The first expression is finite, and the
+second proves positivity in the sense $f_D\ge0$.
+
+Let $B(x)$ be the product of $\alpha$ at odd departures
+before the first visit to $\Lambda(x)$, with empty product one.
+Recall that $\Lambda(x)$ is the site of the first minimum of
+$2^{i/16}T^ix$. It is the first site in $\heads_0$, by
+\cref{label_facts}. Write $H_s\delta_x=B(x)^s\delta_{\Lambda(x)}$
+for transport to this site. We allow all positive starts in
+natural means and use odd sites for the transport operators.
+
+\begin{proposition}[Incoming mass and the label law]\label{mass_label_entrance}
+Suppose $D$ contains all odd sites through $Y\ge1$ and contains
+$Sx$ for $x\in D\setminus\heads_0$. For each $P>0$ and $s_0\ge0$
+there are measures $e_s$, independent of $D$, with
+\[
+ \sup_{0\le s\le s_0}\|H_s f_D-e_s\|_1
+                  \ll_{P,s_0}(1+\ln Y)^{-P}.
+\]
+For every bounded real function $U$ on $\heads_0$ the natural
+mean below exists, and
+\begin{equation}\label{mass_label_mean}
+ \langle U,e_s\rangle=\kappa d\big(B(x)^s U(\Lambda(x))\big),
+ \qquad (27/40)^s e_0\le e_s\le e_0=\kappa\varpi .
+\end{equation}
+For the full odd interval $I_X$ through $X$, let $W_X$ denote
+the sites reaching one without leaving $I_X$ under $S$.
+The total mass and Subbarao's resolved mass
+\cite[\S16.3]{subbarao2026companion} satisfy
+\[
+ f_{I_X}(I_X)\longrightarrow\kappa+\tfrac14\ln(3/2),\qquad
+ f_{I_X}(W_X)\longrightarrow\kappa\rho .
+\]
+\end{proposition}
+
+For example, take all odd sites through $X$ that stay in $I_X$
+up to and including their first visit to $\heads_0$. This
+choice satisfies the hypotheses with $Y=X^{1/17}$ since
+each step at most doubles the site and the visit takes at
+most $16\log_2 x$ steps. In the full interval even an immediate
+exit is possible.
+
+\begin{proof}
+We first justify the subtractions. Write $F$ for restriction
+to $\heads_0$ and use a set also for its restriction operator.
+For $i\ge1$ put $p_i(x)=\ind_{\{Sx\le3^i\}}\beta_i(x)$.
+Comparing the two row indices gives
+\[
+ w-c/\alpha=\sum_{i\ge1}p_i,\qquad
+ \sum_x(1+\ln x)^B|p_i(x)|\ll_{B,P}(1+i)^{-P}
+                     \quad(B,P>0).
+\]
+Indeed $j(Sx)\le J(x)$. In \cref{mass_boundary} take
+$X=3^i$. Through $2^{3i}X$ the logarithmic weight costs
+$O_B((1+i)^B)$, and on the later octaves the proof there
+gives $O_B((1+r)^B2^{i-r})$ for $2^rX<x\le2^{r+1}X$.
+Also $c/\alpha-c\ll x^{-2+\log_3 2}$.
+
+The same logarithmic moments are finite for $Fw$. In the
+octave $[2^m,2^{m+1})$ take the row at $l=\lfloor\epsilon m\rfloor$
+for small fixed $\epsilon<\epsilon_0$ in \cref{label_facts}(e).
+Its mass on $\heads_0$ is $O(2^{l-\epsilon_0 m})$ since
+$\Pi_l\le2^l$. The remaining differences cost
+$O(\sum_{i>l}\operatorname{av}|\nabla_i|)$ by periodicity,
+since a contributing period is at most $3\cdot2^{m+1}$.
+This proves the assertion by \cref{mass_source} and its proof.
+
+Set $d_s=\alpha^s(I-F)w-c$ and $q_s=A_s w-w$.
+Both have all logarithmic moments, uniformly for bounded $s$,
+since $1-\alpha^s\le s/(3x)$, $q_s=L_0(\alpha^s w-c)$,
+and $Sx\le2x$. Define
+\[
+ e_s=Fw+H_sL_0d_s=H_s\big(q_s+(I-A_s)Fw\big).
+\]
+Outside $\heads_0$ the first step precedes the visit. Thus,
+with $O_D=\{x\in D:Sx\notin D\}$, direct subtraction gives
+\[
+ H_sf_D=DFw+H_s L_0(Dd_s)+H_s L_0(O_Dc).
+\]
+The last term restores the parents whose images left $D$.
+As $O_D\subseteq\heads_0$ and $x>Y/2$ there, the tails of
+the moment estimates bound all errors. This proves convergence
+in first norm and $e_s\ge0$.
+
+\smallskip
+\noindent\emph{Identification of the limit.}
+Put $f(x)=B(x)^s U(\Lambda(x))$. Its natural mean exists and
+is unchanged on any fixed progression used in the proof of
+\cref{mass_flux}, specifying $g(x)$ and $x\bmod3^i$. To see this,
+stop at the first visit to $\heads_0\cap[1,Z]$, using zero
+for no visit, and keep only discounts at sites through $Z$.
+The resulting function changes under $T$ only at finitely
+many sites. Hence \cref{landing_law}(d) and
+\cref{odd_residue_classes} give the assertion for it by the
+same progression argument. When $\Lambda(x)\le Z$ the stopping
+site is correct. At distance $j$ before it, an omitted logarithmic
+loss is at most $s\min(Z^{-1},2^{-j/16})/3$ by \cref{label_facts}(c).
+Their sum tends to zero uniformly. The exceptional upper density
+tends to zero by \cref{landing_law}(b), also on each fixed
+progression since its modulus is fixed.
+
+Now $\langle U,e_s\rangle$ is the absolutely convergent sum
+of $w(x)f(x)-c(x)f(Sx)$ over odd $x$. Indeed $f=\alpha^s f\circ S$
+off $\heads_0$. Truncating at $X$ and using $L_0c=w$ gives
+\[
+ \sum_x c(x)f(Sx)
+         \big(\ind_{\{Sx\le X\}}-\ind_{\{x\le X\}}\big).
+\]
+On the crossing set $x>X/2$ we can replace $c(x)f(Sx)$ by
+$w(x)f(x)$ at cost $o(1)$. The calculation in \cref{mass_flux}
+now applies term by term, dominated by \cref{mass_boundary}
+and the summable gap bound there. Each pair $i,g$ contributes
+$d(f)2^{-g-1}\ln(2^g/3)\operatorname{av}\nabla_i$ in the
+limit. Only $i=0$ remains, giving $\kappa d(f)$. Before
+landing, the odd departures are distinct and greater than one.
+Thus \cref{conditional_product_bound,landing_law} give
+\eqref{mass_label_mean}.
+
+Finally, at $s=0$ the sum of $w-c$ over any invariant set
+is its density times $\kappa$, by the formula for $e_0$.
+For the full interval add to the sum of $w-c$ there the
+outgoing mass $\sum_{x\le X<Sx}c(x)$. This has limit
+$\tfrac14\ln(3/2)$ by the same calculation with just $g=1$
+and the opposite sign. On $W_X$ there is no outgoing term,
+and every parent in $I_X$ of a member belongs to $W_X$.
+Since $W_X$ increases to the odd basin of one, absolute
+summability of $w-c$ gives the second limit.
+\end{proof}
+
+\subsection{The time to reach a cycle}\label{sec:mass_lifetime}
+
+For a head $z\in\heads$, let $t(z)$ count odd steps to
+cycle entry, with value zero on a cycle and infinity on
+escape. On a cyclic component $C$ of odd period $k_C$ write
+\[
+ r_C=\frac1{k_C}\sum_{x\ {\rm on\ the\ odd\ cycle}}-\ln\alpha(x).
+\]
+For every positive start $x$, write $D(x)$ for the product
+of $\alpha$ over all odd departures, counting repetitions.
+For instance, $D(1)=0$ since each return contributes $3/4$.
+
+\begin{theorem}[Harmonic sums and cycle entry]\label{mass_cycle_entry}
+Let $a_m=\|W^m e_1\|_1$. Then
+\[
+ Q_{m+1}-Q_m=a_m+\epsilon_m,\qquad
+ \sum_m|\epsilon_m|<\infty,\qquad
+ a_m\downarrow E=\kappa d(D).
+\]
+Both $Q_m/m$ and $Q_{m+1}-Q_m$ tend to $E$, where
+\[
+             e^{-0.165}\kappa\delta_e\le E\le\kappa\delta_e .
+\]
+The upper bound is strict if $\delta_e>0$.
+In particular $Q_m=o(m)$ if and only if every orbit enters
+a cycle. Uniformly in $m\ge1$,
+\begin{equation}\label{mass_cycle_costs}
+ 1+\max(Q_m,0)\asymp
+ 1+\sum_{z\in\heads}\frac{\min(m,t(z))}{z}
+       +\sum_{C\ {\rm cyclic}}d_C\min(m,1/r_C).
+\end{equation}
+A subsequence bounded above exists if and only if $Q_m$
+has a finite limit. This occurs precisely when every orbit
+enters a cycle, there are finitely many cycles, and
+$\sum_{z\in\heads}t(z)/z<\infty$. Otherwise $Q_m\to+\infty$.
+\end{theorem}
+
+Subbarao \cite[\S15.2]{subbarao2026companion} characterizes
+boundedness along a subsequence by a sum over returns to
+his selected sites. We keep the odd clock and estimate each
+increment. The two terms in \eqref{mass_cycle_costs} measure
+the time before entry and the time needed to lose a fixed
+fraction of mass after entry. A finite limit allows more
+than one cycle.
+
+\begin{proof}
+\emph{The dates of the inputs.}
+Put $\sigma_i=Wp_i$ for $i\ge1$. The row recursion gives
+$W\beta_0=\beta_0+\beta_1$ and
+$W\beta_i=\beta_{i+1}+\sigma_i$ for $i\ge1$. Indeed, above
+$3^i$ all parents exceed $3^{i-1}$, and through $3^i$ all
+incoming terms belong to $\sigma_i$. Thus
+$q_1=Ww-w=\sum_{i\ge1}\sigma_i$, with
+$\sum_i i\|\sigma_i\|_1<\infty$ by the proof of
+\cref{mass_label_entrance}. As $\mathsf U_m$ equals $w$
+through $3^m$ and $u_m$ above it, iteration gives
+\[
+ Q_m=C_m+\sum_{1\le i<m}\ \sum_{0\le j<m-i}
+             \langle1,W^j\sigma_i\rangle,\qquad
+ C_m=\sum_{\substack{y\le3^m\\ y\ {\rm odd}}}(w(y)-1/y).
+\]
+For $i\ge1$ the centered numerator $\nabla_i$ on successive
+odds has partial sums bounded by $3^i\operatorname{av}|\nabla_i|$.
+By partial summation the tail of $\beta_i$ above $3^m$, $m\ge i$,
+is $O(3^{i-m}\operatorname{av}|\nabla_i|)$, and the full sum
+in increasing order is $O(\operatorname{av}|\nabla_i|)$.
+Thus $C_m$ differs from a constant by $O_P((1+m)^{-P})$
+for every $P>0$.
+
+For a positive summable input $v$, the sequence
+$\langle1,W^j v\rangle$ decreases weakly. Delaying it by $i$
+places, putting zeros at the start, costs at most $2i\|v\|_1$
+in summed absolute differences, by telescoping. Splitting
+into signs gives the same bound for signed $v$. The increment
+of $Q_m-C_m$ uses precisely this delay on $\sigma_i$.
+Removing all delays therefore gives
+$\langle1,W^m q_1\rangle$ up to a summable error.
+
+If $\tau$ counts odd steps to the label, then
+\[
+ \delta_x-H_1\delta_x=(I-W)\sum_{j<\tau}W^j\delta_x .
+\]
+The sum has norm at most $16\log_2 x$. Integrate against
+$q_1+(I-W)Fw$, which has a finite logarithmic moment. Since
+its image under $H_1$ is $e_1$, we have $q_1-e_1=(I-W)v$
+with $v\in\ell^1$. By the same telescoping on the two signs,
+\[
+ \sum_m|\langle1,W^m(I-W)v\rangle|\le\|v\|_1 .
+\]
+This proves the increment formula.
+
+\smallskip
+\noindent\emph{Escape.}
+By bounded convergence $a_m$ decreases to $\langle D,e_1\rangle$.
+This is $\kappa d(D)$ by \eqref{mass_label_mean}, since
+$B(x)D(\Lambda(x))=D(x)$. The product vanishes on every
+eventually periodic orbit. An escaping orbit has distinct
+odd sites above $2^{32}$ by \cref{conditional_product_bound}.
+The same lemma gives $-\ln D(x)\le0.165$ there. This proves
+the bounds on $E$. Every escaping component has positive
+density by \cref{theorem_b_densities}\textup{(2)}. It therefore contains
+a head $z$ of positive $\varpi$-mass, and $D(z)\le\alpha(z)<1$.
+Since $e_1\le\kappa\varpi$, this proves strictness.
+
+\smallskip
+\noindent\emph{Entry and repeated laps.}
+Sum the remaining mass from one unit at $z$ over dates
+$0,\ldots,m-1$. Until entry the mass lies between $27/40$
+and one by \cref{conditional_product_bound}. This gives a
+contribution comparable to $\min(m,t(z))$. On a cycle
+$0<k_Cr_C<\ln(40/27)$ by the same lemma, including the cycle
+at one by direct calculation. A partial lap costs at most
+$k_C r_C$ in logarithmic loss. Hence the mass $l$ steps after
+entry is comparable to $e^{-l r_C}$, uniformly in the entry
+site and the cycle. The sum after entry is comparable to
+$\min((m-t(z))_+,1/r_C)$. With the first term included we
+can replace $(m-t(z))_+$ by $m$ at cost at most a factor two.
+
+By \cref{mass_label_entrance,landing_law_upper_bound},
+$e_1(z)\asymp1/z$ on the heads and $e_1(C)\asymp d_C$.
+Summing and using $Q_m=\sum_{j<m}a_j+O(1)$ gives
+\eqref{mass_cycle_costs}. If a subsequence is bounded above,
+$\sum_j a_j$ converges, hence so does $Q_m$. Otherwise
+$Q_m\to+\infty$. Finally the least odd site $z_C$ of a cycle
+is a head, so $d_C\gg1/z_C$, while $r_C\le1/(3z_C)$.
+Thus $\sum_C d_C/r_C$ over cyclic components is finite
+exactly when there are finitely many. Monotone convergence
+in \eqref{mass_cycle_costs} proves the criterion.
+\end{proof}
+
+\subsection{Visitor fractions at different scales}\label{sec:mass_visitor_scale}
+
+The upper estimate for a finite class of starts will use a
+comparison between one date and the limiting density. Here
+a unit may be even. We require only that it be prime to three.
+
+\begin{proposition}[A maximal estimate for visitors]\label{mass_max_visitors}
+For any set of units $E$, let $V$ consist of all starts
+visiting $E$, including at date zero. For $1\le Y\le X$,
+\[
+       \frac{\#(V\cap[1,Y])}{Y}
+                    \ll\frac{\#(V\cap(X/2,X])}{X}.
+\]
+For a single unit $y$, with $t_y$ the first shortcut date,
+\[
+ \sup_{Y\ge1}\frac{\#(P(y)\cap[1,Y])}Y
+       \asymp d(y)\asymp\sup_{n\ge0}\sum_{x:t_y(x)=n}1/x .
+\]
+For odd $y$ we also have $\sup_n F_n(y)\asymp d(y)$.
+All constants are absolute.
+\end{proposition}
+
+\begin{proof}
+Each unit $v$ of $V$ in $(Y/2,Y]$ has $\gg X/Y$ strict
+visitors in $(X/2,X]$ by \cref{predecessor_density_bound}(b).
+All belong to $V$. A start counted at dates $i<j$ satisfies
+\[
+                Y\ge T^i x>2^{(j-i)/16}T^j x>2^{(j-i)/16}Y/2 .
+\]
+Thus it occurs at most sixteen times. With $R$ the fraction
+on the right of the first assertion, this bounds the number
+of units in the octave by $O(RY)$. Summing the lower octaves
+gives the same bound through $Y$.
+
+Multiples of three above $X/2$ through $Y$ cost at most $2RY$
+if there are any. For the rest write $x=2^i v$ with $v$ odd.
+Then $Tv$ is a unit in $V$ through $\min(X,2^{1-i}Y)$,
+and the map is injective at each $i$. Apply the unit bound
+and sum in $i$. For $E=\{y\}$ let $X$ tend to infinity to
+obtain the comparison with $d(y)$.
+
+At a fixed first date the nonperiodic unit starts have
+disjoint predecessor sets. If one reaches another before
+$y$, the latter has an earlier first date. Reaching it
+after $y$ makes it periodic. Thus $1/x\ll d(x)$ and finite
+additivity bound their reciprocal sum by $O(d(y))$.
+At most one cyclic start has that date, with density $d(y)$.
+For a multiple of three as above, $Tv$ has first date $n-i-1$
+and $1/x\le2^{1-i}/(Tv)$. Sum the unit bounds once again.
+On the odd clock use the same disjointness, and for each
+unit $v$ at date $n-1$ bound the reciprocal sum of its odd
+parents by $6/v$.
+
+For the reverse bound choose finitely many labels of
+$\Lambda$ with total $\varpi$-mass above $1-d(y)/4$.
+By \cref{landing_law} a set of lower density at least $d(y)/2$
+visits $y$ by $16\log_2 x+O_y(1)$, since from each selected
+label visiting $y$ the remaining time is fixed. By partial
+summation these visitors through $X$ have reciprocal sum at
+least $(d(y)/3)\ln X$ for large $X$. Some date therefore
+carries $\gg d(y)$. On the odd clock use $F_n(y)\to\kappa d(y)$.
+\end{proof}
+
+\subsection{The largest unresolved class}\label{sec:mass_unresolved}
+
+Keep the odd interval $I_X$ through $X\ge27$. Following
+Subbarao \cite[Chapter~17]{subbarao2026companion}, group starts
+by their last odd site before exit or, if they never exit,
+by their eventual cycle up to rotation. Every internal edge
+preserves the class. Write $\tau_X$ for the first odd index
+outside $I_X$, with value infinity for no exit. The class
+of one is $W_X$. Put
+\[
+ \begin{aligned}
+ A&=\min\{x\in I_X\setminus W_X:3\nmid x\},\\
+ m_X(h)&=\max_{C\ne W_X}
+          \sum_{\substack{x\in C\\ \tau_X(x)>h}}f_{I_X}(x)
+                        \qquad(h=0,1,\ldots).
+ \end{aligned}
+\]
+For $X=3^N$ Subbarao's inequality
+\cite[(17.1)]{subbarao2026companion} compares $m_X(0)$
+and $m_X(\lfloor4\log_2 X\rfloor)$ with $A$. His lower
+and upper terms are $c/A$ and $C A^{-0.04630649\ldots}$,
+with additive errors smaller than every inverse power of
+$\log X$. If $A$ grows as a power of $X$, such an error can
+exceed the lower term. We remove the errors at date zero
+and give a range of observation dates depending on $X/A$.
+
+\begin{theorem}[The first unresolved unit]\label{mass_first_unresolved}
+Let $0<g<1-s_0$ as in \cref{floor_theorem}, for example
+$g=0.0917$. For absolute $c>0$ and some $C_g$,
+\[
+                   c/A\le m_X(0)\le C_g A^{-g}.
+\]
+Put $u=\log_2(X/A)$, $a=\log_2(4/3)$, and $r=\log_2(3/2)$.
+For fixed $B\ge0$ the same bounds hold for $m_X(h)$ when
+\[
+        0\le h\le(1/a+1/r)u+B\sqrt u,\qquad X\ge X_0(B),
+\]
+with the lower constant allowed to depend on $B$.
+More precisely, for any class $C$ let $z$ be its last site
+before exit or a site on its cycle. Write $C^\times$ for the
+units in $C$. Then
+\begin{equation}\label{mass_class_comparison}
+ \sup_{Y\ge1}\frac{\#(C^\times\cap[1,Y])}{Y}
+        \asymp\frac{\# C^\times}X\ll f_{I_X}(C)\ll d(z).
+\end{equation}
+\end{theorem}
+
+Thus $\liminf_{X\to\infty}m_X(0)=0$ is equivalent to the
+Collatz conjecture. Indeed $A$ is nondecreasing and tends
+to infinity precisely when every odd unit reaches one.
+Every odd site has a successor prime to three. In contrast,
+even under the conjecture the \emph{sum} outside the class
+of one tends to $\tfrac14\ln(3/2)$ by \cref{mass_label_entrance}.
+
+\begin{proof}
+A unit in $(2X/3,X]$ congruent to three modulo four exits
+immediately. One exists since the gaps of $7,11\bmod12$ are
+at most eight. Also $A\ll X^{\log_3 2}$. Take the least odd
+$q\ge3$ with $2\cdot3^{q-1}-1>X$. The unit $2^q-1$ has
+successive odd sites $2^{q-i}3^i-1$ for $0\le i<q$. Thus
+$A\le2^q-1$ whether or not the starting site is inside.
+In particular $u\to\infty$.
+
+\smallskip
+\noindent\emph{Visitors below the ceiling.}
+Uniformly in odd $y$ prime to three and $n\ge0$,
+$\Pi_n(y)\gg1$. Use \cref{first_visit_two_heights} throughout
+with $\lambda=1/16$, $\zeta=1/4$, and class one modulo three.
+For large $n$ sum over $|H-2n|\le\sqrt n$.
+Each start has weight $3^n2^{-H}$ in $\Pi_n(y)$, and the
+counts for different dates are disjoint. For bounded $n$,
+choose successive parents prime to three with gaps at most
+four. The two admissible parents with gaps in any four
+consecutive positive integers are $v,4v+1$, at most one
+divisible by three. In particular each such $y\le X$ has
+a parent prime to three in $(X,16X+5]$, by taking the first
+two parents above $X$. Hence \eqref{mass_exterior} gives
+$f_{I_X}(y)\gg1/X$.
+
+For $y$ in any $C^\times$ write $v=\log_2(X/y)$. When $v$
+is large take every integer
+$n\in[v/a+(B+1)\sqrt v,v/a+(B+2)\sqrt v]$ and
+$H=\lfloor v+\theta n\rfloor$. Apply the same corollary.
+There are $\gg_B X/(y\sqrt n)$ first visitors for each $n$,
+since $|H-2n|\ll_B\sqrt n$. The dates are distinct. Each
+start is in $(3X/8,X]$, its first image is even, and every
+later site through arrival is below the start. Thus
+$\gg_B X/y$ units reach $y$ inside $I_X$. After arrival
+an exit takes more than $(v-1)/r$ further odd steps, since
+$Sw+1\le(3/2)(w+1)$. With $y=A$ this proves the lower
+bounds for large $u$. For bounded $u$ at date zero use
+the weight of $A$ itself.
+
+For bounded $v$ use $y$ as its own strict visitor. Applying
+the octave argument of \cref{mass_max_visitors} to all these
+visitors inside $C^\times$ gives the first comparison in
+\eqref{mass_class_comparison}. The next follows from the
+individual weights at the units.
+
+\smallskip
+\noindent\emph{The exterior parents.}
+Every odd $x>X$ with $Sx\in C$ visits $z$. Distinct nonperiodic
+parents of this kind have disjoint predecessor sets. Indeed
+to go from one to the other the path must leave $I_X$ again.
+This is impossible for a nonexiting class. For an exit class
+it passes through $z$ on leaving and returns to $z$ after
+visiting the second parent, making that parent periodic.
+There is at most one periodic exterior parent, immediately
+before the first return to $C$ from its outlet $z$.
+
+Put $k=j(Sx)<\log_3 x$. If $k=0$ then $Sx=1$ and all such
+terms cost at most $w(1)=1\ll d(1)$ by \eqref{mass_exterior}.
+For $k\ge1$ a multiple
+of three contributes zero. For nonperiodic units
+$u_k(x)\le F_k(x)\ll d(x)$ by \cref{mass_max_visitors}.
+For a periodic unit of odd period $p$ let $G_i$ be the
+cumulative gap sums around one lap and $G=G_p$. Then
+\[
+      (2^G-3^p)x=\sum_{i=0}^{p-1}3^{p-1-i}2^{G_i}
+                                  <2^G3^p/2 .
+\]
+As the difference on the left is a positive integer,
+$2^G/(2^G-3^p)\le1+3^p$, hence $x<9^p$. Thus $k<2p$ and
+$u_k(x)\le F_k(x)+F_{k-p}(x)\ll d(x)$ with negative
+indices read as zero. Finite additivity bounds the sum of
+densities over any finite set of nonperiodic parents by
+$d(z)$. Adding the possible cyclic parent proves
+\eqref{mass_class_comparison}.
+
+Finally, in an unresolved class every positive visitor to
+a unit $z$ is at least $A/2$. Its odd part visits $z$.
+A unit below $A$ reaches one without exit, and a multiple
+of three below $A/2$ has a unit successor below $A$.
+Thus \cref{floor_theorem} gives $d(z)\ll_g A^{-g}$.
+When $3\mid z$ its density is zero. The upper estimate
+follows since $m_X(h)\le m_X(0)$.
+\end{proof}
+
+\subsection{Delays at the first unresolved unit}\label{sec:mass_delay}
+
+Write $A_N$ for $A$ at $X=3^N$, $N\ge3$. Every smaller
+odd unit reaches one inside the interval. How early on
+the orbit of $A_N$ can one of these paths meet it? Following Subbarao
+\cite[Chapter~18]{subbarao2026companion}, start the clock
+at the site reached just after the first gap greater than one. Put
+\[
+ k_N=\nu_2(A_N+1),\qquad
+ W(A_N)=\min\{h\ge0:S^{k_N+h}A_N=S^j x
+   \text{ for some odd unit }x<A_N,\ j\ge0\}.
+\]
+Take an empty minimum and $(3/2)^\infty$ to be infinite.
+To check the starting index, note that $Sx+1=(3/2)(x+1)$
+at a gap of one, so the first $k_N-1$ gaps are one and
+the next is larger. The smaller start has no time limit.
+
+Subbarao \cite[Theorem~18.3]{subbarao2026companion} proves
+that $W(A_N)$ is unbounded and $\liminf A_N/2^N=0$.
+His proof gives a whole arithmetic progression of ceiling
+indices for each fixed delay. We increase the guaranteed
+fraction by allowing many odd multipliers. The indices
+counted can give the same minimum.
+
+\begin{theorem}[Frequency of delays]\label{mass_delay}
+Put $\omega=\log_3(3/2)$ and $\theta=\log_2 3$.
+For every sufficiently large integer $d$, in every interval
+of $2^{11d+1}$ consecutive integers $N\ge3$ at least the
+fraction $2^{11d/64}3^{-d}$ satisfy
+\[
+              A_N+1\le2^{N-d},\qquad W(A_N)>d/\omega .
+\]
+On any interval of $H$ consecutive indices $N\ge3$ with
+$H$ sufficiently large, each of
+\[
+ \left(\frac{2^N}{A_N+1}\right)^\theta,\qquad
+ (3/2)^{W(A_N)},\qquad \big(2^N m_{3^N}(0)\big)^\theta
+\]
+has mean $\gg H^{1/64}$. Some index in the interval
+has $A_N+1\ll2^N H^{-\omega}$ and $W(A_N)\ge\log_2 H-O(1)$.
+\end{theorem}
+
+Any meeting while the prefix of $A_N$ stays inside would
+complete that path to one inside, by way of the smaller
+unit. Since $Sx+1\le(3/2)(x+1)$, a finite wait forces
+$(3/2)^{k_N+W(A_N)}(A_N+1)>3^N$. Using $k_N\le\log_2(A_N+1)$
+we get
+\begin{equation}\label{mass_wait_height}
+              W(A_N)>\big(N-\log_2(A_N+1)\big)/\omega .
+\end{equation}
+It therefore suffices to find \emph{any} odd unit with
+a high odd site. To count such excursions we will vary
+one multiplier in Subbarao's construction. Since all trials
+use the same random bits, we must estimate how much the
+sets of successful inputs overlap.
+
+\begin{lemma}[Information about the multiplier]\label{mass_common_input}
+Let $b$ be a large integer and $B=2^b$. Choose $V$ uniformly
+among the integers in $[B,2B)$ congruent to $15$ modulo $24$.
+Given $V=v$, choose $Z$ modulo $2^t$ so that the first $t$
+departure parities of
+\[
+                       z_v=(9v+1)/8+9vZ
+\]
+under $T$ are independent, with odd probability $3/4$.
+With Shannon entropy in bits,
+\[
+     t\ge b+10\lceil5b/4\rceil\quad\Longrightarrow\quad
+                     \Ent(V\mid Z)< b/5 .
+\]
+\end{lemma}
+
+\begin{proof}
+Write $e_i$ for the parity of $T^iz_V$ and $Z_i$ for the
+bits of $Z$, low end first. Given the first $s$ input bits
+$Z_{<s}$, write $Z=Z_*+2^s R$, $0\le Z_*<2^s$. Then
+\[
+              T^s z_v=d_v+9v3^{k_v}R ,
+\]
+where $d_v$ is the site for $Z_*$ and $k_v$ counts the
+odd departures for $v$ in the first $s$ steps. Since the slope is odd, $e_s$ determines $Z_s$
+given $V,Z_{<s}$. Thus we may draw the $e_i$ independently
+of $V$ and solve for the input bits one at a time.
+
+Put $H_s=\Ent(V\mid Z_{<s})$ and $h=H_2$, the binary entropy.
+The first $b$ bits of both input and parity determine $V$.
+Indeed for $v\ne w$ the difference $9(v-w)(1+8Z)/8$ of the
+two starts is nonzero modulo $2^b$, whereas equal parity
+words require equal residues. Hence $H_b\le b h(3/4)$.
+
+\smallskip
+\noindent\emph{What a block of parities adds.}
+Take $\ell=\lceil5b/4\rceil$. At each of the ten block starts
+$s=b+j\ell$, $0\le j<10$, we claim
+\[
+              \Ent(V\mid Z_{<s+\ell},e_s,\ldots,e_{s+\ell-1})
+                           =o(b).
+\]
+Fix the past input and $V=v$. Another multiplier $w$
+matches these parities only if the sites at time $s$ agree
+modulo $2^\ell$. If the slope difference has valuation
+$i<b$, the congruence specifies at most one prefix of
+$r=\ell-i$ bits of $R$, hence at most one prefix of
+$r$ parities for $v$.
+
+With probability $1-o(1)$ every prefix of this block of
+length $r\ge b/4$ has at most $0.755r$ ones, by the binomial
+tail bound summed over $r$. For each prescribed
+prefix its intersection with this event has probability at most
+\[
+              3^{0.755r}/4^r=2^{-\sigma r},\qquad
+                     \sigma=2-0.755\log_2 3>4/5 .
+\]
+For fixed $k_w$, congruence of slopes modulo $2^i$ leaves
+at most $2^{b-i}$ choices of $w$. Thus the probability of
+any such match on the event is at most
+\[
+        (s+1)\sum_{i=0}^{b-1}2^{b-i-\sigma(\ell-i)}
+                   \ll b\,2^{b-\sigma\ell}=o(1).
+\]
+All other matches have slopes congruent modulo $B$,
+leaving at most one multiplier per $k_w$. Hence the
+observations leave a list of at most $s+1$ possibilities
+with probability $1-o(1)$ and at most $B$ always.
+Averaging the logarithm proves the claim.
+
+\smallskip
+\noindent\emph{What the input alone tells us.}
+Write $Z_i=e_i\mathbin{\oplus} F_i$ with $F_i$ determined
+by $V,Z_{<i}$, where $\oplus$ denotes addition modulo two.
+For $\xi_i=\Pr(F_i=1\mid Z_{<i})$, independence of $e_i$
+from $V,Z_{<i}$ gives
+\[
+ H_i-H_{i+1}
+   =\Ent(Z_i\mid Z_{<i})-\Ent(Z_i\mid Z_{<i},V)
+   =\E\big[h(1/4+\xi_i/2)-h(1/4)\big].
+\]
+Now reveal $F_i$ and then $Z_i$ at each position of the
+block. This gives the input and the parity word. Revealing
+$F_i$ reduces the remaining entropy by at most $\E h(\xi_i)$,
+since conditioning on earlier $F$'s only lowers entropy
+on average. Given $F_i$, the fresh bit $e_i$ makes $Z_i$
+uninformative about $V$. Thus
+\[
+                   H_s\le\sum_{i=s}^{s+\ell-1}\E h(\xi_i)+o(b).
+\]
+For $0\le x\le1$ we have
+\[
+             h(1/4+x/2)-h(1/4)\ge h(x)/6-0.0105 .
+\]
+Indeed the derivative of $f(x)=h(x)/6-h(1/4+x/2)+h(1/4)$
+has the sign of $(1-2x)(1-20x+20x^2)$. Substitution at
+the maximum $1/2-1/\sqrt5$ gives
+$2^{12\max f}=2^{26}/(5^5 3^9)<2^{0.126}$.
+Consequently $H_{s+\ell}\le(5/6)H_s+0.0105\ell+o(b)$.
+Writing $u=(5/6)^{10}$, we conclude that
+\[
+   H_t/b\le u h(3/4)+6(0.0105)(5/4)(1-u)+o(1)<1/5 .
+\]
+\end{proof}
+
+\begin{proof}[Proof of \cref{mass_delay}]
+Put $b=\lfloor4d/5\rfloor$, $B=2^b$, and $D=d+b+1$.
+Take $N$ in the last half of the interval with $q=N-D$
+even, so $q\ge2$. From $x=v2^q-1$ with $v$ as in
+\cref{mass_common_input} take $q-1$ rises. Since
+$v3^q\equiv7\bmod8$, the next gap is two. Thus
+\[
+ y=S^q x=(v3^q-1)/2,\qquad
+ T^2y=(9v+1)/8+9vZ=z_v,\qquad Z=(3^q-1)/8 .
+\]
+We seek a large multiplier from $z_v$. Put
+\[
+ K=2\cdot3^D/B,\qquad \mu=1-H_2(3/4)=3\theta/4-1,\qquad
+ t=\left\lceil(\log_2 K+d^{2/3})/\mu\right\rceil .
+\]
+Then $t/d\to(\theta+4(\theta-1)/5)/\mu\in(10.8,11)$,
+so $b+10\lceil5b/4\rceil\le t\le11d-1$ for large $d$.
+
+Let $\mathcal E$ be the set of inputs modulo $2^t$ for which
+some $v$ gives $3^{J_t(z_v)}2^{-t}\ge K$, where $J_t$ counts
+odd departures in $t$ steps. Under the joint law of the lemma
+the base-two logarithm of this multiplier for $V$ has mean
+$\mu t$ and variance $O(t)$. Thus $\Pr(Z\in\mathcal E)=1-o(1)$.
+By conditioning on membership in $\mathcal E$ and using the
+bijection between input and parities for given $V$, we have
+\[
+ \begin{aligned}
+       1+\log_2\#\mathcal E+o(d)&\ge\Ent(Z)\\
+       &=tH_2(3/4)+\Ent(V)-\Ent(V\mid Z)\\
+       &\ge tH_2(3/4)+4b/5-O(1).
+ \end{aligned}
+\]
+Hence
+\[
+         \log_2(\#\mathcal E/2^t)
+           \ge-\theta d+(4/5-(\theta-1))b-o(d).
+\]
+The gain exceeds $11d/64$ by a linear margin, since
+$\theta<1.585$.
+
+The $2^{11d-1}$ eligible exponents $q$ give uniform $Z$
+modulo $2^t$. Indeed $\nu_2(9^j-1)=3+\nu_2(j)$ by squaring.
+The margin absorbs the factor four in passing to these
+indices. A successful input gives $T^tz_v\ge K z_v>2\cdot3^N$,
+so an earlier odd site exceeds $3^N$. Since $3\mid v$,
+$x$ is a unit, and $A_N+1\le v2^q<2^{N-d}$. Apply
+\eqref{mass_wait_height}. For the means take
+$d=\lfloor(\log_2 H-1)/11\rfloor$. The interval contains a
+block of $2^{11d+1}$ indices, a fixed fraction of $H$.
+All three quantities are $\gg3^d$ on the selected indices
+by \cref{mass_first_unresolved} and $(3/2)^{1/\omega}=3$.
+
+For the last assertion take Subbarao's $v=15$ and again
+put $x=v2^q-1$.
+Put $f=\lfloor\log_2 H\rfloor-2$, $D=\lfloor\omega f\rfloor$.
+Choose $N=q+D$ in the interval with $q\ge2$ even and
+$2^{f+3}\mid15\cdot3^q+1$. Since $-1/15\equiv1\bmod8$, these $q$ form one
+class modulo $2^{f+1}\le H/2$, so the interval still
+contains a solution after omitting $N<D+2$. Then $S^q x+1$ is divisible by
+$2^{f+2}$, giving at least $f$ further rises. Hence
+$S^{q+f}x+1=(3/2)^f(15\cdot3^q+1)/2>3^N+1$, so
+$A_N+1\le15\cdot2^{N-D}$. Apply \eqref{mass_wait_height}.
+\end{proof}
+
 \subsection{Counting sites above a mass threshold}\label{mass_counts}
 
 We now include $1$ among the starts and targets and discard the

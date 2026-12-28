@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-24T11:32:11Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -33,13 +33,13 @@ pin ("cofinal W-tame returns force near-exhaustive harmonic sweeping
 below running peak"), supplied by no verified claim. Face is already
 excluded by L683 + L325(e); second route only.
 
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning/]]: The live program door: cap the block-run entry counts R_j at the
-summable log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps)))
-suffices) via chain pinning -- consecutive j-runs of one orbit are
-deterministically chained, a two-run joint pin is already priced
-by the return-gap pin 2^(E+1) > 3^g, and the OPEN contraction
-question is whether joint entry-pair class counts grow strictly
-slower than the product of the single counts.
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning/]]: Program door on chain pinning. The cap on the block-run entry
+counts R_j at the summable shape O(2^j/(j^2 (log j)^(1+eps)))
+holds by L14637: R_j <= 2^j/j^3 from j = 642. Consecutive j-runs
+of one orbit are chained, a two-run joint pin is priced by the
+return-gap pin 2^(E+1) > 3^g, and the OPEN contraction question
+is whether joint entry-pair class counts grow strictly slower
+than the product of the single counts.
 
 ***
 

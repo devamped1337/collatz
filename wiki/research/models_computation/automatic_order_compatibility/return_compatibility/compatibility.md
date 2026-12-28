@@ -5,7 +5,7 @@ desc: "Ending flags, higher cycles, exact weighted residuals and a failed zero-p
 tags: []
 sources: []
 created: "2026-10-28T00:40:00Z"
-updated: 2026-10-28T00:48:33Z
+updated: 2026-12-26T07:43:21Z
 ---
 
 # Composition obligations beyond pair separation
@@ -78,4 +78,6 @@ two-tape regularity follows from reversing the input convention.
 
 The next comparison construction must carry finite and infinite merged-return
 compatibility together with end flags. These are obligations, not a claim
-that a finite satisfying comparison exists.
+that a finite satisfying comparison exists. By
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
+no synchronous regular comparison in numeric alignment does.

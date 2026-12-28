@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-24T10:51:36Z
+updated: 2026-12-26T05:32:44Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -194,7 +194,9 @@ and
 and
 [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) to an exponent below `21/64` for the starts of h bits with a long core above the half floor, on two claims that its statement names]];
 [[theory/spine_potential/L15000_depth_count_threshold_one_half/_index|L15000 (tier 0) asks only for an exponent below `1/2` for the same starts, on the predecessor count of L13795 (tier 0)]].
-[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) has the exponent `48223/50000` for the count of the starts that stay above the half floor for `16 H` odd terms]].
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) has the exponent `48223/50000` for the count of the starts that stay above the half floor for `16 H` odd terms]],
+and
+[[theory/spine_potential/L14646_half_floor_count_by_high_residues/_index|L14646 (tier 0) the exponent `2407/2500` for the same count]].
 [[research/g1_tower/power_saving_count_l13523/_index|The page on the power saving]],
 [[research/g1_tower/starts_above_floor_l13528/_index|the page on the starts above a floor]]
 and
@@ -1354,6 +1356,12 @@ entrance UAC at identical `(R, M, H, S)` (`0.08846478...` depth-14;
 `0.10172927...` / `1.34740608...` AL depth-30), and transfers `L13741`'s uncut
 physical moments and unconditional CRT own-length escaping singletons into
 every AP.
+[[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133 (tier 0)]]
+and
+[[theory/models_computation/tao_power_rate/L14614_convergence_share_in_any_progression/_index|L14614 (tier 0)]]
+bound invariant sets from below, among all integers and in every AP. These
+bounds give the equivalences without a clock, on `I_M` and in every AP,
+without `L13709(c1)` or `L13707(a)`.
 **Closed for coupled TV/Mellin spectral gaps, `s14` cofinal block coverage,
 retarded trees, and quinary LP `> 0.650918...`; stopped on unweighted density
 `1` in `I_M` or any single eligible AP `A mod B`.**
