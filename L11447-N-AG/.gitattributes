@@ -1,0 +1,3 @@
+# Preserve the published byte sequences used by manifest.json on every platform.
+*.md -text
+*.zip binary
